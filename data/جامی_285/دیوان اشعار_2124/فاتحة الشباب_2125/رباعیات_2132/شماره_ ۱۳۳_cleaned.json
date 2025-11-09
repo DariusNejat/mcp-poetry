@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987474,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حیران شده ام که میل جان با تن چیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به شدت در فکر و تعجب هستم که چه چیزی آرزوی جان را به بدن مرتبط می‌کند و در درون دل تیره‌ام چه روشنایی‌ای وجود دارد."
+        },
+        {
+            "id": 2987473,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "واندر گل تیره این دل روشن چیست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987472,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عمری ست که با هزار من هستی من",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سال‌هاست که من با وجود هزاران ویژگی و جنبه‌های مختلف خود زندگی می‌کنم، ولی هرگز نتوانسته‌ام بفهمم که واقعاً حقیقت من چیست."
+        },
+        {
+            "id": 2987471,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "من می گویم ولی ندانم من چیست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351665,
+            "poemId": 79752,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نچیست",
+            "plainText": "حیران شده ام که میل جان با تن چیست\r\nواندر گل تیره این دل روشن چیست\r\nعمری ست که با هزار من هستی من\r\nمن می گویم ولی ندانم من چیست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>حیران شده ام که میل جان با تن چیست</p></div>\r\n<div class=\"m2\"><p>واندر گل تیره این دل روشن چیست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>عمری ست که با هزار من هستی من</p></div>\r\n<div class=\"m2\"><p>من می گویم ولی ندانم من چیست</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488215,
+                    "poemId": 79752,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 134,
+                    "relationOrder": 1,
+                    "poetName": "فرخی یزدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/yazdi.gif",
+                    "fullUrl": "/yazdi/divan/robaee/sh67",
+                    "fullTitle": "فرخی یزدی » دیوان اشعار » رباعیات » شمارهٔ ۶۷",
+                    "htmlExcerpt": "<p>این زمزمه ها غیر مستحسن چیست</p>\r\n<p>وین قطع مذاکرات بنیان کن چیست</p>\r\n<p>گر دوست کند جفا و دشمن هم جور</p>\r\n<p>پس فرق میان دوست با دشمن چیست</p>",
+                    "targetPoemId": 111614,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

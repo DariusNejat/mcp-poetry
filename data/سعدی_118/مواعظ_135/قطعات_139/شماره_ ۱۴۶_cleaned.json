@@ -1,0 +1,109 @@
+{
+    "verses": [
+        {
+            "id": 2259441,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پدر که جان عزیزش به لب رسید چه گفت؟",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: پدر زمانی که احساس کرد که جانش به پایان نزدیک است، چه چیزی گفت؟ او به فرزندش نصیحت کرد که مراقب جان ارزشمند خود باشد."
+        },
+        {
+            "id": 2259442,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یکی نصیحت من گوش دار جان عزیز",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259443,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به دوست گرچه عزیزست راز دل مگشای",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگرچه دوست برایت بسیار ارزشمند است، اما راز دل خود را برای او باز نکن، زیرا ممکن است او هم این راز را برای دیگر دوستانش بگوید."
+        },
+        {
+            "id": 2259444,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که دوست نیز بگوید به دوستان عزیز",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 8754,
+            "authorName": "سیاوش",
+            "authorUrl": "",
+            "commentDate": "2015-06-19T05:43:05",
+            "htmlComment": "<p>پدر که جان عزیزش به لب رسید چه گفت؟<br />یکی نصیحت من گوش دار جان عزیز<br />به دوست گرچه عزیزست راز دل مگشای<br />که دوست نیز بگوید به دوستان عزیز<br />گوش دار و هوش دار</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143265,
+            "poemId": 28193,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انعزیز",
+            "plainText": "پدر که جان عزیزش به لب رسید چه گفت\r\nیکی نصیحت من گوش دار جان عزیز\r\nبه دوست گرچه عزیزست راز دل مگشای\r\nکه دوست نیز بگوید به دوستان عزیز",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>پدر که جان عزیزش به لب رسید چه گفت؟</p></div>\r\n<div class=\"m2\"><p>یکی نصیحت من گوش دار جان عزیز</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>به دوست گرچه عزیزست راز دل مگشای</p></div>\r\n<div class=\"m2\"><p>که دوست نیز بگوید به دوستان عزیز</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

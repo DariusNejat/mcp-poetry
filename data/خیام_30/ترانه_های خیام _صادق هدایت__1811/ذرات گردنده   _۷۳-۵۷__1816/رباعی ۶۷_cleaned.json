@@ -1,0 +1,136 @@
+{
+    "verses": [
+        {
+            "id": 1942097,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر سنگ زدم دوش سبوی کاشی،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دیشب بر روی سنگ، ظرف کاشی‌ام را زدم و من در حال سرمستی بودم که این کار را انجام دادم."
+        },
+        {
+            "id": 1942098,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سرمست بدم چو کردم این اوباشی؛",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942100,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با من به زبانِ حال می‌گفت سبو:",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سبو به آرامی به من می‌گفت که من هم زمانی مانند تو بودم و اگر تو به من توجه کنی، تو نیز می‌توانی همچون من باشی."
+        },
+        {
+            "id": 1942107,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "من چون تو بُدَم، تو نیز چون من باشی!",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 248,
+            "poemId": 50322,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » ذرات گردنده   [۷۳-۵۷] » رباعی ۶۷",
+            "poemFullUrl": "/khayyam/tarane/tkh5/sh11",
+            "audioTitle": "رباعی ۶۷",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "469154d5-0ff8-4fdd-b292-14bbd18d01ab",
+            "mp3FileCheckSum": "4269c4c6712f55ad620e5bd4eddc50b9",
+            "mp3SizeInBytes": 157140,
+            "publishDate": "2016-08-10T00:00:00",
+            "fileLastUpdated": "2016-08-10T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50322.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/248",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 280895,
+            "poemId": 50322,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "باشی",
+            "plainText": "بر سنگ زدم دوش سبوی کاشی\r\nسرمست بدم چو کردم این اوباشی\r\nبا من به زبان حال می گفت سبو\r\nمن چون تو بدم تو نیز چون من باشی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بر سنگ زدم دوش سبوی کاشی،</p></div>\r\n<div class=\"m2\"><p>سرمست بدم چو کردم این اوباشی؛</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>با من به زبانِ حال می‌گفت سبو:</p></div>\r\n<div class=\"m2\"><p>من چون تو بُدَم، تو نیز چون من باشی!</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 309876,
+                    "poemId": 50322,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 56,
+                    "relationOrder": 1,
+                    "poetName": "باباافضل کاشانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/babaafzal.gif",
+                    "fullUrl": "/babaafzal/robba/sh178",
+                    "fullTitle": "باباافضل کاشانی » رباعیات » رباعی شمارهٔ ۱۷۸",
+                    "htmlExcerpt": "<p>در راه طلب اگر تو نیکو باشی</p>\r\n<p>فرماندهٔ این سرای نه توی باشی</p>\r\n<p>اول قدم آن است که او را طلبی</p>\r\n<p>واخر قدم آن است که خود او باشی</p>",
+                    "targetPoemId": 50978,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

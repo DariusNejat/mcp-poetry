@@ -1,0 +1,100 @@
+{
+    "verses": [
+        {
+            "id": 2260166,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گوینده را چه غم که نصیحت قبول نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نویسنده نگرانی‌ای ندارد که نصیحتش مورد قبول قرار نگیرد، زیرا اگر نامه‌اش را رد کنند، گناه فرستنده آن نیست."
+        },
+        {
+            "id": 2260167,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر نامه رد کنند گناه رسول نیست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146768,
+            "poemId": 31550,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ولنیست",
+            "plainText": "گوینده را چه غم که نصیحت قبول نیست\r\nگر نامه رد کنند گناه رسول نیست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گوینده را چه غم که نصیحت قبول نیست</p></div>\r\n<div class=\"m2\"><p>گر نامه رد کنند گناه رسول نیست</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 71349178,
+                    "poemId": 31550,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 22,
+                    "relationOrder": 1,
+                    "poetName": "صائب تبریزی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saeb.gif",
+                    "fullUrl": "/saeb/divan-saeb/motefarreghat/sh174",
+                    "fullTitle": "صائب تبریزی » دیوان اشعار » متفرقات » شمارهٔ ۱۷۴",
+                    "htmlExcerpt": "<p>در گلشن وجود ره بوالفضول نیست</p>\r\n<p>برگ خزان رسیده او بی اصول نیست</p>\r\n<p>داغ است عشق از دل بی آرزوی من</p>\r\n<p>خون می خورد کریم چو مهمان فضول نیست</p>",
+                    "targetPoemId": 59482,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 71349179,
+                    "poemId": 31550,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 76,
+                    "relationOrder": 2,
+                    "poetName": "حزین لاهیجی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/hazin.gif",
+                    "fullUrl": "/hazin/ghazal-natamam-hz/sh118",
+                    "fullTitle": "حزین لاهیجی » غزلیات ناتمام » شمارهٔ ۱۱۸",
+                    "htmlExcerpt": "<p>زاهد خمیده است چو چنگ و ملول نیست</p>\r\n<p>یک تار موی بر تن او بی اصول نیست</p>\r\n<p>دارد ز مرشدان طریقت، خلیفه ها</p>\r\n<p>ایمن به شهرها نتوان شد که غول نیست</p>",
+                    "targetPoemId": 83279,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,123 @@
+{
+    "verses": [
+        {
+            "id": 3003416,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بهلول بر هارون الرشید درآمد یکی از وزرا گفت: بشارت باد مر تو را ای بهلول که امیرالمؤمنین تو را بر سر قرده و خنازیر سردار و امیر گردانید. بهلول گفت: گوش به من دار و فرمان من به جا آر که از جمله رعایای منی!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بهلول به دربار هارون الرشید رفت. یکی از وزرا به او گفت: \"خوش خبر باش ای بهلول، که امیرالمؤمنین تو را بر سر میمون‌ها و خوک‌ها سردار و فرمانده کرده است.\" بهلول پاسخ داد: \"به حرف من گوش بده و دستور من را انجام بده، چون تو نیز از رعایای من هستی!\""
+        },
+        {
+            "id": 3003417,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به شهریاری گاو و خرم دهی مژده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: با به دست آوردن قدرت و سلطنت بر گله‌ها و زمین‌های سرسبز، خبر خوشی برای کشاورزان و رعیت‌ها به وجود می‌آید که تو، به‌عنوان شهریار، مورد توجه و احترام هستی."
+        },
+        {
+            "id": 3003418,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رعیتی که بود خاص شهریار تویی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003419,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شمار لشکریانم ز خرس و خوگ کنی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مدت‌ها قبل برآورد کرده‌ام که سربازانم از نوع خرس و خوک‌اند، اما حالا نخستینی که به این جمع می‌پیوندد، خود تو هستی."
+        },
+        {
+            "id": 3003420,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نخست کس که درآید درین شمار تویی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364143,
+            "poemId": 83798,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ارتویی",
+            "plainText": "به شهریاری گاو و خرم دهی مژده\r\nرعیتی که بود خاص شهریار تویی\r\nشمار لشکریانم ز خرس و خوگ کنی\r\nنخست کس که درآید درین شمار تویی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>به شهریاری گاو و خرم دهی مژده</p></div>\r\n<div class=\"m2\"><p>رعیتی که بود خاص شهریار تویی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>شمار لشکریانم ز خرس و خوگ کنی</p></div>\r\n<div class=\"m2\"><p>نخست کس که درآید درین شمار تویی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 1793331,
+                    "poemId": 83798,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 17,
+                    "relationOrder": 1,
+                    "poetName": "مسعود سعد سلمان",
+                    "poetImageUrl": "/api/ganjoor/poet/image/masood.gif",
+                    "fullUrl": "/masood/divan-masood/ghasidemk/sh301",
+                    "fullTitle": "مسعود سعد سلمان » دیوان اشعار » قصاید » شمارهٔ ۳۰۱ - مدح علی خاص",
+                    "htmlExcerpt": "<p>نگار من تویی و یار غمگسار تویی</p>\r\n<p>وگر بهار نباشد مرا بهار تویی</p>\r\n<p>جدا شدی ز کنار من و چنان دانم</p>\r\n<p>که شب گرفته مرا تنگ در کنار تویی</p>\r\n<p>چگونه یابم با درد فرقت تو قرار</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 63851,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

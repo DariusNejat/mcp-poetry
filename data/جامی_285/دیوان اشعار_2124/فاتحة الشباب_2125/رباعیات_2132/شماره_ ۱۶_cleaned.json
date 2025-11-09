@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987325,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن کس که لبت دید تو را جان گفته ست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که لبان تو را دیده، جان خود را به تو تقدیم کرده و کسی که زیبایی تو را دیده، مهر و محبت خالصی نسبت به تو احساس کرده است."
+        },
+        {
+            "id": 2987324,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وان کس که رخت، مهر درخشان گفته ست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987323,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "القصه جهان حسن تو بسیار است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به طور خلاصه، زیبایی‌های وجود تو در دنیا بی‌شمارند و هر کسی که تو را دیده، چیزی درباره‌ات گفته است."
+        },
+        {
+            "id": 2987322,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر کس ز تو هر چه دیده است آن گفته ست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351548,
+            "poemId": 79635,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انگفتهست",
+            "plainText": "آن کس که لبت دید تو را جان گفته ست\r\nوان کس که رخت مهر درخشان گفته ست\r\nالقصه جهان حسن تو بسیار است\r\nهر کس ز تو هر چه دیده است آن گفته ست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>آن کس که لبت دید تو را جان گفته ست</p></div>\r\n<div class=\"m2\"><p>وان کس که رخت، مهر درخشان گفته ست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>القصه جهان حسن تو بسیار است</p></div>\r\n<div class=\"m2\"><p>هر کس ز تو هر چه دیده است آن گفته ست</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

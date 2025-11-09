@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2258992,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بیا بگوی که پرویز از زمانه چه خورد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بیا بپرس که پرویز در این دنیای پرآشوب چه به دست آورد و برو ببین که خسرو در این قضا و قدر چه نصیبی برد."
+        },
+        {
+            "id": 2258993,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "برو بپرس که خسرو ازین میانه چه برد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258994,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر او گرفت خزاین به دیگران بگذاشت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر او ثروت‌ها را به دست آورد، آن‌ها را به دیگران واگذار کرد، و اگر این کشورها را به دست آورد، آن‌ها را نیز به دیگران می‌ سپارد."
+        },
+        {
+            "id": 2258995,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ورین گرفت ممالک به دیگران بسپرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143169,
+            "poemId": 28097,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "برد",
+            "plainText": "بیا بگوی که پرویز از زمانه چه خورد\r\nبرو بپرس که خسرو ازین میانه چه برد\r\nگر او گرفت خزاین به دیگران بگذاشت\r\nورین گرفت ممالک به دیگران بسپرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بیا بگوی که پرویز از زمانه چه خورد</p></div>\r\n<div class=\"m2\"><p>برو بپرس که خسرو ازین میانه چه برد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر او گرفت خزاین به دیگران بگذاشت</p></div>\r\n<div class=\"m2\"><p>ورین گرفت ممالک به دیگران بسپرد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

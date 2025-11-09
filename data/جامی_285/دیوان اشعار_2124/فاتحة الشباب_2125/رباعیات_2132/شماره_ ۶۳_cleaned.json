@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987268,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای خاک درت کعبه ارباب خصوص",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای خاک درِ تو، کعبه‌ای است که برای اربابان و بزرگان، از آسمان به وصف تو نوشته‌ها و نصوص نازل شده است."
+        },
+        {
+            "id": 2987269,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نازل شده ز آسمان به وصف تو نصوص",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987270,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از پرتو روی و خاتم لعل لبت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نور چهره‌ات و زیبایی لب لعلیت باعث شده که درخشش و جلوه‌ای خاصی به وجود بیاید."
+        },
+        {
+            "id": 2987271,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ظاهر شده سر لمعات است و فصوص",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351595,
+            "poemId": 79682,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "صوص",
+            "plainText": "ای خاک درت کعبه ارباب خصوص\r\nنازل شده ز آسمان به وصف تو نصوص\r\nاز پرتو روی و خاتم لعل لبت\r\nظاهر شده سر لمعات است و فصوص",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای خاک درت کعبه ارباب خصوص</p></div>\r\n<div class=\"m2\"><p>نازل شده ز آسمان به وصف تو نصوص</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از پرتو روی و خاتم لعل لبت</p></div>\r\n<div class=\"m2\"><p>ظاهر شده سر لمعات است و فصوص</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

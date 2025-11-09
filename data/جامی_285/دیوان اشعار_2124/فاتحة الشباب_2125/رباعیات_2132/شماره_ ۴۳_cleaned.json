@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987178,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با طبل اجل کوس نمی دارد سود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمان مرگ با هیچ صدایی به خود نمی‌بالد و رنج و سودی از آن نمی‌برد. نام و آوازه کسی به این مساله ارتباطی ندارد و در نهایت، همه در برابر سرنوشت یکسان هستند."
+        },
+        {
+            "id": 2987177,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صیت کی و کاووس نمی دارد سود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987176,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زین غم همه انفاس من افسوس شده ست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از این غم، تمام نفس‌های من پر از افسوس شده است. افسوس که این افسوس هیچ فایده‌ای ندارد."
+        },
+        {
+            "id": 2987191,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "افسوس که افسوس نمی دارد سود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351575,
+            "poemId": 79662,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وسنمیداردسود",
+            "plainText": "با طبل اجل کوس نمی دارد سود\r\nصیت کی و کاووس نمی دارد سود\r\nزین غم همه انفاس من افسوس شده ست\r\nافسوس که افسوس نمی دارد سود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>با طبل اجل کوس نمی دارد سود</p></div>\r\n<div class=\"m2\"><p>صیت کی و کاووس نمی دارد سود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زین غم همه انفاس من افسوس شده ست</p></div>\r\n<div class=\"m2\"><p>افسوس که افسوس نمی دارد سود</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

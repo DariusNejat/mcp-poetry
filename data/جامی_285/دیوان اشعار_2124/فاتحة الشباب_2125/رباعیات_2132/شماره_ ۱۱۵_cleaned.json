@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2987700,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از شرب مدام و لاف مشرب توبه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به خاطر نوشیدن مداوم و آوازه‌گویی درباره‌ی توبه، و همچنین عشق به بتان زیبا، توبه‌ام رنگ باخته و کم‌رنگ شده است."
+        },
+        {
+            "id": 2987699,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز عشق بتان سیم غبغب توبه",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987698,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دل در هوس گناه و بر لب توبه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل به گناه رغبت دارد و از طرفی بر لب سخن از توبه می‌آورد. ای خدا، این توبه نادرست را از من بپذیر!"
+        },
+        {
+            "id": 2987697,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زین توبه نادرست یا رب توبه",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351647,
+            "poemId": 79734,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "بتوبه",
+            "plainText": "از شرب مدام و لاف مشرب توبه\r\nوز عشق بتان سیم غبغب توبه\r\nدل در هوس گناه و بر لب توبه\r\nزین توبه نادرست یا رب توبه",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از شرب مدام و لاف مشرب توبه</p></div>\r\n<div class=\"m2\"><p>وز عشق بتان سیم غبغب توبه</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دل در هوس گناه و بر لب توبه</p></div>\r\n<div class=\"m2\"><p>زین توبه نادرست یا رب توبه</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488188,
+                    "poemId": 79734,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 125,
+                    "relationOrder": 1,
+                    "poetName": "عسجدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/asjadi.gif",
+                    "fullUrl": "/asjadi/baghimande/sh81",
+                    "fullTitle": "عسجدی » اشعار باقیمانده » شمارهٔ  ۸۱ - در طلب استغفار گوید",
+                    "htmlExcerpt": "<p>از شرب مدام و لاف مشرب توبه</p>\r\n<p>وز عشق بتان سیم غبغب توبه</p>\r\n<p>دل در هوس شراب و بر لب توبه</p>\r\n<p>زین توبهٔ نادرست یارب توبه</p>",
+                    "targetPoemId": 106415,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 488189,
+                    "poemId": 79734,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 9,
+                    "relationOrder": 2,
+                    "poetName": "عطار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/attar.gif",
+                    "fullUrl": "/attar/mokhtarname/bb44/sh58",
+                    "fullTitle": "عطار » مختارنامه » باب چهل و چهارم: در قلندریات و خمریات » شمارهٔ ۵۸",
+                    "htmlExcerpt": "<p>هر روز برآنم که کنم شب توبه</p>\r\n<p>وز جام پیاپی لبالب توبه</p>\r\n<p>و اکنون که شکفت برگ گل برگم نیست</p>\r\n<p>در موسم گل ز توبه یارب توبه</p>",
+                    "targetPoemId": 35852,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

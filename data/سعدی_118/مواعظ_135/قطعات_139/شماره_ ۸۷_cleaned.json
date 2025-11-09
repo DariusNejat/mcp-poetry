@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2258542,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نکنی دفع ظالم از مظلوم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر از ظلمی که به مظلوم می‌شود جلوگیری نکنی، دل مردم به خاطر این ظلم غمگین و آزرده می‌شود."
+        },
+        {
+            "id": 2258526,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا دل خلق نیک بخراشند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258525,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا تو با صید گرگ پردازی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تا زمانی که تو در دام‌گذاری برای گرگ‌ها مهارت داری، گوسفندان در خطر نابودی هستند."
+        },
+        {
+            "id": 2258524,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گوسفندان هلاک می‌باشند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143206,
+            "poemId": 28134,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اشند",
+            "plainText": "نکنی دفع ظالم از مظلوم\r\nتا دل خلق نیک بخراشند\r\nتا تو با صید گرگ پردازی\r\nگوسفندان هلاک می باشند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نکنی دفع ظالم از مظلوم</p></div>\r\n<div class=\"m2\"><p>تا دل خلق نیک بخراشند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>تا تو با صید گرگ پردازی</p></div>\r\n<div class=\"m2\"><p>گوسفندان هلاک می‌باشند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31516831,
+                    "poemId": 28134,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 6,
+                    "relationOrder": 1,
+                    "poetName": "نظامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/nezami.gif",
+                    "fullUrl": "/nezami/5ganj/7peykar/sh34#bn81",
+                    "fullTitle": "نظامی » خمسه » هفت پیکر » بخش ۳۴ - اندرز گرفتن بهرام از شبان",
+                    "htmlExcerpt": "<p>خود سگان در سگی چنین باشند</p>\r\n<p>بخروشند چونکه بخراشند</p>",
+                    "targetPoemId": 9082,
+                    "targetSectionIndex": 82,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31516832,
+                    "poemId": 28134,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 91,
+                    "relationOrder": 2,
+                    "poetName": "سلطان ولد",
+                    "poetImageUrl": "/api/ganjoor/poet/image/valad.gif",
+                    "fullUrl": "/valad/valadname/sh71#bn13",
+                    "fullTitle": "سلطان ولد » ولدنامه » بخش ۷۱ - در بیان آنکه چون چلبی حسام الدین قدس اللّه سره از دنیا نقل کرد خلق جمع شدند و ولد را گفتند که بجای والد بنشین و شیخی کن. تا اکنون بهانه میکردی که حضرت مولانا قدسنا اللّه بسره العزیز چلبی حسام الدین را خلیفه کرده بود. در این حال که او نقل کرد بایدکه قبول کنی و بهانه نیاوری ومنقاد شدن ولد و قبول کردن شیخی را.",
+                    "htmlExcerpt": "<p>اهل گردون چو این چنین باشند</p>\r\n<p>ساکنان زمین که، فراشند</p>",
+                    "targetPoemId": 87203,
+                    "targetSectionIndex": 14,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31516833,
+                    "poemId": 28134,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 119,
+                    "relationOrder": 3,
+                    "poetName": "آشفتهٔ شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ashofte.gif",
+                    "fullUrl": "/ashofte/ghazal/sh448",
+                    "fullTitle": "آشفتهٔ شیرازی » غزلیات » شمارهٔ ۴۴۸",
+                    "htmlExcerpt": "<p>شوخ چشمان دلی چو بخراشند</p>\r\n<p>نمک از لعل لب بر او پاشند</p>\r\n<p>رنج بردن بکوه حاجت نیست</p>\r\n<p>گو بعشاق سینه بخراشند</p>\r\n<p>حاجیان روزها بشب آرند</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 99946,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

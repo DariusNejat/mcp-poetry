@@ -1,0 +1,161 @@
+{
+    "verses": [
+        {
+            "id": 2259808,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نکویی گرچه با ناکس نشاید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کار نیکو و پسندیده، هرچند که با افراد نالایق و بی‌کفایت سازگار نیست، برای مصلحت گاهی لازم است که انجام شود."
+        },
+        {
+            "id": 2259809,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "برای مصلحت گه گه بباید",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259810,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سگ درنده چون دندان کند تیز",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سگ درنده وقتی دندان‌هایش را تیز می‌کند، به این معناست که در برابر شکارش آماده است. تو هم باید حواست را جمع کنی و مواظب باشی که در شرایط سخت به دام نیفتی."
+        },
+        {
+            "id": 2259811,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تو در حال استخوانی پیش او ریز",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259813,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به عرف اندر جهان از سگ بتر نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در دنیا، بدتر از سگ نیست، ولی اگر با او نیکی کنی، از حکمت و درایت به دور نخواهی بود."
+        },
+        {
+            "id": 2259837,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نکویی با وی از حکمت به در نیست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259859,
+            "vOrder": 7,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 5,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که گر سنگش زنی جنگ آزماید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر به او حمله کنی و سنگ بزنید، تا مقابله کند آماده می‌شود، اما اگر از او مراقبت کنی، می‌تواند به آرامی و با قدرت ادامه دهد."
+        },
+        {
+            "id": 2259838,
+            "vOrder": 8,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 5,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ورش تیمار داری گله پاید",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 103109,
+            "authorName": "Mahdieh Kh",
+            "authorUrl": null,
+            "commentDate": "2022-10-23T19:23:54.262592",
+            "htmlComment": "<p>ببخشید میشه خوانش این شعر هم قرار بدید؟</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "6dcf2fdd-ab37-4976-3d4f-08dab4d5c82b",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143366,
+            "poemId": 28282,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "",
+            "plainText": "نکویی گرچه با ناکس نشاید\r\nبرای مصلحت گه گه بباید\r\nسگ درنده چون دندان کند تیز\r\nتو در حال استخوانی پیش او ریز\r\nبه عرف اندر جهان از سگ بتر نیست\r\nنکویی با وی از حکمت به در نیست\r\nکه گر سنگش زنی جنگ آزماید\r\nورش تیمار داری گله پاید",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نکویی گرچه با ناکس نشاید</p></div>\r\n<div class=\"m2\"><p>برای مصلحت گه گه بباید</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>سگ درنده چون دندان کند تیز</p></div>\r\n<div class=\"m2\"><p>تو در حال استخوانی پیش او ریز</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>به عرف اندر جهان از سگ بتر نیست</p></div>\r\n<div class=\"m2\"><p>نکویی با وی از حکمت به در نیست</p></div></div>\r\n<div class=\"b\" id=\"bn4\"><div class=\"m1\"><p>که گر سنگش زنی جنگ آزماید</p></div>\r\n<div class=\"m2\"><p>ورش تیمار داری گله پاید</p></div></div>",
+            "poemFormat": 3,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

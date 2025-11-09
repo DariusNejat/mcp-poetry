@@ -1,0 +1,109 @@
+{
+    "verses": [
+        {
+            "id": 2256568,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر سنگ همه لعل بدخشان بودی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر همهٔ سنگ‌ها از نوع لعل بدخشان بودند، در این صورت ارزش سنگ و لعل یکسان می‌شد."
+        },
+        {
+            "id": 2256567,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پس قیمت سنگ و لعل یکسان بودی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256566,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر در همه چاهی آب حیوان بودی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر در هر چاهی آب حیات حیوان وجود داشت، گرفتن آن برای همه آسان می‌شد."
+        },
+        {
+            "id": 2256577,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دریافتنش بر همه آسان بودی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 55092,
+            "authorName": "عادل",
+            "authorUrl": "",
+            "commentDate": "2021-03-25T19:51:09",
+            "htmlComment": "<p>بیت اول اشاره دارد بر این نکته که یکی از منشاء های  پیدایش ارزش، کمیابی می باشد.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 102121,
+            "poemId": 10648,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "سانبودی",
+            "plainText": "گر سنگ همه لعل بدخشان بودی\r\nپس قیمت سنگ و لعل یکسان بودی\r\nگر در همه چاهی آب حیوان بودی\r\nدریافتنش بر همه آسان بودی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گر سنگ همه لعل بدخشان بودی</p></div>\r\n<div class=\"m2\"><p>پس قیمت سنگ و لعل یکسان بودی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر در همه چاهی آب حیوان بودی</p></div>\r\n<div class=\"m2\"><p>دریافتنش بر همه آسان بودی</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

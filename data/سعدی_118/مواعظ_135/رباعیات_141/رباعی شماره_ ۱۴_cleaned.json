@@ -1,0 +1,124 @@
+{
+    "verses": [
+        {
+            "id": 2256539,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از می طرب افزاید و مردی خیزد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از شراب شادی‌بخش سرزندگی بیشتری به وجود می‌آید و از دل انسان‌‌هایی با روحیه‌ی قوی، احساسات و شور و شوق برمی‌خیزد، در حالی که از طبیعت گیاهان، خشکی و سردی ناشی می‌شود."
+        },
+        {
+            "id": 2256538,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز طبع گیا خشکی و سردی خیزد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256509,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در بادهٔ سرخ پیچ و در روی سپید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در شراب قرمز، طراوت و شادابی خاصی وجود دارد که با خوردن جوانه‌ها و سبزه‌های تازه، چهره‌ای زرد و پژمرده از خود نشان می‌دهد."
+        },
+        {
+            "id": 2256535,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کز خوردن سبزه، روی زردی خیزد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 112537,
+            "authorName": "فاطمه دِل سَبُک (مهر۱۳۲۵ - تیر۱۴۰۲/یزد)",
+            "authorUrl": null,
+            "commentDate": "2023-10-10T18:09:11.0609548",
+            "htmlComment": "<p>این شعر در مخالفت با گیاهخواری و پرهیزگاری است!</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "7d8f807d-2f0b-496a-481c-08d9555377a0",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 117383,
+            "authorName": "محمدرضا کاکائی",
+            "authorUrl": null,
+            "commentDate": "2024-03-16T02:48:13.5805179",
+            "htmlComment": "<p>تا جایی که یادمه بیت دوم به جای روی سپید، واژه دیگری هست که عینا نمیشه آورد</p>\r\n\r\n\r\n<p>از می طرب افزاید و مردی خیزد</p>\r\n\r\n\r\n<p>وز طبع گیا خشکی و سردی خیزد</p>\r\n\r\n\r\n\r\n\r\n<p>در بادهٔ سرخ پیچ و در......سپید</p>\r\n<p>کز خوردن سبزه، روی زردی خیزد</p>\r\n\r\n",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "618574a9-69df-4ea4-d1e1-08d8e7e5de83",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 102086,
+            "poemId": 10613,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ردیخیزد",
+            "plainText": "از می طرب افزاید و مردی خیزد\r\nوز طبع گیا خشکی و سردی خیزد\r\nدر باده سرخ پیچ و در روی سپید\r\nکز خوردن سبزه روی زردی خیزد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از می طرب افزاید و مردی خیزد</p></div>\r\n<div class=\"m2\"><p>وز طبع گیا خشکی و سردی خیزد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در بادهٔ سرخ پیچ و در روی سپید</p></div>\r\n<div class=\"m2\"><p>کز خوردن سبزه، روی زردی خیزد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

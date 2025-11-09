@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 3002105,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پیری دیدم ز نقش هستی ساده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من انسان مسنی را دیدم که به سادگی و زیبایی وجودش، کلید حل همه مسایل و مشکلات را در دست دارد."
+        },
+        {
+            "id": 3002106,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قفل همه مشکلات را بگشاده",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002107,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفتم که اراده چیست ای آزاده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گفتم اراده چیست ای آزادگان، او فرمود که ترک ما در خلاف عادت است."
+        },
+        {
+            "id": 3002108,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فرمود که ترک ما علیه العاده",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352871,
+            "poemId": 80789,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اده",
+            "plainText": "پیری دیدم ز نقش هستی ساده\r\nقفل همه مشکلات را بگشاده\r\nگفتم که اراده چیست ای آزاده\r\nفرمود که ترک ما علیه العاده",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>پیری دیدم ز نقش هستی ساده</p></div>\r\n<div class=\"m2\"><p>قفل همه مشکلات را بگشاده</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گفتم که اراده چیست ای آزاده</p></div>\r\n<div class=\"m2\"><p>فرمود که ترک ما علیه العاده</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 15599443,
+                    "poemId": 80789,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 166,
+                    "relationOrder": 1,
+                    "poetName": "سراج قمری",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ghomri.gif",
+                    "fullUrl": "/ghomri/gozide/robaee/sh18",
+                    "fullTitle": "سراج قمری » گزیدهٔ اشعار » رباعیات » شمارهٔ ۱۸",
+                    "htmlExcerpt": "<p>که رنگم و، باده، لعل چون بیجاده</p>\r\n<p>میلم همه زان بود به سوی باده</p>\r\n<p>خواهم که بود قدح چو جانش زمی است</p>\r\n<p>لب بر لب من نهاده و جان داده</p>",
+                    "targetPoemId": 128675,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 15599444,
+                    "poemId": 80789,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 2,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/divanj/vaseta-eghd/robaee-jv/sh53",
+                    "fullTitle": "جامی » دیوان اشعار » واسطة العقد » رباعیات » شمارهٔ ۵۳",
+                    "htmlExcerpt": "<p>هستم ز علایق جهان آزاده</p>\r\n<p>دارم همه اسباب طرب آماده</p>\r\n<p>اشعار ندیم و کسب دانش معشوق</p>\r\n<p>دفتر دف و کلک نی سیاهی باده</p>",
+                    "targetPoemId": 80792,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 15599445,
+                    "poemId": 80789,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 122,
+                    "relationOrder": 3,
+                    "poetName": "اهلی شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ahli.gif",
+                    "fullUrl": "/ahli/ganjefe/senf8/sh7",
+                    "fullTitle": "اهلی شیرازی » رباعیات گنجفه » صنف هشتم که قماش است و کم براست » برگ هفتم شش قماش",
+                    "htmlExcerpt": "<p>ای از غم دهر همچو سرو آزاده</p>\r\n<p>کم چون تو پسر مادر گیتی زاده</p>\r\n<p>در دست بتان ز بهر پای اندازت</p>\r\n<p>نرگس صفتست شش قماش آماده</p>",
+                    "targetPoemId": 105822,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

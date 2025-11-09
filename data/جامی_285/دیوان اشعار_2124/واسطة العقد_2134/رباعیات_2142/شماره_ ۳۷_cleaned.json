@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001867,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از لجه هجر ساحلی می خواهم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: می‌خواهم از درد جدایی به آرامش وصال برسم و در مکانی امن و دلنشین زندگی کنم."
+        },
+        {
+            "id": 3001868,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در ساحت وصل منزلی می خواهم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001889,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اینها همه علت است بی خواهش خویش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تمام این موارد ناشی از عشق عمیق من به توست و من به دنبال دل شاد و بی‌نهایت عاشقانه‌ای هستم که بتواند این احساس را درک کند، بدون اینکه از خودم خواسته باشم."
+        },
+        {
+            "id": 3001963,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مستغرق عشق تو دلی می خواهم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352858,
+            "poemId": 80776,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لیمیخواهم",
+            "plainText": "از لجه هجر ساحلی می خواهم\r\nدر ساحت وصل منزلی می خواهم\r\nاینها همه علت است بی خواهش خویش\r\nمستغرق عشق تو دلی می خواهم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از لجه هجر ساحلی می خواهم</p></div>\r\n<div class=\"m2\"><p>در ساحت وصل منزلی می خواهم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اینها همه علت است بی خواهش خویش</p></div>\r\n<div class=\"m2\"><p>مستغرق عشق تو دلی می خواهم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

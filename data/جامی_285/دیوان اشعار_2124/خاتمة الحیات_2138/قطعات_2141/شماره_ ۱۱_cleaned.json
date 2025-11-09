@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 3001614,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شنیده ای که معزی چه گفت با سنجر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شنیده‌ای که معزی در گفتگو با سنجر چه چیزی گفت، زمانی که سخن از سخاوت و بخشش تو به میان آمد و به یادآوری هدایا و لطف‌ها پرداخته شد."
+        },
+        {
+            "id": 3001613,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو ذکر جودت اشعار و منت صله رفت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001612,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مدیح من پی نشر فضایلی که تو راست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من در وصف سرودن فضایل تو هستم، چون تو به شرق و غرب سفر کرده‌ای و با هزاران کاروان همراه بوده‌ای."
+        },
+        {
+            "id": 3001611,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به شرق و غرب رفیق هزار قافله رفت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001610,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عطیه تو که وافی به جوع و آز نبود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هدیه تو که نتوانست نیاز و خواسته‌ام را برآورده کند، وقتی از دل و دهنم آزاد شد، به دور ریخته شد."
+        },
+        {
+            "id": 3001609,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز حبس معده چو آزاد شد به مزبله رفت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352794,
+            "poemId": 80712,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لهرفت",
+            "plainText": "شنیده ای که معزی چه گفت با سنجر\r\nچو ذکر جودت اشعار و منت صله رفت\r\nمدیح من پی نشر فضایلی که تو راست\r\nبه شرق و غرب رفیق هزار قافله رفت\r\nعطیه تو که وافی به جوع و آز نبود\r\nز حبس معده چو آزاد شد به مزبله رفت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>شنیده ای که معزی چه گفت با سنجر</p></div>\r\n<div class=\"m2\"><p>چو ذکر جودت اشعار و منت صله رفت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>مدیح من پی نشر فضایلی که تو راست</p></div>\r\n<div class=\"m2\"><p>به شرق و غرب رفیق هزار قافله رفت</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>عطیه تو که وافی به جوع و آز نبود</p></div>\r\n<div class=\"m2\"><p>ز حبس معده چو آزاد شد به مزبله رفت</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3003400,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جاحظ گوید: هرگز خود را چنان خجل ندیدم که روزی مرا زنی بگرفت و به در دکان استاد ریخته گر برد که همچنین من متحیر شدم که آن چه بود؟ از آن استاد پرسیدم گفت: مرا فرموده بود که تمثالی بر صورت شیطان برای من بساز گفتم: نمی دانم که بر چه شکل می باید ساخت تو را آورد که بدین شکل!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: جاحظ می‌گوید: هیچگاه به اندازه‌ای که در آن روز خجالت‌زده شدم، خجالت‌زده نشده بودم. زنی مرا گرفت و به دکان یک استاد ریخته‌گر برد. آنجا به شدت متحیر شدم و از استاد پرسیدم که چه اتفاقی افتاده است. استاد به من گفت که یکی از افراد از او خواسته بود که تمثالی به شکل شیطان برای او بسازد و من نیز ندانستم که باید آن را به چه شکلی بسازم و به همین خاطر آن زن مرا به آنجا آورد."
+        },
+        {
+            "id": 3003401,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بوالعجب روی و گونه ای داری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: واقعاً چهره و چهره‌ای داری که هیچ‌کس نمی‌تواند به این زیبایی داشته باشد."
+        },
+        {
+            "id": 3003382,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کس بدین روی و گونه نتوان کرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003381,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بهر تصویر صورت شیطان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای نشان دادن چهره شیطان، هیچ الگویی جز خود او وجود ندارد."
+        },
+        {
+            "id": 3003380,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جز رخت را نمونه نتوان کرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364131,
+            "poemId": 83788,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ونهنتوانکرد",
+            "plainText": "بوالعجب روی و گونه ای داری\r\nکس بدین روی و گونه نتوان کرد\r\nبهر تصویر صورت شیطان\r\nجز رخت را نمونه نتوان کرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بوالعجب روی و گونه ای داری</p></div>\r\n<div class=\"m2\"><p>کس بدین روی و گونه نتوان کرد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بهر تصویر صورت شیطان</p></div>\r\n<div class=\"m2\"><p>جز رخت را نمونه نتوان کرد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

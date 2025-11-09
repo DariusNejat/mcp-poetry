@@ -1,0 +1,166 @@
+{
+    "verses": [
+        {
+            "id": 2256600,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در مرد چو بد نگه کنی زن بینی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر به مرد با دید بد نگاه کنی، زن را هم به اشتباه می‌بینی، همچنین حق و باطل را در هم می‌لبی و حتی نیکوکاران را دشمن می‌پنداری."
+        },
+        {
+            "id": 2256599,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حق باطل و نیکخواه دشمن بینی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256598,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نقش خود تست هر چه در من بینی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر چیزی که در من مشاهده می‌کنی، تصویری از خود توست. بیا و با روشنی شمع، خانه را روشن کن تا بهتر ببینی."
+        },
+        {
+            "id": 2256597,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با شمع درآ که خانه روشن بینی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 30291,
+            "poemId": 10654,
+            "poemFullTitle": "سعدی » مواعظ » رباعیات » رباعی شمارهٔ ۵۵",
+            "poemFullUrl": "/saadi/mavaez/robaees2/sh55",
+            "audioTitle": "رباعی شمارهٔ ۵۵",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "d3b82d9e-d913-4ce2-b53b-a95226a9e0d4",
+            "mp3FileCheckSum": "3b6d473e16ec7cb052ac13a043d002f2",
+            "mp3SizeInBytes": 776879,
+            "publishDate": "2025-01-24T23:25:29.9487736",
+            "fileLastUpdated": "2025-01-24T23:24:01.3244704",
+            "mp3Url": "https://i.ganjoor.net/ak/10654-fz-946076822.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/30291",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 5807,
+            "authorName": "افسون",
+            "authorUrl": "",
+            "commentDate": "2015-01-14T00:25:54",
+            "htmlComment": "<p>نقش خود توست هر چه در من بینی........با شمع درا که خانه روشن بینی</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 111175,
+            "authorName": "سمیرا امیری",
+            "authorUrl": null,
+            "commentDate": "2023-08-21T13:29:32.484182",
+            "htmlComment": "<p>در مرد چو بد نگه کنی زن بینی !!</p>\r\n<p>از بزرگان عزیز اگر این مصرع رو معنی کنن ممنون میشم</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "fcdfa303-1d27-49ee-14c6-08db81235e74",
+            "replies": [
+                {
+                    "id": 112552,
+                    "authorName": "فاطمه دِل سَبُک (مهر۱۳۲۵ - تیر۱۴۰۲/یزد)",
+                    "authorUrl": null,
+                    "commentDate": "2023-10-11T00:11:20.5740225",
+                    "htmlComment": "<p>بد نگه کنی: با نگاه عیب جویی در کسی نگاه کردن</p>\n<p>با عینک بدبینی و عیب جویی, خصال مردانه و مردانگی کسی را ندیدن تنها ویژگی های زنانه باقی خواهد ماند</p>",
+                    "publishStatus": "",
+                    "inReplyToId": 111175,
+                    "userId": "7d8f807d-2f0b-496a-481c-08d9555377a0",
+                    "replies": [],
+                    "myComment": false,
+                    "coupletIndex": -1,
+                    "coupletSummary": "",
+                    "isBookmarked": false
+                }
+            ],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 102127,
+            "poemId": 10654,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نبینی",
+            "plainText": "در مرد چو بد نگه کنی زن بینی\r\nحق باطل و نیکخواه دشمن بینی\r\nنقش خود تست هر چه در من بینی\r\nبا شمع درآ که خانه روشن بینی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>در مرد چو بد نگه کنی زن بینی</p></div>\r\n<div class=\"m2\"><p>حق باطل و نیکخواه دشمن بینی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نقش خود تست هر چه در من بینی</p></div>\r\n<div class=\"m2\"><p>با شمع درآ که خانه روشن بینی</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

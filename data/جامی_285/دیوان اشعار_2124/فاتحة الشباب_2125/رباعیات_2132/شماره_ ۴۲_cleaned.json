@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987182,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نی غنچه باغ من طراوت گیرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچ گل و گیاهی در باغ من تازگی نمی‌گیرد و هیچ نوشیدنی خوشمزه‌ای نمی‌تواند به شادی من افزوده شود."
+        },
+        {
+            "id": 2987181,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نی شربت عیش من حلاوت گیرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987180,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از خم سعادتم اگر باده دهند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر در زندگی‌ام خوشبختی به من نوشیدنی بدهد، در ظرف من تلخی و شقاوت پدیدار می‌شود."
+        },
+        {
+            "id": 2987179,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در ساغر من رنگ شقاوت گیرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351574,
+            "poemId": 79661,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اوتگیرد",
+            "plainText": "نی غنچه باغ من طراوت گیرد\r\nنی شربت عیش من حلاوت گیرد\r\nاز خم سعادتم اگر باده دهند\r\nدر ساغر من رنگ شقاوت گیرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نی غنچه باغ من طراوت گیرد</p></div>\r\n<div class=\"m2\"><p>نی شربت عیش من حلاوت گیرد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از خم سعادتم اگر باده دهند</p></div>\r\n<div class=\"m2\"><p>در ساغر من رنگ شقاوت گیرد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

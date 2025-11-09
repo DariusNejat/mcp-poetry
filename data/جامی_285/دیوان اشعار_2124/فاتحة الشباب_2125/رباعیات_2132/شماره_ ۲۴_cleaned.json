@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987408,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با زلف تو نافه را سر مسکینی ست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زلف تو مانند گلی زیبا و معطر است که نشانه‌ای از فقر و نیازمندی را به همراه دارد، و چهره‌ات مانند ماهی است که از فکر و خودخواهی رهایی یافته و نورانی شده است."
+        },
+        {
+            "id": 2987407,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با روی تو ماه رسته از خودبینی ست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987422,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شیرین لب خود مگز که آن تبخاله",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: لب‌های شیرین او را نچشید که آن چیزی که بر روی آنها قرار دارد، همه از شیرینی است."
+        },
+        {
+            "id": 2987423,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کافتاده بر آن لب همه از شیرینی ست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351556,
+            "poemId": 79643,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ینیست",
+            "plainText": "با زلف تو نافه را سر مسکینی ست\r\nبا روی تو ماه رسته از خودبینی ست\r\nشیرین لب خود مگز که آن تبخاله\r\nکافتاده بر آن لب همه از شیرینی ست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>با زلف تو نافه را سر مسکینی ست</p></div>\r\n<div class=\"m2\"><p>با روی تو ماه رسته از خودبینی ست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>شیرین لب خود مگز که آن تبخاله</p></div>\r\n<div class=\"m2\"><p>کافتاده بر آن لب همه از شیرینی ست</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

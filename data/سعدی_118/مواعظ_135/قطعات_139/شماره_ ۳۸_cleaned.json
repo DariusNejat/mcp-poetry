@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2259070,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ضرورتست به توبیخ با کسی گفتن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: باید به کسی که توجهی به نصیحت‌های مفید ندارد انتقاد کرد."
+        },
+        {
+            "id": 2259071,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که پند مصلحت آموز کاربندش نیست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259072,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگر به لطف به سر می‌رود به قهر مگوی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر به مهربانی و لطف با کسی رفتار می‌شود، نباید به تندی و قهر صحبت کرد، زیرا هرچقدر هم که مشکلی وجود داشته باشد، محبت و لطف به آن غلبه می‌کند و نیازهای طرف تامین می‌شود."
+        },
+        {
+            "id": 2259074,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که هر چه سر نکشد حاجت کمندش نیست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143157,
+            "poemId": 28085,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندشنیست",
+            "plainText": "ضرورتست به توبیخ با کسی گفتن\r\nکه پند مصلحت آموز کاربندش نیست\r\nاگر به لطف به سر می رود به قهر مگوی\r\nکه هر چه سر نکشد حاجت کمندش نیست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ضرورتست به توبیخ با کسی گفتن</p></div>\r\n<div class=\"m2\"><p>که پند مصلحت آموز کاربندش نیست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اگر به لطف به سر می‌رود به قهر مگوی</p></div>\r\n<div class=\"m2\"><p>که هر چه سر نکشد حاجت کمندش نیست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

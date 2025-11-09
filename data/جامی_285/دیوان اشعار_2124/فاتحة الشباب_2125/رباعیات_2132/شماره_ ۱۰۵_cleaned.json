@@ -1,0 +1,109 @@
+{
+    "verses": [
+        {
+            "id": 2987740,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تاریخ جهان که قصه خرد و کلان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تاریخ جهان داستانی است که در آن سرنوشت بزرگ و کوچک نوشته شده، شامل داستان پادشاهان و دلاوران."
+        },
+        {
+            "id": 2987739,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "درج است در آن چه شهریاران چه یلان",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987738,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در هر ورقش بخوان که فی عام کذا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در هر صفحه‌اش بیاب که در فلان سال، فلان و فلان نفر فوت کرده‌اند."
+        },
+        {
+            "id": 2987737,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قد مات فلان و فلان و فلان",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 110563,
+            "authorName": "شهداد شهیدی",
+            "authorUrl": null,
+            "commentDate": "2023-08-01T02:08:31.030302",
+            "htmlComment": "<p>در مصرع چهارم اشکال آشکار وزنی به&zwnj;چشم می&zwnj;خورد و به&zwnj;نظر می&zwnj;رسد صورت صحیح &laquo;قَدماتَ فُلانی و فُلانی و فُلان&raquo; یا &laquo;قَدماتَ فُلان ابن فُلان ابن فُلان&raquo; باشد.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "d84eb241-0c00-4b0c-141e-08db91e4a60e",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 351637,
+            "poemId": 79724,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لان",
+            "plainText": "تاریخ جهان که قصه خرد و کلان\r\nدرج است در آن چه شهریاران چه یلان\r\nدر هر ورقش بخوان که فی عام کذا\r\nقد مات فلان و فلان و فلان",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تاریخ جهان که قصه خرد و کلان</p></div>\r\n<div class=\"m2\"><p>درج است در آن چه شهریاران چه یلان</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در هر ورقش بخوان که فی عام کذا</p></div>\r\n<div class=\"m2\"><p>قد مات فلان و فلان و فلان</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

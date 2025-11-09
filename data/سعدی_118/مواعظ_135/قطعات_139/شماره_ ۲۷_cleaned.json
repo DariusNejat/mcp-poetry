@@ -1,0 +1,124 @@
+{
+    "verses": [
+        {
+            "id": 2258831,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هرگز به مال و جاه نگردد بزرگ نام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که ذاتاً ناپاک و بدجنس است، هرگز با ثروت و مقام بزرگی نمی‌تواند نام نیکی به دست آورد. آثار صفات زشت او حتی اگر برایش امکانات و مقام‌های بالا فراهم شود، همچنان در وجودش باقی می‌ماند."
+        },
+        {
+            "id": 2258816,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بدگوهری که خبث طبیعیش در رگست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258817,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قارون گرفتمت که شوی در توانگری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر کسی به ثروت و مال زیادی دست یابد، به معنای واقعی تغییر نمی‌کند. حتی اگر یک سگ با زنجیر طلا هم باشد، باز هم همان سگ است و ماهیتش تغییر نمی‌کند."
+        },
+        {
+            "id": 2258818,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سگ نیز با قلادهٔ زرین همان سگست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 33576,
+            "authorName": "محمد رشیدی",
+            "authorUrl": "",
+            "commentDate": "2014-01-05T11:47:58",
+            "htmlComment": "<p>طبعش در  مصرع دوم بنظرم صحیحتر باشد چو طبیعیش در مصرع سکته میاندازد <br />با تشکر</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 8782,
+            "authorName": "سیاوش",
+            "authorUrl": "",
+            "commentDate": "2015-06-19T04:38:49",
+            "htmlComment": "<p>قارون گرفتمت که شوی در توانگری<br />(سگ نیز با قلادهٔ زرین همان سگست)<br />مثل</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143146,
+            "poemId": 28074,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "گست",
+            "plainText": "هرگز به مال و جاه نگردد بزرگ نام\r\nبدگوهری که خبث طبیعیش در رگست\r\nقارون گرفتمت که شوی در توانگری\r\nسگ نیز با قلاده زرین همان سگست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هرگز به مال و جاه نگردد بزرگ نام</p></div>\r\n<div class=\"m2\"><p>بدگوهری که خبث طبیعیش در رگست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>قارون گرفتمت که شوی در توانگری</p></div>\r\n<div class=\"m2\"><p>سگ نیز با قلادهٔ زرین همان سگست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

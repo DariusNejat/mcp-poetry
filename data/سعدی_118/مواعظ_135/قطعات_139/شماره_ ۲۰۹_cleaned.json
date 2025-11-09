@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2259356,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر کجا خط مشکلی بکشند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر جا که خطی با مشکلی رسم شود، تلاش کن که از آن خط خارج باشی و در مسیر خودت حرکت کنی."
+        },
+        {
+            "id": 2259357,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جهد کن تا برون خط باشی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259358,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون غلط بشنوی شتاب مکن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی چیزی را اشتباه شنیدی، سریع عمل نکن و عکس‌العمل نشان نده؛ زیرا ممکن است خودت هم دچار اشتباه شوی."
+        },
+        {
+            "id": 2259359,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا نباید که خود غلط باشی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259360,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خامشی محترم به کنج ادب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سکوت معنادار و محترم در جایگاه ادب بهتر از آن است که با حرف‌های بیهوده خود را به زحمت بیندازی."
+        },
+        {
+            "id": 2259361,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به که گویندهٔ سقط باشی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143327,
+            "poemId": 28256,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "طباشی",
+            "plainText": "هر کجا خط مشکلی بکشند\r\nجهد کن تا برون خط باشی\r\nچون غلط بشنوی شتاب مکن\r\nتا نباید که خود غلط باشی\r\nخامشی محترم به کنج ادب\r\nبه که گوینده سقط باشی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر کجا خط مشکلی بکشند</p></div>\r\n<div class=\"m2\"><p>جهد کن تا برون خط باشی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چون غلط بشنوی شتاب مکن</p></div>\r\n<div class=\"m2\"><p>تا نباید که خود غلط باشی</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>خامشی محترم به کنج ادب</p></div>\r\n<div class=\"m2\"><p>به که گویندهٔ سقط باشی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

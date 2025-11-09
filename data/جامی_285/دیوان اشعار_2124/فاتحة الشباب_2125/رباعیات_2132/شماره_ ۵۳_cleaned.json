@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2987139,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای فضل تو دستگیر من دستم گیر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای رحمت و فضل تو که حمایتی برای من هستی، مرا دریاب که از خودم خسته و سردرگم شده‌ام. بازوی مرا بگیر و کمکم کن."
+        },
+        {
+            "id": 2987138,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سیر آمده ام ز خویشتن دستم گیر",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987153,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا چند کنم توبه و تا کی شکنم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: چند بار باید توبه کنم و تا چه زمانی این توبه را بشکنم؟ ای کسی که توبه را به من می‌دهی، دستم را بگیر!"
+        },
+        {
+            "id": 2987155,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای توبه ده توبه شکن دستم گیر",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 58144,
+            "authorName": "وریا",
+            "authorUrl": "",
+            "commentDate": "2020-08-11T15:11:57",
+            "htmlComment": "<p>این شعر رو شما تو به رباعیات ابوسعید هم نصبت دادید بالاخره نفهمیدم شعر مال کدومشونه</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 351585,
+            "poemId": 79672,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندستمگیر",
+            "plainText": "ای فضل تو دستگیر من دستم گیر\r\nسیر آمده ام ز خویشتن دستم گیر\r\nتا چند کنم توبه و تا کی شکنم\r\nای توبه ده توبه شکن دستم گیر",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای فضل تو دستگیر من دستم گیر</p></div>\r\n<div class=\"m2\"><p>سیر آمده ام ز خویشتن دستم گیر</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>تا چند کنم توبه و تا کی شکنم</p></div>\r\n<div class=\"m2\"><p>ای توبه ده توبه شکن دستم گیر</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 487670,
+                    "poemId": 79672,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh342",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۳۴۲",
+                    "htmlExcerpt": "<p>ای فضل تو دستگیر من، دستم گیر</p>\r\n<p>سیر آمده‌ام ز خویشتن، دستم گیر</p>\r\n<p>تا چند کنم توبه و تا کی شکنم</p>\r\n<p>ای توبه ده و توبه شکن، دستم گیر</p>",
+                    "targetPoemId": 20850,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

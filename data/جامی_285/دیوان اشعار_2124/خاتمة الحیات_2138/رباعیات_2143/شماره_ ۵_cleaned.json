@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002162,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نی دفع عطش ز تشنگان آب کند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نی نمی‌تواند تشنگان را سیراب کند و خواب‌آلودگان را بیدار کند."
+        },
+        {
+            "id": 3002161,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نی رفع کلال خفتگان خواب کند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002160,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حاشا که کند غیر مسبب کاری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هرگز نمی‌شود که کسی بدون دلیل کاری انجام دهد، اما او از پشت پرده، همه چیز را به راه می‌اندازد."
+        },
+        {
+            "id": 3002159,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لیکن ز پس پرده اسباب کند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352900,
+            "poemId": 80818,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ابکند",
+            "plainText": "نی دفع عطش ز تشنگان آب کند\r\nنی رفع کلال خفتگان خواب کند\r\nحاشا که کند غیر مسبب کاری\r\nلیکن ز پس پرده اسباب کند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نی دفع عطش ز تشنگان آب کند</p></div>\r\n<div class=\"m2\"><p>نی رفع کلال خفتگان خواب کند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>حاشا که کند غیر مسبب کاری</p></div>\r\n<div class=\"m2\"><p>لیکن ز پس پرده اسباب کند</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

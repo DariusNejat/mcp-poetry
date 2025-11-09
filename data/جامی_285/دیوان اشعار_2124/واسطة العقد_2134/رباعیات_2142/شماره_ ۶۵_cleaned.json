@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001978,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از دعوی و بارنامه بگرفت دلم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل من از ادعا و نارضایتی دیگران پر شده است و از حرف‌ها و شنیده‌های مردم نیز به شدت متاثر شده است."
+        },
+        {
+            "id": 3001979,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز گفت و شنید عامه بگرفت دلم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001999,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای شاه قلندران خدارا نظری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای شاه درویشان، به خدا نگاهی کن؛ چون از ریش و کلاه و عمامه دل من گرفته شده است."
+        },
+        {
+            "id": 3002001,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کز ریش و فش و عمامه بگرفت دلم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352886,
+            "poemId": 80804,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "امهبگرفتدلم",
+            "plainText": "از دعوی و بارنامه بگرفت دلم\r\nوز گفت و شنید عامه بگرفت دلم\r\nای شاه قلندران خدارا نظری\r\nکز ریش و فش و عمامه بگرفت دلم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از دعوی و بارنامه بگرفت دلم</p></div>\r\n<div class=\"m2\"><p>وز گفت و شنید عامه بگرفت دلم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ای شاه قلندران خدارا نظری</p></div>\r\n<div class=\"m2\"><p>کز ریش و فش و عمامه بگرفت دلم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

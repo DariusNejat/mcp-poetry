@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772332,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نیکبخت آنکسی که می نَبَرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: افراد خوشبختی که به خوشبختی دیگران حسادت نمی‌کنند، واقعاً خوشبخت‌اند."
+        },
+        {
+            "id": 4772333,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رشک بر نیک بختیِ دگران",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772334,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سختی روزگار نادیده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سختی‌های زندگی باعث می‌شود که انسان به مشکلات دیگران توجه کند و از آن‌ها درس بگیرد."
+        },
+        {
+            "id": 4772335,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پند گیرد ز سختیِ دگران",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558967,
+            "poemId": 125469,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ختیدگران",
+            "plainText": "نیکبخت آنکسی که می نبرد\r\nرشک بر نیک بختی دگران\r\nسختی روزگار نادیده\r\nپند گیرد ز سختی دگران",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نیکبخت آنکسی که می نَبَرد</p></div>\r\n<div class=\"m2\"><p>رشک بر نیک بختیِ دگران</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>سختی روزگار نادیده</p></div>\r\n<div class=\"m2\"><p>پند گیرد ز سختیِ دگران</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

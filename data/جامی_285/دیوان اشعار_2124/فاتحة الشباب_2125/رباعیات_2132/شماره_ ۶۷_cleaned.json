@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2987275,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از تفرقه هجر تو در حلقه جمع",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از جدایی و دوری تو، بین دوستانم، تا حدی اشک ریختم که مانند شمعی که آب می‌شود، اشکم بر زمین می‌ریزد."
+        },
+        {
+            "id": 2987274,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از بس که فشاندم اشک دوشینه چو شمع",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987273,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در دیده نماند اشک و اکنون ز دلم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در دیده‌ام دیگر جایی برای اشک نمانده و حالا از دلم، به سختی، قطرات اشک بر روی چشمانم جاری شده است."
+        },
+        {
+            "id": 2987272,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لو زاد علی العین دم فهوالدمع",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351599,
+            "poemId": 79686,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مع",
+            "plainText": "از تفرقه هجر تو در حلقه جمع\r\nاز بس که فشاندم اشک دوشینه چو شمع\r\nدر دیده نماند اشک و اکنون ز دلم\r\nلو زاد علی العین دم فهوالدمع",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از تفرقه هجر تو در حلقه جمع</p></div>\r\n<div class=\"m2\"><p>از بس که فشاندم اشک دوشینه چو شمع</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در دیده نماند اشک و اکنون ز دلم</p></div>\r\n<div class=\"m2\"><p>لو زاد علی العین دم فهوالدمع</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 43957411,
+                    "poemId": 79686,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 156,
+                    "relationOrder": 1,
+                    "poetName": "ادیب صابر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saber.gif",
+                    "fullUrl": "/saber/divan/robaee/sh51",
+                    "fullTitle": "ادیب صابر » دیوان اشعار » رباعیات » شمارهٔ ۵۱",
+                    "htmlExcerpt": "<p>تا کرد مرا گذر سماع تو به سمع</p>\r\n<p>ماننده شمع آتشینم دم و دمع</p>\r\n<p>از تاب و تپش که از تو من دارم جمع</p>\r\n<p>از جمله هر صدی یکی دارد شمع</p>",
+                    "targetPoemId": 122834,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 43957412,
+                    "poemId": 79686,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 2,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/baharestan/rowze7/sh17",
+                    "fullTitle": "جامی » بهارستان » روضهٔ هفتم (در شعر و بیان شاعران) » بخش ۱۷ - سوزنی",
+                    "htmlExcerpt": "<p>ای شادی عید چون به کام دل اع</p>\r\n<p>دایم شده محبوس درین غمکده مع</p>\r\n<p>ذورم بر اهل دل گر آزادی مح</p>\r\n<p>بوسیست به رسم عیدیم از تو طمع</p>",
+                    "targetPoemId": 83840,
+                    "targetSectionIndex": 5,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

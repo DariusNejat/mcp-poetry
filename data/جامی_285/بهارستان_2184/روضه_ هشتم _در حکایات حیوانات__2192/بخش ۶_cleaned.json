@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3004297,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شتری در صحرا چرا می کرد و از خار و خاشاک آن صحرا غذا می خورد به خاربنی رسید، چون زلف خوبان درهم و چون روی محبوبان تازه و خرم.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: یک شتر در بیابان در حال چرا بود و از گیاهان و علف‌های وحشی آنجا غذا می‌خورد. به یک توده‌ای از خاردارها رسید که مانند موهای پیچیده‌ی زیبا و چهره‌ی شاداب محبوبان به نظر می‌رسید."
+        },
+        {
+            "id": 3004273,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گردن آز دراز کرد تا از آن بهره ای گیرد دید که در میان آن افعیی حلقه کرده و سر را با دم فرا آورده، باز پس گشت و از آرزوی او بگذشت. خاربن پنداشت که احتراز وی از زخم سنان اوست و اجتناب او از تیزی دندان او.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گردن آز را دراز کرد تا از آن منفعتی ببرد، اما دید که در میان آن یک افعی حلقه زده و سرش را با دمش پوشانده است. بنابراین، او عقب‌نشینی کرد و از آرزوی خود صرف‌نظر کرد. خاربن فکر کرد که او به خاطر ترس از زخم دندان‌ها و تیزی دندان‌هایش از نزدیک شدن خودداری کرده است."
+        },
+        {
+            "id": 3004294,
+            "vOrder": 3,
+            "coupletIndex": 2,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شتر آن را دریافت، گفت: بیم من از میهمان پوشیده است نه از میزبان آشکار، و ترس من از زهر دندان مار است نه از زخم پیکان خار، اگر نه هول میهمان خوردمی میزبان را یک لقمه کردمی.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شتر این را فهمید و گفت: ترس من از میهمان پنهان است و نه از میزبان که مشخص است. همچنین، نگران زهر دندان مار هستم و نه زخم تیر خار. اگر نه، از ترس میهمان، میزبان را یک لقمه می‌کردم."
+        },
+        {
+            "id": 3004272,
+            "vOrder": 4,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر از لئیم بترسد کریم، نیست عجب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر فردی بزرگوار از عمل و خُلقیات زشت و ناپسند بترسد، جای تعجب نیست که آن فرد به خاطر طبیعت ناپاک خود چنین حسی داشته باشد، نه به خاطر ظاهر و جسم خود."
+        },
+        {
+            "id": 3004248,
+            "vOrder": 5,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز خبث نفس، نه از پشم و استخوان ترسد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3004246,
+            "vOrder": 6,
+            "coupletIndex": 4,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کسی که پا ننهد در میان خاکستر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که به خاکستر پا نمی‌گذارد، حتماً از آتش پنهان می‌ترسد."
+        },
+        {
+            "id": 3004245,
+            "vOrder": 7,
+            "coupletIndex": 4,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مقرر است که از آتش نهان ترسد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364317,
+            "poemId": 83861,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انترسد",
+            "plainText": "گر از لییم بترسد کریم نیست عجب\r\nز خبث نفس نه از پشم و استخوان ترسد\r\nکسی که پا ننهد در میان خاکستر\r\nمقرر است که از آتش نهان ترسد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گر از لئیم بترسد کریم، نیست عجب</p></div>\r\n<div class=\"m2\"><p>ز خبث نفس، نه از پشم و استخوان ترسد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کسی که پا ننهد در میان خاکستر</p></div>\r\n<div class=\"m2\"><p>مقرر است که از آتش نهان ترسد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

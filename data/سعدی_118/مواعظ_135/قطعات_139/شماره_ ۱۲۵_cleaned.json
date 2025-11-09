@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2259534,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یکی نصیحت درویش‌وار خواهم کرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: می‌خواهم یک نصیحت ساده و بی‌پیرایه به شما بکنم، البته اگر با شرایط و وضعیت زمانه همخوانی داشته باشد."
+        },
+        {
+            "id": 2259536,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگر موافق شاه زمانه می‌آید",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259544,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگرچه غالبی از دشمن ضعیف بترس",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگرچه دشمنان معمولاً ضعیف به نظر می‌رسند، اما باید از آن‌ها هراسید، زیرا ممکن است در زمان مناسب (سحر) به شدت به ما آسیب بزنند."
+        },
+        {
+            "id": 2259537,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که تیر آه سحر بر نشانه می‌آید",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143244,
+            "poemId": 28172,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انهمیاید",
+            "plainText": "یکی نصیحت درویش وار خواهم کرد\r\nاگر موافق شاه زمانه می آید\r\nاگرچه غالبی از دشمن ضعیف بترس\r\nکه تیر آه سحر بر نشانه می آید",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یکی نصیحت درویش‌وار خواهم کرد</p></div>\r\n<div class=\"m2\"><p>اگر موافق شاه زمانه می‌آید</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اگرچه غالبی از دشمن ضعیف بترس</p></div>\r\n<div class=\"m2\"><p>که تیر آه سحر بر نشانه می‌آید</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

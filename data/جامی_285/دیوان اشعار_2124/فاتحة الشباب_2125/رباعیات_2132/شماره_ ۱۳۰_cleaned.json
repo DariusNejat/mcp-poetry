@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987448,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای کرده نهان ز سایلت خوان عطا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای کسی که در پنهانی از تو درخواست می‌کنم، از دریای بخشش‌ها و نعمت‌ها به من عطا کن و مرا درخواستی بی‌جواب نگذار."
+        },
+        {
+            "id": 2987447,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دریوزه احسان و تمنای عطا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987446,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون هست دلت به مرکز عدل محیط",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی قلبت به مرکز عدالت متصل است، به همین خاطر از آن ظاهر، متوجه خطاها نمی‌شوی."
+        },
+        {
+            "id": 2987461,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زان صورت حیف را خطی خواند خطا",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351662,
+            "poemId": 79749,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "طا",
+            "plainText": "ای کرده نهان ز سایلت خوان عطا\r\nدریوزه احسان و تمنای عطا\r\nچون هست دلت به مرکز عدل محیط\r\nزان صورت حیف را خطی خواند خطا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای کرده نهان ز سایلت خوان عطا</p></div>\r\n<div class=\"m2\"><p>دریوزه احسان و تمنای عطا</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چون هست دلت به مرکز عدل محیط</p></div>\r\n<div class=\"m2\"><p>زان صورت حیف را خطی خواند خطا</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488197,
+                    "poemId": 79749,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 122,
+                    "relationOrder": 1,
+                    "poetName": "اهلی شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ahli.gif",
+                    "fullUrl": "/ahli/divan/robaee/sh15",
+                    "fullTitle": "اهلی شیرازی » دیوان اشعار » رباعیات » شمارهٔ ۱۵",
+                    "htmlExcerpt": "<p>شیرین دهنا، شکر لبا، تازه خطا،</p>\r\n<p>با چین خط تو ذکر مشکست خطا</p>\r\n<p>ما را بجز از هجر و وصال تو بکس</p>\r\n<p>نی خوف عتابست و نه امید عطا</p>",
+                    "targetPoemId": 104821,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

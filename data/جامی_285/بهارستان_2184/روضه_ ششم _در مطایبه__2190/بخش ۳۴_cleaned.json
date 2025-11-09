@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3003678,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شخصی نماز گزارد و بعد از نماز دعا کرد و در دعای خود درآمدن در بهشت و خلاصی از آتش دوزخ خواست پیرزنی در قفای او ایستاده بود و آن را می شنید، می گفت: خداوندا مرا در آنچه می خواهد شریک گردان.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شخصی به نماز ایستاد و پس از پایان آن دعا کرد و در دعا خواست که به بهشت برود و از آتش جهنم نجات یابد. در همین حین، یک پیرزن پشت سر او ایستاده بود و این دعا را می‌شنید. او گفت: «خدایا، مرا هم در آنچه که می‌خواهی شریک کن.»"
+        },
+        {
+            "id": 3003702,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون آن شخص آن را بشنید گفت: خداوندا مرا بر دار کش و به ضرب تازیانه بمیران! پیرزن گفت: خداوندا مرا بیامرز و از آنچه می طلبد نگاه دار!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی آن فرد این را شنید، از خدا خواست که او را به دار بیاویزد و با ضرب تازیانه بکشاند. اما پیرزن در مقابل از خدا خواست که او را بیامرزد و او را از آنچه آن شخص خواسته، محافظت کند."
+        },
+        {
+            "id": 3003703,
+            "vOrder": 3,
+            "coupletIndex": 2,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن شخص روی باز پس کرد که این عجب ناراست حکمی است و ناپسندیده قسمتی که در راحت و آسودگی با من انبازی و در محنت و فرسودگی از من ممتاز!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آن فرد بیان کرد که این یک حکم عجیب و ناپسند است که در زمان راحتی و آرامش با من همدم باشد، اما در زمان سختی و مشکل از من فاصله بگیرد!"
+        },
+        {
+            "id": 3003704,
+            "vOrder": 4,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نه منصف باشد آن طامع که کامی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که طمع و آرزو به دست آوردن چیزی از خداوند دارد، نمی‌تواند در قضاوت و انصاف درست عمل کند."
+        },
+        {
+            "id": 3003705,
+            "vOrder": 5,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو یابی از خدای انباز گردد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003706,
+            "vOrder": 6,
+            "coupletIndex": 4,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وگر در راه ناکامی نهی گام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر در مسیر ناکامی قدم برداری، حتی یک قدم هم از اولین گام خود عقب‌تر خواهی رفت."
+        },
+        {
+            "id": 3003707,
+            "vOrder": 7,
+            "coupletIndex": 4,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هم از گام نخستین باز گردد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364157,
+            "poemId": 83808,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انبازگردد",
+            "plainText": "نه منصف باشد آن طامع که کامی\r\nچو یابی از خدای انباز گردد\r\nوگر در راه ناکامی نهی گام\r\nهم از گام نخستین باز گردد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نه منصف باشد آن طامع که کامی</p></div>\r\n<div class=\"m2\"><p>چو یابی از خدای انباز گردد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>وگر در راه ناکامی نهی گام</p></div>\r\n<div class=\"m2\"><p>هم از گام نخستین باز گردد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

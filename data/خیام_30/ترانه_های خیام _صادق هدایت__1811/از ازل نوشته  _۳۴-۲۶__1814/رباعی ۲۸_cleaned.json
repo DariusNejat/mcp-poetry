@@ -1,0 +1,152 @@
+{
+    "verses": [
+        {
+            "id": 1941932,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "افلاک که جز غم نفزایند دگر؛",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آسمان‌ها که جز غم و اندوه چیزی به ما نمی‌دهند، دیگر در جای خود بمانند تا چیزی از ما کم نشود."
+        },
+        {
+            "id": 1941925,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نَنْهَند به جا تا نربایند دگر؛",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1941923,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نا آمدگان اگر بدانند که ما",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر کسانی که به ملاقات ما نمی‌آیند، می‌دانستند که ما در طول زمان چه سختی‌ها و رنج‌هایی را تجربه می‌کنیم، دیگر برای ملاقات ما نمی‌آمدند."
+        },
+        {
+            "id": 1941922,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از دَهْر چه می‌کشیم، نایند دگر.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 186,
+            "poemId": 50283,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » از ازل نوشته  [۳۴-۲۶] » رباعی ۲۸",
+            "poemFullUrl": "/khayyam/tarane/tkh3/sh3",
+            "audioTitle": "رباعی ۲۸",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "2bf91bf9-dc7b-4fd4-95d5-886afd5b0276",
+            "mp3FileCheckSum": "2ea2d83f8bd6cc59f12706f212e11346",
+            "mp3SizeInBytes": 186439,
+            "publishDate": "2016-07-29T00:00:00",
+            "fileLastUpdated": "2016-07-29T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50283.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/186",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 90082,
+            "authorName": "Star Stari",
+            "authorUrl": null,
+            "commentDate": "2021-11-06T21:20:48.4972742",
+            "htmlComment": "<p style=\"direction: rtl;\">با سلام رحمت بیکران بر روح زیبای حکیم عمر خیام یگانه دهر.در مورد این رباعی و رباعیاتی که گلایه از تقدیر محتوم است نشأت گرفته از علم نجوم خیام هست زیرا که منجمین با پی بردن به اسرار درجات ستارگان در افلاک و حرکات این اجرام در آسمان تقدیر انسان ها رقم میخورد و طالع وقت تولد که زیچ و زایچه نامیده می&zwnj;شود لحظه به لحظه زندگی مولود را نشان یا رقم میزند و به عقیده ی منجمان این تقدیر حتمی است والله و علم</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "22088525-69a2-4e45-378b-08d9a0e9c0b2",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 280856,
+            "poemId": 50283,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اینددگر",
+            "plainText": "افلاک که جز غم نفزایند دگر\r\nننْهند به جا تا نربایند دگر\r\nنا آمدگان اگر بدانند که ما\r\nاز دهْر چه می کشیم نایند دگر",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>افلاک که جز غم نفزایند دگر؛</p></div>\r\n<div class=\"m2\"><p>نَنْهَند به جا تا نربایند دگر؛</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نا آمدگان اگر بدانند که ما</p></div>\r\n<div class=\"m2\"><p>از دَهْر چه می‌کشیم، نایند دگر.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 309317,
+                    "poemId": 50283,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh101",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۱۰۱",
+                    "htmlExcerpt": "<p>افلاک که جز غم نفزایند دگر</p>\r\n<p>ننهند به جا تا نربایند دگر</p>\r\n<p>ناآمدگان اگر بدانند که ما</p>\r\n<p>از دهر چه می‌کشیم نایند دگر</p>",
+                    "targetPoemId": 1219,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

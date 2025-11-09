@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2259271,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حاجت خلق از در خدای برآید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خواست و نیاز مردم از در پروردگار برآورده می‌شود؛ پس کسی که به درگاه خداوند ارتباط دارد، نیازی به مراجعه به مقامات و صاحبان قدرت ندارد."
+        },
+        {
+            "id": 2259272,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مرد خدایی چکار بر در والی؟",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259273,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "راغب دنیا مشو که هیچ نیرزد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دنیا ارزش توجه و وابستگی ندارد، زیرا در برابر آرزوهای بزرگ و هماهنگ با روح انسانی، هر دو جهان هم چیزی نیستند."
+        },
+        {
+            "id": 2259258,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر دو جهان پیش چشم همت عالی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143333,
+            "poemId": 28262,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 14,
+            "ganjoorMetre": {
+                "id": 14,
+                "urlSlug": null,
+                "rhythm": "مفتعلن فاعلات مفتعلن فع (منسرح مثمن مطوی منحور)",
+                "name": null,
+                "description": null,
+                "verseCount": 11485
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "الی",
+            "plainText": "حاجت خلق از در خدای برآید\r\nمرد خدایی چکار بر در والی\r\nراغب دنیا مشو که هیچ نیرزد\r\nهر دو جهان پیش چشم همت عالی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>حاجت خلق از در خدای برآید</p></div>\r\n<div class=\"m2\"><p>مرد خدایی چکار بر در والی؟</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>راغب دنیا مشو که هیچ نیرزد</p></div>\r\n<div class=\"m2\"><p>هر دو جهان پیش چشم همت عالی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 48180568,
+                    "poemId": 28262,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 140,
+                    "relationOrder": 1,
+                    "poetName": "مجیرالدین بیلقانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/beylaghani.gif",
+                    "fullUrl": "/beylaghani/divan/molamma/sh42",
+                    "fullTitle": "مجیرالدین بیلقانی » دیوان اشعار » ملمعات » شمارهٔ ۴۲",
+                    "htmlExcerpt": "<p>قد قدم العید عائدا بجلال</p>\r\n<p>فاسق لنا قهوة بایمن فال</p>\r\n<p>عید رسید ای کنار من ز تو خالی!</p>\r\n<p>بزم بیارای و می بیاور حالی</p>\r\n<p>وجهک بدرالدجی وصدغک لیل</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 114948,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 1
+                },
+                {
+                    "id": 48180569,
+                    "poemId": 28262,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 74,
+                    "relationOrder": 2,
+                    "poetName": "صامت بروجردی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/samet.gif",
+                    "fullUrl": "/samet/ashaar-e-mosibat/sh2#bn7",
+                    "fullTitle": "صامت بروجردی » اشعار مصیبت » شمارهٔ ۲ - مولود و منقت فخر عالم(ص)",
+                    "htmlExcerpt": "<p>کرده هلا رخ دو نعمت متوالی</p>\r\n<p>موسم اردیبهشت ماه جلالی</p>\r\n<p>آمده مولود شمس مجد و معالی</p>\r\n<p>ختم رسل مقتدای دانی و عالی</p>",
+                    "targetPoemId": 76827,
+                    "targetSectionIndex": 3,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,149 @@
+{
+    "verses": [
+        {
+            "id": 3002562,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ذوالنون - قدس سره - پیش یکی از مشایخ مغرب رفت به جهت مسئله ای؟ گفت: بهر چه آمدی؟ اگر آمده ای که علم اولین و آخرین بیاموزی آن را روی نیست این همه خالق داند، و اگر آمده ای که او را جویی آنجا که اول گام برگرفتی او خود آنجا بود.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ذوالنون به یکی از استادان مغرب مراجعه کرد تا درباره موضوعی پرسش کند. استاد از او پرسید که چرا آمده‌ای؟ گفت اگر هدف تو یادگیری علم‌های اول و آخر است، این موضوع را همه مخلوق‌ها می‌دانند و نیازی به تو نیست. اما اگر آمده‌ای تا خدا را بیابی، باید بدانی که او در همان جایی که نخستین قدم را برداشت روزی وجود داشت."
+        },
+        {
+            "id": 3002561,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زین پیش برون ز خویش پنداشتمت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من پیش‌تر از خودم جدا می‌پنداشتمت و در اوج سفرم به تو فکر می‌کردم."
+        },
+        {
+            "id": 3002560,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در غایت سیر خود گمان داشتمت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002559,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اکنون که تو را یافتم آنی دانم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اکنون که تو را پیدا کرده‌ام، می‌دانم که در نخستین قدم، تو را در کنار خود آورده‌ام."
+        },
+        {
+            "id": 3002558,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کاندر قدم نخست بگذاشتمت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 29763,
+            "poemId": 83680,
+            "poemFullTitle": "جامی » بهارستان » روضهٔ نخستین (در ذکر احوال مشایخ صوفیه) » بخش ۸",
+            "poemFullUrl": "/jami/baharestan/rowze1/sh8",
+            "audioTitle": "بخش ۸",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "d0c63164-bcf9-4868-9012-921fcb423934",
+            "mp3FileCheckSum": "7e5bbe7c25101fd40c60d1a84afb66fb",
+            "mp3SizeInBytes": 869020,
+            "publishDate": "2024-12-21T23:04:04.2465662",
+            "fileLastUpdated": "2024-12-21T23:03:56.4207391",
+            "mp3Url": "https://i.ganjoor.net/ak/83680-fz-446685478.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/29763",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 363936,
+            "poemId": 83680,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "داشتمت",
+            "plainText": "زین پیش برون ز خویش پنداشتمت\r\nدر غایت سیر خود گمان داشتمت\r\nاکنون که تو را یافتم آنی دانم\r\nکاندر قدم نخست بگذاشتمت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>زین پیش برون ز خویش پنداشتمت</p></div>\r\n<div class=\"m2\"><p>در غایت سیر خود گمان داشتمت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اکنون که تو را یافتم آنی دانم</p></div>\r\n<div class=\"m2\"><p>کاندر قدم نخست بگذاشتمت</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 2478260,
+                    "poemId": 83680,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 1,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/divanj/fateha-shabab/robaee-jf/sh14",
+                    "fullTitle": "جامی » دیوان اشعار » فاتحة الشباب » رباعیات » شمارهٔ ۱۴",
+                    "htmlExcerpt": "<p>زین پیش برون ز خویش پنداشتمت</p>\r\n<p>در غایت سیر خود گمان داشتمت</p>\r\n<p>اکنون که تو را یافتم آنی دانم</p>\r\n<p>کاندر قدم نخست بگذاشتمت</p>",
+                    "targetPoemId": 79633,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

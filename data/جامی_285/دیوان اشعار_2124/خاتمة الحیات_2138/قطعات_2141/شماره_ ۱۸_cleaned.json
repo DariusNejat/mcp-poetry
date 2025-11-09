@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001783,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خامیی گر رود ز بی خردی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر نادانی سبب شود که خامی از دست برود، بهتر است که فرد به طبیعت خود برگردد و در حالت خام خود باقی بماند تا اینکه در پی پختگی و عقلانیت باشد."
+        },
+        {
+            "id": 3001782,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که به طبعش ز پخته خام به است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001781,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عفو کن عفو زانکه پیش کریم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ببخش و گذشت کن، زیرا در نظر افراد بخشنده، لذت بخشش از انتقام گرفتن بیشتر است."
+        },
+        {
+            "id": 3001780,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لذت عفو ز انتقام به است",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352801,
+            "poemId": 80719,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "امبهاست",
+            "plainText": "خامیی گر رود ز بی خردی\r\nکه به طبعش ز پخته خام به است\r\nعفو کن عفو زانکه پیش کریم\r\nلذت عفو ز انتقام به است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خامیی گر رود ز بی خردی</p></div>\r\n<div class=\"m2\"><p>که به طبعش ز پخته خام به است</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>عفو کن عفو زانکه پیش کریم</p></div>\r\n<div class=\"m2\"><p>لذت عفو ز انتقام به است</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

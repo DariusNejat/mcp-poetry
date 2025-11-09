@@ -1,0 +1,100 @@
+{
+    "verses": [
+        {
+            "id": 2260133,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صاحبدل نیک سیرت علامه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سخن از انسانی با دل نیکو و ویژگی‌های خوب است که اهمیت ظاهر را نادیده گرفته و بر باطن و اخلاق برتر تأکید می‌کند. او به جای توجه به ظواهر، به درون و نیکی‌های خود می‌پردازد و می‌گوید حتی اگر ظاهری ساده و معمولی داشته باشد، این درون اوست که ارزشمند است."
+        },
+        {
+            "id": 2260134,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گو کفش دریده باش و خلقان جامه",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146824,
+            "poemId": 31606,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "امه",
+            "plainText": "صاحبدل نیک سیرت علامه\r\nگو کفش دریده باش و خلقان جامه",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>صاحبدل نیک سیرت علامه</p></div>\r\n<div class=\"m2\"><p>گو کفش دریده باش و خلقان جامه</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 7797457,
+                    "poemId": 31606,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh617",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۶۱۷",
+                    "htmlExcerpt": "<p>هجران ترا چو گرم شد هنگامه</p>\r\n<p>بر آتش من قطره فشان از خامه</p>\r\n<p>من رفتم و مرغ روح من پیش تو ماند</p>\r\n<p>تا همچو کبوتر از تو آرد نامه</p>",
+                    "targetPoemId": 21125,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 7797458,
+                    "poemId": 31606,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 57,
+                    "relationOrder": 2,
+                    "poetName": "ابن حسام خوسفی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ebnehesam.gif",
+                    "fullUrl": "/ebnehesam/robaeebn/sh85",
+                    "fullTitle": "ابن حسام خوسفی » رباعیات » رباعی شمارهٔ ۸۵",
+                    "htmlExcerpt": "<p>چون خامه تو سیاه سازد جامه</p>\r\n<p>عنبر بارد ز نوک او برنامه</p>\r\n<p>همدست کند عطارد و پروین را</p>\r\n<p>آنجا که بنان تو بگیرد خامه</p>",
+                    "targetPoemId": 64882,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

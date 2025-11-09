@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2258720,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نفس ظالم، مثال زنبورست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نفس ستمگر مانند زنبوری است که به خاطر رفتار خود، اطرافش را به درد و رنج می‌اندازد."
+        },
+        {
+            "id": 2258721,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که جهانش ز دست می‌نالند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258722,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صبر کن تا بیوفتد روزی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: منتظر بمان تا روزی برسد که همه بر سرش پا بگذارند."
+        },
+        {
+            "id": 2258723,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که همه پای بر سرش مالند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143210,
+            "poemId": 28138,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "الند",
+            "plainText": "نفس ظالم مثال زنبورست\r\nکه جهانش ز دست می نالند\r\nصبر کن تا بیوفتد روزی\r\nکه همه پای بر سرش مالند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نفس ظالم، مثال زنبورست</p></div>\r\n<div class=\"m2\"><p>که جهانش ز دست می‌نالند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>صبر کن تا بیوفتد روزی</p></div>\r\n<div class=\"m2\"><p>که همه پای بر سرش مالند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 66413374,
+                    "poemId": 28138,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/hadighe/hdgh01/sh45#bn33",
+                    "fullTitle": "سنایی » حدیقة الحقیقه و شریعة الطریقه » الباب الاوّل: در توحید باری تعالی » بخش ۴۵ - التمثّل فی‌الرؤیاء و تعبیره و هو ثمانون رؤیا عجیبة",
+                    "htmlExcerpt": "<p>راحت آن نوع را که در مالند</p>\r\n<p>محنت آن نوع را که برکالند</p>",
+                    "targetPoemId": 49323,
+                    "targetSectionIndex": 34,
+                    "poetMorePoemsLikeThisCount": 1
+                },
+                {
+                    "id": 66413375,
+                    "poemId": 28138,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 91,
+                    "relationOrder": 2,
+                    "poetName": "سلطان ولد",
+                    "poetImageUrl": "/api/ganjoor/poet/image/valad.gif",
+                    "fullUrl": "/valad/valadname/sh21#bn12",
+                    "fullTitle": "سلطان ولد » ولدنامه » بخش ۲۱ - در بیان آنکه چنانکه موسی علیه السلام با قوت نبوت و عظمت رسالت جویای خضر علیه السلام گشته بود مولانا قدسنا الله بسره العزیز با وجود چندین فضایل و خصال و مقامات و کرامات و انوار و اسرار که در دور و طور خود بی‌نظیر بود و مثل نداشت طالب شمس الدین تبریزی قدس اللّه سره العزیز گشته بود",
+                    "htmlExcerpt": "<p>اولیاهم که صاحب حالند</p>\r\n<p>همه بر روی او چو یک خالند</p>",
+                    "targetPoemId": 87153,
+                    "targetSectionIndex": 13,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 66413376,
+                    "poemId": 28138,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 51,
+                    "relationOrder": 3,
+                    "poetName": "شاه نعمت‌الله ولی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/shahnematollah.gif",
+                    "fullUrl": "/shahnematollah/ghazalshv/sh782",
+                    "fullTitle": "شاه نعمت‌الله ولی » غزلیات » غزل شمارهٔ ۷۸۲",
+                    "htmlExcerpt": "<p>خلق دنیا مقلد قالند</p>\r\n<p>اهل عقبی مقید حالند</p>\r\n<p>ای خوشا وقت ما و آن یاران</p>\r\n<p>که منزه ز قال و از حالند</p>\r\n<p>دیگران گوشمال مال خورند</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 46757,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

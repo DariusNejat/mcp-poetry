@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 4772376,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا شود در جهان علم و عمل",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به منظور این که در دنیا علم و عمل، زیبایی دین تو را نمایان کند."
+        },
+        {
+            "id": 4772377,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شاهد دین تو جمال افزای",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772378,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زآنچه در خور نیفتدت باز ایست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از آنچه که برای تو مناسب نیست دوری کن و به چیزهایی که لایق تو نیستند، نزدیک نشو."
+        },
+        {
+            "id": 4772379,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زآنچه لایق نباشدت باز آی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558978,
+            "poemId": 125480,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114336
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "زای",
+            "plainText": "تا شود در جهان علم و عمل\r\nشاهد دین تو جمال افزای\r\nزآنچه در خور نیفتدت باز ایست\r\nزآنچه لایق نباشدت باز آی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا شود در جهان علم و عمل</p></div>\r\n<div class=\"m2\"><p>شاهد دین تو جمال افزای</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زآنچه در خور نیفتدت باز ایست</p></div>\r\n<div class=\"m2\"><p>زآنچه لایق نباشدت باز آی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 46571127,
+                    "poemId": 125480,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 147,
+                    "relationOrder": 1,
+                    "poetName": "ادیب الممالک",
+                    "poetImageUrl": "/api/ganjoor/poet/image/adib.gif",
+                    "fullUrl": "/adib/divan/manzoome/taghriz/sh23#bn3",
+                    "fullTitle": "ادیب الممالک » دیوان اشعار » منظومه‌ها » در تقریظ شاهنامه و مثنویات و قطعات دیگر » شمارهٔ ۲۳",
+                    "htmlExcerpt": "<p>نفست مشکبیز و عنبرزای</p>\r\n<p>سخنت دلربا و روح افزای</p>",
+                    "targetPoemId": 118569,
+                    "targetSectionIndex": 4,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

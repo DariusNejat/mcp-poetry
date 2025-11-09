@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2258808,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "امید خلق برآور چنانکه بتوانی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به هر اندازه که می‌توانی، امید مردم را برآورده کن، چرا که تو نیز به رحمت و آمرزش امیدوار هستی."
+        },
+        {
+            "id": 2258809,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به حکم آنکه تو را هم امید مغفرتست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258810,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که گر ز پای درآیی بدانی این معنی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر از موقعیت خود خارج شوی، درمی‌یابی که کمک به کسانی که در تنگنا هستند، چه فایده‌ای دارد."
+        },
+        {
+            "id": 2258811,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که دستگیری درماندگان چه مصلحتست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143138,
+            "poemId": 28066,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "تست",
+            "plainText": "امید خلق برآور چنانکه بتوانی\r\nبه حکم آنکه تو را هم امید مغفرتست\r\nکه گر ز پای درآیی بدانی این معنی\r\nکه دستگیری درماندگان چه مصلحتست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>امید خلق برآور چنانکه بتوانی</p></div>\r\n<div class=\"m2\"><p>به حکم آنکه تو را هم امید مغفرتست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>که گر ز پای درآیی بدانی این معنی</p></div>\r\n<div class=\"m2\"><p>که دستگیری درماندگان چه مصلحتست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

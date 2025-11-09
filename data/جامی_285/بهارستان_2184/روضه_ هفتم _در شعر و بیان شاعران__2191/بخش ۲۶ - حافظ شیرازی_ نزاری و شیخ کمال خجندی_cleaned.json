@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3004000,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حافظ شیرازی - رحمه الله تعالی، اکثر اشعار وی لطیف و مطبوع است و بعضی قریب به سرحد اعجاز غزلیات وی نسبت به غزلیات دیگران در سلاست و روانی حکم قصاید ظهیر دارد نسبت به قصاید دیگران و سلیقه شعر وی نزدیک است به سلیقه نزاری قهستانی.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: حافظ شیرازی از شاعران بزرگ است و اشعارش معمولاً زیبا و دل‌نشین هستند. برخی از غزل‌های او به قدری روان و سلیس‌اند که می‌توان آن‌ها را با اشعار دیگر شاعران مقایسه کرد. توانایی او در ساختن غزل به قدری قوی است که مشابهت‌هایی با آثار شاعرانی مانند ظهیر و نزار قهستانی دارد."
+        },
+        {
+            "id": 3004001,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اما در شعر نزاری غث و سمین بسیار است به خلاف شعر وی و چون در اشعار وی اثر تکلف ظاهر نیست وی را لسان الغیب لقب کرده اند.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در شعر نزاری، آثار کوششی بیش از حد و بی‌روحی فراوان است، اما در اشعار او چنین نشانه‌هایی دیده نمی‌شود. به همین خاطر به او لقب \"لسان الغیب\" داده‌اند."
+        },
+        {
+            "id": 3004002,
+            "vOrder": 3,
+            "coupletIndex": 2,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شیخ کمال خجندی - رحمه الله تعالی، وی در لطافت سخن و دقت معانی به مرتبه ایست که بیش از آن متصور نیست اما مبالغه در آن شعر وی را از حد سلاست بیرون برده است و از چاشنی عشق و محبت خالی مانده.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شیخ کمال خجندی، به خاطر زیبایی کلام و دقت در معانی‌اش به مرحله‌ای رسیده که فراتر از تصور است. اما اگرچه شعر او بسیار زیباست، اما در بعضی موارد به قدری از حد طبیعی خود فراتر رفته که لطافت و شیوایی‌اش را از دست داده و از عنصر عشق و محبت تهی شده است."
+        },
+        {
+            "id": 3004020,
+            "vOrder": 4,
+            "coupletIndex": 3,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در ایراد امثال و اختیار بحرهای سبک با قافیه ها و ردیفهای غریب که سهل و ممتنع است، تتبع حسن دهلوی می کند، اما آنقدر معانی لطیف که در اشعار وی است در اشعار حسن نیست و آنکه وی را دزد حسن می گویند بنابر همان تتبع تواند بود و در بعضی دیوانهای وی این فرد دیده شده است:",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: حسن دهلوی در استفاده از امثال و انتخاب وزن‌های شعری با قافیه‌ها و ردیف‌های خاص مهارت زیادی دارد و این کار برای او هم آسان است و هم سخت. اما اشعار وی دارای معانی ظریف‌تری هستند که در اشعار حسن دیده نمی‌شود. بعضی به او لقب «دزد حسن» داده‌اند که این به دلیل همان تکیه بر توانایی‌های او است و در برخی از دیوان‌های او این موضوع مشهود است."
+        },
+        {
+            "id": 3004037,
+            "vOrder": 5,
+            "coupletIndex": 4,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کس بر سر هیچ رخنه نگرفت مرا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچ‌کس به خاطر من دست به کاری نمی‌زند و این نشان می‌دهد که جذابیت من همواره تحت‌الشعاع قرار دارد."
+        },
+        {
+            "id": 3004083,
+            "vOrder": 6,
+            "coupletIndex": 4,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "معلوم همی شود که دزد حسنم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3004038,
+            "vOrder": 7,
+            "coupletIndex": 5,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و بعضی از عارفان که به صحبت شیخ کمال و خواجه حافظ هر دو رسیده بوده اند چنین فرموده اند که صحبت شیخ به از شعر وی بود، و شعر حافظ به از صحبت او.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برخی از عارفان که به گفتگوهای شیخ کمال و خواجه حافظ هر دو دسترسی داشتند، بیان کرده‌اند که مکالمات شیخ کمال از شعر حافظ بهتر بوده و شعر حافظ نیز از صحبت شیخ کمال برتر است."
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364293,
+            "poemId": 83849,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "معلومهمیشودکهدزدحسنم",
+            "plainText": "کس بر سر هیچ رخنه نگرفت مرا\r\nمعلوم همی شود که دزد حسنم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>کس بر سر هیچ رخنه نگرفت مرا</p></div>\r\n<div class=\"m2\"><p>معلوم همی شود که دزد حسنم</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

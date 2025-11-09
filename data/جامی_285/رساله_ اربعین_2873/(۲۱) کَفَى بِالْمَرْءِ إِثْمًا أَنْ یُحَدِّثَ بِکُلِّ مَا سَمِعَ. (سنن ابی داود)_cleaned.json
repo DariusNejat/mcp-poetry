@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772340,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مرد را بس همین گنه که قدم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر مردی از محدوده امن و حفاظت شده خود خارج شود، تنها همین گناه برای او کافی است."
+        },
+        {
+            "id": 4772341,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از مقرّ امان نهد بیرون",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772342,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هرچه آید درونِ روزنِ گوش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر چیزی که به گوش می‌رسد، از طریق زبان بیان می‌شود."
+        },
+        {
+            "id": 4772343,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از مَمَرِّ زبان دهد بیرون",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558969,
+            "poemId": 125471,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114336
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "هدبیرون",
+            "plainText": "مرد را بس همین گنه که قدم\r\nاز مقر امان نهد بیرون\r\nهرچه آید درون روزن گوش\r\nاز ممر زبان دهد بیرون",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>مرد را بس همین گنه که قدم</p></div>\r\n<div class=\"m2\"><p>از مقرّ امان نهد بیرون</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هرچه آید درونِ روزنِ گوش</p></div>\r\n<div class=\"m2\"><p>از مَمَرِّ زبان دهد بیرون</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

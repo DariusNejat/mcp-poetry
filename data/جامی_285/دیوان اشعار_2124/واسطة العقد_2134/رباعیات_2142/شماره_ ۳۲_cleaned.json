@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001884,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جانانه که آمد گل و گلشن همه او",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی گل و باغ و زیبایی‌ها به دنیا آمدند، همه آن زیبایی‌ها را او به وجود آورده است. در باغ، سنبل و سوسن نیز به لطف او وجود دارند."
+        },
+        {
+            "id": 3001885,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در گلشن جان سنبل و سوسن همه او",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001886,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "برداشته از میانه پندار دویی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از میان تفکر دوگانگی، هم خود را کامل یافتم و هم او را؛ من همه او هستم و او تمام من است."
+        },
+        {
+            "id": 3001887,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هم او همه گشته و هم من همه او",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352853,
+            "poemId": 80771,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نهمهاو",
+            "plainText": "جانانه که آمد گل و گلشن همه او\r\nدر گلشن جان سنبل و سوسن همه او\r\nبرداشته از میانه پندار دویی\r\nهم او همه گشته و هم من همه او",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>جانانه که آمد گل و گلشن همه او</p></div>\r\n<div class=\"m2\"><p>در گلشن جان سنبل و سوسن همه او</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>برداشته از میانه پندار دویی</p></div>\r\n<div class=\"m2\"><p>هم او همه گشته و هم من همه او</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,68 @@
+{
+    "verses": [
+        {
+            "id": 1942404,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سام نریمان (را) پرسیدند که « ای پیروزگرِ سالار! آرایشِ رزم چیست؟» جواب داد که « حمیدِ شاه (؟حمیّتِ شاه)  و دانشِ سپهبد به آرای و مبارزِ هنری که زره دارد و با کمان جنگ جوید.»",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سام نریمان را پرسیدند: «ای پیروزگر بزرگ! آرایش رزم چگونه است؟» او پاسخ داد که: «حمایت از شاه و دانش فرمانده سپاه به همراه هنرهای رزمی، به ویژه کسانی که زره دارند و با کمان می‌جنگند.»"
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 92622,
+            "authorName": "میــــرِ سلطان احمـــد",
+            "authorUrl": null,
+            "commentDate": "2021-12-27T07:19:09.2728276",
+            "htmlComment": "<p style=\"text-align: center;\">آرایـش رزم چیـسـت</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "e0344342-9489-4885-9c32-08d92a4fa5cc",
+            "replies": [
+                {
+                    "id": 112702,
+                    "authorName": "فرهود",
+                    "authorUrl": null,
+                    "commentDate": "2023-10-17T18:49:39.6087278",
+                    "htmlComment": "<p>یعنی لشکر&zwnj;آرایی، هنر جنگ و رزم، دانش لشکر چیدن.</p>",
+                    "publishStatus": "",
+                    "inReplyToId": 92622,
+                    "userId": "fcf293f5-38c7-428e-d366-08dbb04ae3a8",
+                    "replies": [],
+                    "myComment": false,
+                    "coupletIndex": -1,
+                    "coupletSummary": "",
+                    "isBookmarked": false
+                }
+            ],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 112998,
+            "authorName": "فرهود",
+            "authorUrl": null,
+            "commentDate": "2023-11-02T17:45:11.8469328",
+            "htmlComment": "<p>خلاصه به نثر امروزی:</p>\n<p>از سام نریمان که فرمانده&zwnj;ای بود که در همه جنگها پیروز می&zwnj;شد پرسیدند: جنگ و لشکر&zwnj;آرایی یعنی چه؟ پاسخ داد: غیرت شاه، دانش فرمانده درباره جنگ، سرباز جنگنده که زره داشته&zwnj;باشد و بتواند از کمان خوب استفاده&zwnj;کند.&raquo;</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "fcf293f5-38c7-428e-d366-08dbb04ae3a8",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": 0,
+            "coupletSummary": "سام نریمان (را) پرسیدند که « ...",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [],
+    "claimedByMultiplePoets": false
+}

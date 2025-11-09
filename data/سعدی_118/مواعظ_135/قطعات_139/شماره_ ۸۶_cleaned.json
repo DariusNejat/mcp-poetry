@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2258538,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگر خونی نریزد شاه عالم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر شاهی خون نریزد، باز هم خون‌های زیادی در دنیا ریخته خواهد شد."
+        },
+        {
+            "id": 2258539,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بسا خونا که در عالم بریزند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258540,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بباید کشت هر یکچند گرگی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: باید هر یک از گرگ‌ها را که زاری می‌کنند از بین برد تا سایر گرگ‌ها فرار کنند."
+        },
+        {
+            "id": 2258541,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به زاری تا دگر گرگان گریزند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143205,
+            "poemId": 28133,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ریزند",
+            "plainText": "اگر خونی نریزد شاه عالم\r\nبسا خونا که در عالم بریزند\r\nبباید کشت هر یکچند گرگی\r\nبه زاری تا دگر گرگان گریزند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>اگر خونی نریزد شاه عالم</p></div>\r\n<div class=\"m2\"><p>بسا خونا که در عالم بریزند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بباید کشت هر یکچند گرگی</p></div>\r\n<div class=\"m2\"><p>به زاری تا دگر گرگان گریزند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31516827,
+                    "poemId": 28133,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 9,
+                    "relationOrder": 1,
+                    "poetName": "عطار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/attar.gif",
+                    "fullUrl": "/attar/bolbolname/sh17#bn13",
+                    "fullTitle": "عطار » بلبل نامه » بخش ۱۷ - گفتار بلبل به حضرت سلیمان که یا نبی الله مستی ما از جام معنی است نه از می صورت",
+                    "htmlExcerpt": "<p>اگر یک قطره در حلق تو ریزند</p>\r\n<p>ز تو عقل و خرد بیرون گریزند</p>",
+                    "targetPoemId": 33678,
+                    "targetSectionIndex": 14,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31516828,
+                    "poemId": 28133,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 42,
+                    "relationOrder": 2,
+                    "poetName": "اقبال لاهوری",
+                    "poetImageUrl": "/api/ganjoor/poet/image/iqbal.gif",
+                    "fullUrl": "/iqbal/armaghan-hejaz/sh89",
+                    "fullTitle": "اقبال لاهوری » ارمغان حجاز » بخش ۸۹ - مسلمانان به خویشان در ستیزند",
+                    "htmlExcerpt": "<p>مسلمانان به خویشان در ستیزند</p>\r\n<p>بجز نقش دوئی بر دل نریزند</p>\r\n<p>بنالند از کسی خشتی بگیرد</p>\r\n<p>از آن مسجد که خود از وی گریزند</p>",
+                    "targetPoemId": 40325,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

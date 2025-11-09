@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2258534,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تشنهٔ سوخته در چشمهٔ روشن چو رسید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تشنگی که در چشمه‌ای زلال و روشن به آب رسیده، هرگز نباید فکر کند که از طغیانی ناگهانی در حال نگرانی است."
+        },
+        {
+            "id": 2258489,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تو مپندار که از سیل دمان اندیشد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258490,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ملحد گُرْسِنِه و خانهٔ خالی و طعام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کافر گرسنه به هیچ وجه به خانه خالی و خوراک عقلش اعتنا نمی‌کند و نمی‌تواند به فکر ماه رمضان بیفتد."
+        },
+        {
+            "id": 2258491,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عقل باور نکند کز رمضان اندیشد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 8758,
+            "authorName": "ناشناس",
+            "authorUrl": "",
+            "commentDate": "2015-06-19T10:00:19",
+            "htmlComment": "<p>تشنه‌ی سوخته در چشمه‌ی روشن چو رسید تو مپندار که از پیل دمان اندیشد<br />ملحد گرسنه در خانه‌ی خالی برخوان عقل باور نکند کز رمضان اندیشد</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143193,
+            "poemId": 28121,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اناندیشد",
+            "plainText": "تشنه سوخته در چشمه روشن چو رسید\r\nتو مپندار که از سیل دمان اندیشد\r\nملحد گرسنه و خانه خالی و طعام\r\nعقل باور نکند کز رمضان اندیشد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تشنهٔ سوخته در چشمهٔ روشن چو رسید</p></div>\r\n<div class=\"m2\"><p>تو مپندار که از سیل دمان اندیشد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ملحد گُرْسِنِه و خانهٔ خالی و طعام</p></div>\r\n<div class=\"m2\"><p>عقل باور نکند کز رمضان اندیشد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31514903,
+                    "poemId": 28121,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 7,
+                    "relationOrder": 1,
+                    "poetName": "سعدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saadi.gif",
+                    "fullUrl": "/saadi/golestan/gbab1/sh40",
+                    "fullTitle": "سعدی » گلستان » باب اول در سیرت پادشاهان » حکایت شمارهٔ ۴۰",
+                    "htmlExcerpt": "<p>تشنهٔ سوخته در چشمهٔ روشن چو رسید</p>\r\n<p>تو مپندار که از پیل دمان اندیشد</p>\r\n<p>ملحد گرسنه در خانهٔ خالی بر خوان </p>\r\n<p>عقل باور نکند کز رمضان اندیشد</p>",
+                    "targetPoemId": 41333,
+                    "targetSectionIndex": 2,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

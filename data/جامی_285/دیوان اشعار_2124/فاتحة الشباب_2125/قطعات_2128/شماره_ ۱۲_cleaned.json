@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985542,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر چند زند لاف کرم مرد درم دوست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هرچند که مردی خود را سخاوتمند و بخشنده نشان دهد، اما اگر دوستی نداشته باشد، نمی‌تواند از در او چیزی درخواست کند یا کمکی بگیرد."
+        },
+        {
+            "id": 2985541,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دریوزه احسان ز در او نتوان کرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985540,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دیرین مثلی هست که از فضله حیوان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مثل قدیمی وجود دارد که می‌گوید از فضولات حیوانی می‌توان نارنج درست کرد، اما نمی‌توان بوی خوشی از آن توقع داشت. این بیان به این معناست که از مواد نامطلوب نمی‌توان نتیجه‌ای مثبت و خوشایند بدست آورد."
+        },
+        {
+            "id": 2985539,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نارنج توان ساخت ولی بو نتوان کرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351268,
+            "poemId": 79558,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 10,
+            "ganjoorMetre": {
+                "id": 10,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعولن (هزج مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 53273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ونتوانکرد",
+            "plainText": "هر چند زند لاف کرم مرد درم دوست\r\nدریوزه احسان ز در او نتوان کرد\r\nدیرین مثلی هست که از فضله حیوان\r\nنارنج توان ساخت ولی بو نتوان کرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر چند زند لاف کرم مرد درم دوست</p></div>\r\n<div class=\"m2\"><p>دریوزه احسان ز در او نتوان کرد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دیرین مثلی هست که از فضله حیوان</p></div>\r\n<div class=\"m2\"><p>نارنج توان ساخت ولی بو نتوان کرد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3002109,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای نطق تو آب زندگی را منبع",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای سخن تو مانند آبی حیات است که در هر نفس تو گنجی باارزش نهفته است."
+        },
+        {
+            "id": 3002110,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در هر نفست نفیس گنجی مودع",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002095,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آلوده مکن دهان بما لا یعنی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دهانت را به سخنان بی‌معنا آلوده نکن و زبانت را به حرف‌هایی که فایده‌ای ندارد، خسته نکن."
+        },
+        {
+            "id": 3002111,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فرسوده مکن زبان بما لاینفع",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352872,
+            "poemId": 80790,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ع",
+            "plainText": "ای نطق تو آب زندگی را منبع\r\nدر هر نفست نفیس گنجی مودع\r\nآلوده مکن دهان بما لا یعنی\r\nفرسوده مکن زبان بما لاینفع",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای نطق تو آب زندگی را منبع</p></div>\r\n<div class=\"m2\"><p>در هر نفست نفیس گنجی مودع</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>آلوده مکن دهان بما لا یعنی</p></div>\r\n<div class=\"m2\"><p>فرسوده مکن زبان بما لاینفع</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 494689,
+                    "poemId": 80790,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh381",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۳۸۱",
+                    "htmlExcerpt": "<p>گشتی به وقوف بر مواقف قانع</p>\r\n<p>شد قصد مقاصدت ز مقصد مانع</p>\r\n<p>هرگز نشود تا نکنی کشف حجب</p>\r\n<p>انوار حقیقت از مطالع طالع</p>",
+                    "targetPoemId": 20889,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

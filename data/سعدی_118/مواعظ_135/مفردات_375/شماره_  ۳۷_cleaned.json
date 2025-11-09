@@ -1,0 +1,83 @@
+{
+    "verses": [
+        {
+            "id": 2260138,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ناامید از در رحمت به کجا شاید رفت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای پروردگارا، ناامید از رحمتت کجا می‌توان رفت؟ کسی که از اشتباهاتش پشیمان است و هزار بار از تو طلب بخشش می‌کند."
+        },
+        {
+            "id": 2260137,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یارب از هر چه خطا رفت هزار استغفار",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 112572,
+            "authorName": "فاطمه دِل سَبُک (مهر۱۳۲۵ - تیر۱۴۰۲/یزد)",
+            "authorUrl": null,
+            "commentDate": "2023-10-11T20:38:00.2552046",
+            "htmlComment": "<p>یا رب از درِ رحمت به کجا شاید رفت?!</p>\r\n<p>شاید: ممکن,امکان&nbsp;</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "7d8f807d-2f0b-496a-481c-08d9555377a0",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 146799,
+            "poemId": 31581,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یاربازهرچهخطارفتهزاراستغفار",
+            "plainText": "ناامید از در رحمت به کجا شاید رفت\r\nیارب از هر چه خطا رفت هزار استغفار",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ناامید از در رحمت به کجا شاید رفت</p></div>\r\n<div class=\"m2\"><p>یارب از هر چه خطا رفت هزار استغفار</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3003459,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بهلول را گفتند: دیوانگان بصره را بشمار گفت: آن از حیز شمار بیرون است، اگر گویید عاقلان را بشمارم که معدودی چند بیش نیستند.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به بهلول گفتند که تعداد دیوانگان بصره را بشمارد. او پاسخ داد که این کار از حیطه شمارش خارج است، چرا که اگر بخواهید عاقلان را بشمارید، تعدادشان بسیار کم است."
+        },
+        {
+            "id": 3003461,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هرکه عاقل بینی او را بهره است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر فرد باهوشی را ببینی، می‌دانی که او از زمان خود بهره‌برداری درست می‌کند و از احمق بودن دور است."
+        },
+        {
+            "id": 3003470,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نقد وقت از مایه دیوانگی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003462,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "می زید از آفتاب حادثات",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آفتاب خوشی‌ها در سایهٔ دیوانگی می‌تابد و زندگی را پر از شادی می‌کند."
+        },
+        {
+            "id": 3003463,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شادمان در سایه دیوانگی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364116,
+            "poemId": 83779,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 6,
+            "ganjoorMetre": {
+                "id": 6,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+                "name": null,
+                "description": null,
+                "verseCount": 139484
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ایهدیوانگی",
+            "plainText": "هرکه عاقل بینی او را بهره است\r\nنقد وقت از مایه دیوانگی\r\nمی زید از آفتاب حادثات\r\nشادمان در سایه دیوانگی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هرکه عاقل بینی او را بهره است</p></div>\r\n<div class=\"m2\"><p>نقد وقت از مایه دیوانگی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>می زید از آفتاب حادثات</p></div>\r\n<div class=\"m2\"><p>شادمان در سایه دیوانگی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

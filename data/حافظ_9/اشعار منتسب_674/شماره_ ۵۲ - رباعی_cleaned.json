@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 1940704,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شب رفت به پایان و حکایت باقیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شب به پایان رسیده و داستان هنوز ادامه دارد. ما از تو سپاس نگفتیم و دلخوری‌ها و شکایت‌ها هنوز باقی است."
+        },
+        {
+            "id": 1940703,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شکر تو نگفتیم و شکایت باقیست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1940702,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گستاخی ما ز حد برون رفت ولی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بدخلقانی ما به میزان زیادی فراتر از حد خود رفته‌است، اما سپاس خدا را که این داستان هنوز ادامه دارد."
+        },
+        {
+            "id": 1940701,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "المنة لله که حکایت باقیست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 350120,
+            "poemId": 78324,
+            "poem": null,
+            "poetId": 2,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "کایتباقیست",
+            "plainText": "شب رفت به پایان و حکایت باقیست\r\nشکر تو نگفتیم و شکایت باقیست\r\nگستاخی ما ز حد برون رفت ولی\r\nالمنة لله که حکایت باقیست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>شب رفت به پایان و حکایت باقیست</p></div>\r\n<div class=\"m2\"><p>شکر تو نگفتیم و شکایت باقیست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گستاخی ما ز حد برون رفت ولی</p></div>\r\n<div class=\"m2\"><p>المنة لله که حکایت باقیست</p></div></div>",
+            "poemFormat": 1,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

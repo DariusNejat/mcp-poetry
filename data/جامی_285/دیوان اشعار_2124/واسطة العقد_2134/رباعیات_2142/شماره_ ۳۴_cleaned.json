@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3001855,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دیوانه شکل دین برانداز توام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من به شکل دیوانه‌وار تحت تأثیر دین و ایمان تو هستم و به زیبایی دو لب تو که آهنگ می‌سازند، مجذوب شده‌ام."
+        },
+        {
+            "id": 3001856,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مفتون دو لعل نغمه پرداز توام",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001857,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای وای من آن زمان که ماند محروم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای وای بر من! وقتی که چشمانم از زیبایی تو و گوش‌هایم از آواز تو محروم بمانند."
+        },
+        {
+            "id": 3001858,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دیده ز جمال و گوش ازآواز توام",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352855,
+            "poemId": 80773,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ازتوام",
+            "plainText": "دیوانه شکل دین برانداز توام\r\nمفتون دو لعل نغمه پرداز توام\r\nای وای من آن زمان که ماند محروم\r\nدیده ز جمال و گوش ازآواز توام",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دیوانه شکل دین برانداز توام</p></div>\r\n<div class=\"m2\"><p>مفتون دو لعل نغمه پرداز توام</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ای وای من آن زمان که ماند محروم</p></div>\r\n<div class=\"m2\"><p>دیده ز جمال و گوش ازآواز توام</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 69480336,
+                    "poemId": 80773,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 17,
+                    "relationOrder": 1,
+                    "poetName": "مسعود سعد سلمان",
+                    "poetImageUrl": "/api/ganjoor/poet/image/masood.gif",
+                    "fullUrl": "/masood/divan-masood/robaeemss/sh265",
+                    "fullTitle": "مسعود سعد سلمان » دیوان اشعار » رباعیات » شمارهٔ ۲۶۵",
+                    "htmlExcerpt": "<p>دلخسته چشم ناوک انداز توام</p>\r\n<p>جان بسته چنگ بلبل آواز توام</p>\r\n<p>مولا و غلام کشی و ناز توام</p>\r\n<p>من رنجه ز موی بند غماز توام</p>",
+                    "targetPoemId": 64422,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

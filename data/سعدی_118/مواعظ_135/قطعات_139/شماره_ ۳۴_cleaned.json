@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2259016,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای نفس چون وظیفهٔ روزی مقررست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای جان تو که سرنوشت و روزی تو مشخص شده است، آزاد و رها باش تا زمانی که زندگی ادامه دارد."
+        },
+        {
+            "id": 2259017,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آزاد باش تا نفسی روزگار هست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259018,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از پیری و شکستگیت هیچ باک نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نگران پیری و آسیب‌دیدگیت نباش، زیرا جوانی و خوشبختی از سوی خداوند در کمین توست."
+        },
+        {
+            "id": 2259019,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون دولت جوان خداوندگار هست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 28212,
+            "poemId": 28081,
+            "poemFullTitle": "سعدی » مواعظ » قطعات » شمارهٔ ۳۴",
+            "poemFullUrl": "/saadi/mavaez/ghete2/sh34",
+            "audioTitle": "شمارهٔ ۳۴",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "86bed5d2-3232-4e3f-8d0e-8d3d4b6706ba",
+            "mp3FileCheckSum": "f71e6e014ebb7d4cf934776987d88fb1",
+            "mp3SizeInBytes": 696039,
+            "publishDate": "2024-08-03T23:07:14.1740889",
+            "fileLastUpdated": "2024-08-03T23:07:01.4742935",
+            "mp3Url": "https://i.ganjoor.net/aj/28081-fz-487668484.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/28212",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143153,
+            "poemId": 28081,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "گارهست",
+            "plainText": "ای نفس چون وظیفه روزی مقررست\r\nآزاد باش تا نفسی روزگار هست\r\nاز پیری و شکستگیت هیچ باک نیست\r\nچون دولت جوان خداوندگار هست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای نفس چون وظیفهٔ روزی مقررست</p></div>\r\n<div class=\"m2\"><p>آزاد باش تا نفسی روزگار هست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از پیری و شکستگیت هیچ باک نیست</p></div>\r\n<div class=\"m2\"><p>چون دولت جوان خداوندگار هست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

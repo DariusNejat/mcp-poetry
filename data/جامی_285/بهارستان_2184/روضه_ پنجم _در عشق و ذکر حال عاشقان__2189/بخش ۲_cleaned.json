@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3003233,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "میان دو خردمند سخن عشق می رفت، یکی گفت: خاصیت عشق همیشه بلا و رنج است و عاشق همه وقت محنتکش و بلاسنج. دیگری گفت: خاموش باش همانا که تو هرگز آشتی بعد از جنگ ندیده ای و چاشنی وصال بعد از فراق نچشیده ای. هیچ کس از صافی دلان عشق پیشه لطیفتر نیست و از گران جانان دور ازین اندیشه کثیفتر نی.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در میان دو انسان دانا درباره عشق گفتگو می‌شد. یکی از آن‌ها گفت که ویژگی عشق همیشه درد و رنج است و عاشق همواره باید سختی‌ها را تحمل کند. اما دیگری پاسخ داد که سکوت کن، زیرا تو هرگز آشتی پس از جنگ را ندیده‌ای و طعم وصال پس از جدایی را نچشیده‌ای. هیچ کس در دل پاکان به عشق ورزی لطیف‌تر نیست و کسی که از این تفکر ناپاک دور باشد، از جان‌های با ارزش‌تر است."
+        },
+        {
+            "id": 3003232,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پرتو شاهد عشق است جمال دل مرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: پر تو عشق را نشان می‌دهد، اما زیبایی دل مردی که عاشق است، چگونه می‌تواند به زیبایی کسی که در دل او جایی ندارد، تمایل پیدا کند؟"
+        },
+        {
+            "id": 3003231,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کی کند میل جمال آن که به دل نیست جمیل",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003230,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر بدین قاعده حجت طلبد نادانی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر نادانی بخواهد به این قاعده دلیل بیاورد، دلیل من همین بس است: هر چیزی به نوع خود تمایل دارد."
+        },
+        {
+            "id": 3003229,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حجتم بس بود: الجنس الی جنس یمیل",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364070,
+            "poemId": 83763,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "میل",
+            "plainText": "پرتو شاهد عشق است جمال دل مرد\r\nکی کند میل جمال آن که به دل نیست جمیل\r\nگر بدین قاعده حجت طلبد نادانی\r\nحجتم بس بود الجنس الی جنس یمیل",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>پرتو شاهد عشق است جمال دل مرد</p></div>\r\n<div class=\"m2\"><p>کی کند میل جمال آن که به دل نیست جمیل</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر بدین قاعده حجت طلبد نادانی</p></div>\r\n<div class=\"m2\"><p>حجتم بس بود: الجنس الی جنس یمیل</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001927,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا پیش تو ای شمع چگل مردودم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تا وقتی که تویی، من مانند شمعی هستم که در پیش تو قرار دارد و اگرچه دلم از سوختن پر شده، اما هنوز به تعداد اندکی شبانروز می‌سوزم و درد می‌کشم."
+        },
+        {
+            "id": 3001962,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با دود دل از سوختگان معدودم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001928,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از آه دل ایستاده بر سر دودم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از درد و اندوه قلبی‌ام، حالتی به من دست داده است که مانند دودی ایستاده‌ام. به‌راستی که این آه و ناله، من را به حالتی خاص رسانده و مرا به وجود آورده است."
+        },
+        {
+            "id": 3001947,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از آه همانا الف ممدودم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352831,
+            "poemId": 80749,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "دودم",
+            "plainText": "تا پیش تو ای شمع چگل مردودم\r\nبا دود دل از سوختگان معدودم\r\nاز آه دل ایستاده بر سر دودم\r\nاز آه همانا الف ممدودم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا پیش تو ای شمع چگل مردودم</p></div>\r\n<div class=\"m2\"><p>با دود دل از سوختگان معدودم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از آه دل ایستاده بر سر دودم</p></div>\r\n<div class=\"m2\"><p>از آه همانا الف ممدودم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

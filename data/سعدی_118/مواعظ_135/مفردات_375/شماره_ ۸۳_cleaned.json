@@ -1,0 +1,60 @@
+{
+    "verses": [
+        {
+            "id": 2260292,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 16,
+            "sectionIndex2": 5,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و رب غلام صائم بطنه خلا",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: اگر کسی بر سر سفره افطار نشسته و شکمش خالی باشد، ولی در دلیلی به خاطر گناهی که کرده، برنجش پر شده باشد، به او نمی‌گویند که به این دلیل خوشبخت است."
+        },
+        {
+            "id": 2260286,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 16,
+            "sectionIndex2": 5,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و میزانه من سؤ فعلته امتلا",
+            "languageId": 2,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 563951,
+            "poemId": 125545,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 16,
+            "number": 16,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": null,
+            "ganjoorMetre": null,
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لا",
+            "plainText": "و رب غلام صایم بطنه خلا\r\nو میزانه من سؤ فعلته امتلا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>و رب غلام صائم بطنه خلا</p></div>\r\n<div class=\"m2\"><p>و میزانه من سؤ فعلته امتلا</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": "ar",
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

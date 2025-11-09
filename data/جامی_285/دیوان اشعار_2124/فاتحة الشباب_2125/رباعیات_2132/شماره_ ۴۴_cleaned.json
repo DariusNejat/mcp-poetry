@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2987192,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عاشق چو شوی تیغ به سر باید خورد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی عاشق می‌شوی، باید با مشکلات و دردها مواجه شوی، زیرا گاهی اوقات تلخی‌ها و دشواری‌ها هم مانند شیرینی خوشایند و قابل تحمل هستند."
+        },
+        {
+            "id": 2987193,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زهری که رسد همچو شکر باید خورد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987194,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر چند تو را بر جگر آبی نبود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: با وجود اینکه تو هیچ تمایلی به من نداری، اما من باید همچنان درد و رنج خود را تحمل کنم و به پیشرفت ادامه دهم."
+        },
+        {
+            "id": 2987210,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دریا دریا خون جگر باید خورد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351576,
+            "poemId": 79663,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ربایدخورد",
+            "plainText": "عاشق چو شوی تیغ به سر باید خورد\r\nزهری که رسد همچو شکر باید خورد\r\nهر چند تو را بر جگر آبی نبود\r\nدریا دریا خون جگر باید خورد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>عاشق چو شوی تیغ به سر باید خورد</p></div>\r\n<div class=\"m2\"><p>زهری که رسد همچو شکر باید خورد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هر چند تو را بر جگر آبی نبود</p></div>\r\n<div class=\"m2\"><p>دریا دریا خون جگر باید خورد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 43081316,
+                    "poemId": 79663,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh216",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۲۱۶",
+                    "htmlExcerpt": "<p>عاشق چو شوی تیغ به سر باید خورد</p>\r\n<p>زهری که رسد همچو شکر باید خورد</p>\r\n<p>هر چند ترا بر جگر آبی نبود</p>\r\n<p>دریا دریا خون جگر باید خورد</p>",
+                    "targetPoemId": 20724,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 43081317,
+                    "poemId": 79663,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 192,
+                    "relationOrder": 2,
+                    "poetName": "ظهیری سمرقندی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/zahiri.gif",
+                    "fullUrl": "/zahiri/sendbad/sh22",
+                    "fullTitle": "ظهیری سمرقندی » سندبادنامه » بخش ۲۲ - داستان زن بازرگان با شوهر خویش",
+                    "htmlExcerpt": "<p>امروز جهان را چو شکر باید خورد</p>\r\n<p>آید روزی که خود جگر باید خورد</p>",
+                    "targetPoemId": 140583,
+                    "targetSectionIndex": 2,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 43081318,
+                    "poemId": 79663,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 117,
+                    "relationOrder": 3,
+                    "poetName": "اوحدالدین کرمانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhad.gif",
+                    "fullUrl": "/ouhad/robaee/bab1/sh153",
+                    "fullTitle": "اوحدالدین کرمانی » دیوان رباعیات » الباب الاول: فی التوحید و التقدیس و الذکر و نعت النبوة » شمارهٔ  ۱۵۳ - الرّضا و التّسلیم",
+                    "htmlExcerpt": "<p>ای دل نه همه ساله شکر باید خورد</p>\r\n<p>بسیار شکر که برحذر باید خورد</p>\r\n<p>ما سینه و گرد ران بسی ردّ کردیم</p>\r\n<p>تا لاجرم امروز جگر باید خورد</p>",
+                    "targetPoemId": 97446,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

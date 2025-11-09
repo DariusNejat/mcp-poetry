@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 1940700,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یا کار به کام دل مجروح شود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: یا اینکه آرزوهایم برآورده می‌شود و دل زخم‌خورده‌ام به آرامش می‌رسد، یا اینکه روح من بدون هیچ ملک و مانی رها می‌شود."
+        },
+        {
+            "id": 1940699,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یا ملک دلم بی ملک روح شود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1940698,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "امید من آن است به درگاه خدا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من امیدوارم که دروازه‌های خوشبختی به روی همه مردم به لطف خدا باز شود."
+        },
+        {
+            "id": 1940697,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کابواب سعادت همه مفتوح شود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 350121,
+            "poemId": 78325,
+            "poem": null,
+            "poetId": 2,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وحشود",
+            "plainText": "یا کار به کام دل مجروح شود\r\nیا ملک دلم بی ملک روح شود\r\nامید من آن است به درگاه خدا\r\nکابواب سعادت همه مفتوح شود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یا کار به کام دل مجروح شود</p></div>\r\n<div class=\"m2\"><p>یا ملک دلم بی ملک روح شود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>امید من آن است به درگاه خدا</p></div>\r\n<div class=\"m2\"><p>کابواب سعادت همه مفتوح شود</p></div></div>",
+            "poemFormat": 1,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 71892914,
+                    "poemId": 78325,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 172,
+                    "relationOrder": 1,
+                    "poetName": "فیاض لاهیجی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/fayyaz.gif",
+                    "fullUrl": "/fayyaz/divan/robaee/sh62",
+                    "fullTitle": "فیاض لاهیجی » دیوان اشعار » رباعیات » شمارهٔ ۶۲",
+                    "htmlExcerpt": "<p>گر مشکل حشر بر تو مفتوح شود</p>\r\n<p>تو نوح و تن تو کشتی نوح شود</p>\r\n<p>امروز چنین که روح تو تن شده است</p>\r\n<p>فردا چه عجب تن تو گر روح شود!</p>",
+                    "targetPoemId": 133405,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

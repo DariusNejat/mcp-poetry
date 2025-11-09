@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2258706,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آنکه در حضرت بیچون تو قربی دارد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که در نزد پروردگار بدون قید و شرط مقام و نزدیکی دارد، حتی اگر همه جهان هم به او بی‌توجهی کنند، هیچ کمبودی در مقام او به وجود نخواهد آمد."
+        },
+        {
+            "id": 2258707,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر جهانی به هم آید به بعیدش نکنند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258708,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وآنکه در نامهٔ او خامهٔ بدبختی تست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آن کسی که سرنوشتش در تقدیر نوشته شده و بدبختی به او تعلق گرفته، حتی اگر تمام مردم تلاش کنند تا او را خوشبخت کنند، نمی‌توانند موفق شوند."
+        },
+        {
+            "id": 2258709,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر همه خلق بکوشند سعیدش نکنند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143216,
+            "poemId": 28144,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "عیدشنکنند",
+            "plainText": "آنکه در حضرت بیچون تو قربی دارد\r\nگر جهانی به هم آید به بعیدش نکنند\r\nوآنکه در نامه او خامه بدبختی تست\r\nگر همه خلق بکوشند سعیدش نکنند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>آنکه در حضرت بیچون تو قربی دارد</p></div>\r\n<div class=\"m2\"><p>گر جهانی به هم آید به بعیدش نکنند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>وآنکه در نامهٔ او خامهٔ بدبختی تست</p></div>\r\n<div class=\"m2\"><p>گر همه خلق بکوشند سعیدش نکنند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

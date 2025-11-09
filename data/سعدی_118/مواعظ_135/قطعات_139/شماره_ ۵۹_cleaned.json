@@ -1,0 +1,124 @@
+{
+    "verses": [
+        {
+            "id": 2258568,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دیو اگر صومعه داری کند اندر ملکوت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر دیوی در صومعه‌ای وجود داشته باشد، در آسمان‌ها همانند ابلیس عمل می‌کند و ذات او همچنان که بود، باقی است."
+        },
+        {
+            "id": 2258569,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همچو ابلیس همان طینت ماضی دارد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258570,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ناکسست آنکه به دراعه و دستار کسست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که ظاهراً در لباس قاضی و با نشانه‌های احترام و اقتدار دیده می‌شود، ممکن است از درون دزد و فاسد باشد. این مطلب نشان‌دهنده آن است که ظاهر یک فرد نباید نشانه‌ای بر صداقت یا صلاحیت او باشد."
+        },
+        {
+            "id": 2258571,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دزد دزدست وگر جامهٔ قاضی دارد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 8785,
+            "authorName": "سیاوش",
+            "authorUrl": "",
+            "commentDate": "2015-06-19T04:55:01",
+            "htmlComment": "<p>ناکسست آنکه به دراعه و دستار کسست<br />دزد دزدست وگر جامهٔ قاضی دارد<br />مثل معروفی است</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 70718,
+            "authorName": "Hamid Azhdehfar",
+            "authorUrl": "",
+            "commentDate": "2017-05-28T15:56:58",
+            "htmlComment": "<p>دزد دزدست اگر کسوت قاضی دارد</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "a8306089-ac0a-4799-f9ae-08da9a1693f7",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143178,
+            "poemId": 28106,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اضیدارد",
+            "plainText": "دیو اگر صومعه داری کند اندر ملکوت\r\nهمچو ابلیس همان طینت ماضی دارد\r\nناکسست آنکه به دراعه و دستار کسست\r\nدزد دزدست وگر جامه قاضی دارد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دیو اگر صومعه داری کند اندر ملکوت</p></div>\r\n<div class=\"m2\"><p>همچو ابلیس همان طینت ماضی دارد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ناکسست آنکه به دراعه و دستار کسست</p></div>\r\n<div class=\"m2\"><p>دزد دزدست وگر جامهٔ قاضی دارد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3002328,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "توبه در عشق یا ورع در می",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: توبه کردن در عشق یا دوری از شراب فقط باعث می‌شود که دل‌تنگی و دردسر بیشتری به وجود آید، و به نوعی تلخی ایجاد کند."
+        },
+        {
+            "id": 3002327,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جام جامی شکست وای به وی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352959,
+            "poemId": 80877,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 31,
+            "ganjoorMetre": {
+                "id": 31,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن مفاعیلن (هزج مسدس اخرب مقبوض)",
+                "name": null,
+                "description": null,
+                "verseCount": 6386
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ی",
+            "plainText": "توبه در عشق یا ورع در می\r\nجام جامی شکست وای به وی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>توبه در عشق یا ورع در می</p></div>\r\n<div class=\"m2\"><p>جام جامی شکست وای به وی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 64192003,
+                    "poemId": 80877,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 15,
+                    "relationOrder": 1,
+                    "poetName": "فرخی سیستانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/farrokhi.gif",
+                    "fullUrl": "/farrokhi/divanf/ghetefk/sh34",
+                    "fullTitle": "فرخی سیستانی » دیوان اشعار » قطعات و ابیات بازماندهٔ قصاید » شمارهٔ ۳۴ - همو راست",
+                    "htmlExcerpt": "<p>بر وعده مرا شکیب فرمایی</p>\r\n<p>تا کی کنم ای صنم شکیبایی</p>\r\n<p>از بهر سه بوسه مستمندی را</p>\r\n<p>خواهی که سه سال صبر فرمایی</p>\r\n<p>راز دل خویش با تو بگشادم</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 62829,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 64192004,
+                    "poemId": 80877,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 107,
+                    "relationOrder": 2,
+                    "poetName": "جمال‌الدین عبدالرزاق",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jamal.gif",
+                    "fullUrl": "/jamal/divan/ghaside/sh133",
+                    "fullTitle": "جمال‌الدین عبدالرزاق » دیوان اشعار » قصاید » شمارهٔ  ۱۳۳ - در مدح رکن الدین مسعود نورالله قبره",
+                    "htmlExcerpt": "<p>بس خرم و فرخست این اضحی</p>\r\n<p>بر حاکم شرع و خواجه دنیی</p>\r\n<p>صدر همه شرق رکن دین مسعود</p>\r\n<p>آن بحر سخا و عالم معنی</p>\r\n<p>حری که سخا ببحر می گوید</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 94652,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 64192005,
+                    "poemId": 80877,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 106,
+                    "relationOrder": 3,
+                    "poetName": "ابن یمین",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ebneyamin.gif",
+                    "fullUrl": "/ebneyamin/divan/arabi/sh71",
+                    "fullTitle": "ابن یمین » دیوان اشعار » اشعار عربی » شمارهٔ ٧١ - ملمع",
+                    "htmlExcerpt": "<p>قد اشرقت القلوب بالانوار</p>\r\n<p>اذ نورت الریاض بالانوار</p>\r\n<p>بلبل بصبوح از سر مستی میگفت</p>\r\n<p>در موسم گل حرام شد هشیاری</p>",
+                    "targetPoemId": 94504,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 64192006,
+                    "poemId": 80877,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 93,
+                    "relationOrder": 4,
+                    "poetName": "رضاقلی خان هدایت",
+                    "poetImageUrl": "/api/ganjoor/poet/image/rhedayat.gif",
+                    "fullUrl": "/rhedayat/riazolarefin/rowze1/sh45#bn34",
+                    "fullTitle": "رضاقلی خان هدایت » تذکرهٔ ریاض العارفین » روضهٔ اول در نگارش احوال مشایخ و عارفین » بخش ۴۵ - جلال الدین بلخی معروف به مولوی معنوی",
+                    "htmlExcerpt": "<p>جهان چون تو مرغی ندید و نبیند</p>\r\n<p>که هم فوق بامی و هم در سرایی</p>",
+                    "targetPoemId": 88154,
+                    "targetSectionIndex": 34,
+                    "poetMorePoemsLikeThisCount": 1
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2256564,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دریاب کزین جهان گذر خواهد بود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به یاد داشته باش که این دنیا گذراست و وضعیتی که امروزه داریم، به شکل دیگری در آینده خواهد بود."
+        },
+        {
+            "id": 2256565,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وین حال به صورتی دگر خواهد بود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256644,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر خود همه خلق زیردستان تواند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر همه مردم زیر دست او باشند، پس قدرت ملک‌الموت بر او تسلط خواهد یافت."
+        },
+        {
+            "id": 2256645,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دست ملک‌الموت زبر خواهد بود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 102101,
+            "poemId": 10628,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رخواهدبود",
+            "plainText": "دریاب کزین جهان گذر خواهد بود\r\nوین حال به صورتی دگر خواهد بود\r\nگر خود همه خلق زیردستان تواند\r\nدست ملک الموت زبر خواهد بود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دریاب کزین جهان گذر خواهد بود</p></div>\r\n<div class=\"m2\"><p>وین حال به صورتی دگر خواهد بود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر خود همه خلق زیردستان تواند</p></div>\r\n<div class=\"m2\"><p>دست ملک‌الموت زبر خواهد بود</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 42829,
+                    "poemId": 10628,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 9,
+                    "relationOrder": 1,
+                    "poetName": "عطار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/attar.gif",
+                    "fullUrl": "/attar/mokhtarname/bb9/sh39",
+                    "fullTitle": "عطار » مختارنامه » باب نهم: در مقام حیرت و سرگشتگی » شمارهٔ ۳۹",
+                    "htmlExcerpt": "<p>چندان که مرا عقل و بصر خواهد بود</p>\r\n<p>در تیهِ تحیرم سفر خواهد بود</p>\r\n<p>امروز درین شیوه که من میبینم</p>\r\n<p>گر قند خورم خون جگر خواهد بود</p>",
+                    "targetPoemId": 34434,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 3
+                },
+                {
+                    "id": 42830,
+                    "poemId": 10628,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 29,
+                    "relationOrder": 2,
+                    "poetName": "محتشم کاشانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/mohtasham.gif",
+                    "fullUrl": "/mohtasham/divan-moh/robaee-moh/sh37",
+                    "fullTitle": "محتشم کاشانی » دیوان اشعار » رباعیات » رباعی شمارهٔ ۳۶",
+                    "htmlExcerpt": "<p>عفوی که ز اندازه بدر خواهد بود</p>\r\n<p>ظرفش ز جهان وسیع‌تر خواهد بود</p>\r\n<p>در ساحت صحرای گناهی که مراست</p>\r\n<p>جا یافته بیش جاوه گر خواهد بود</p>",
+                    "targetPoemId": 22570,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001844,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون سوی من ای جان و جهان دیر آیی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی که به سوی من ای عشق و زندگی دیر می‌آیی، می‌خواهی به خاطر این تأخیر، مرا زودتر از دنیا ببری."
+        },
+        {
+            "id": 3001845,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهی بکشی زودم ازان دیر آیی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001846,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر عمر نهم نام تو یا جان چه عجب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر عمرم را به نام تو نذر کنم یا جانم را فدای تو کنم، چه عجیب است! چون عمر، مانند روی تو سریع می‌گذرد و جان، مانند خود تو دیر به دست می‌آید."
+        },
+        {
+            "id": 3001847,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون عمر روی زود چو جان دیر آیی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352843,
+            "poemId": 80761,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اندیرایی",
+            "plainText": "چون سوی من ای جان و جهان دیر آیی\r\nخواهی بکشی زودم ازان دیر آیی\r\nگر عمر نهم نام تو یا جان چه عجب\r\nچون عمر روی زود چو جان دیر آیی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چون سوی من ای جان و جهان دیر آیی</p></div>\r\n<div class=\"m2\"><p>خواهی بکشی زودم ازان دیر آیی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر عمر نهم نام تو یا جان چه عجب</p></div>\r\n<div class=\"m2\"><p>چون عمر روی زود چو جان دیر آیی</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2937840,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "المنة لله که به خون گر خفتیم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خوشحالی و شکرگزاری از این است که با وجود سختی‌ها و رنج‌ها، در پایان مانند غنچه‌ای شکفته‌ایم و به زندگی ادامه داده‌ایم."
+        },
+        {
+            "id": 2937119,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یکچند چو غنچه عاقبت بشکفتیم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2933991,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از کشمکش دهر بسی آشفتیم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ما از جنگ و دعواهای زندگی به شدت ناراحت و پریشان شده‌ایم، زیرا در جستجوی حقیقت و معانی عمیق، به درک و فهمی ارزشمند رسیده‌ایم."
+        },
+        {
+            "id": 2933992,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کز گوهر راز سبحه واری سفتیم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 316242,
+            "poemId": 65961,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 30,
+            "ganjoorMetre": {
+                "id": 30,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلن (رمل مسدس مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12118
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فتیم",
+            "plainText": "المنة لله که به خون گر خفتیم\r\nیکچند چو غنچه عاقبت بشکفتیم\r\nاز کشمکش دهر بسی آشفتیم\r\nکز گوهر راز سبحه واری سفتیم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>المنة لله که به خون گر خفتیم</p></div>\r\n<div class=\"m2\"><p>یکچند چو غنچه عاقبت بشکفتیم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از کشمکش دهر بسی آشفتیم</p></div>\r\n<div class=\"m2\"><p>کز گوهر راز سبحه واری سفتیم</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002014,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای دیده ز نقش تو نگارستانی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای چشم! زیبایی‌های تو مانند باغی پر از نقش و نگار است، اما اگر مژه‌هایم بدون تو باشند، همچون بیابانی پر از خار خواهند بود."
+        },
+        {
+            "id": 3002015,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سلک مژه بی گل تو خارستانی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002016,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از مرغ خزان رسیده خاطر من",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل من به یاد روزهای زیبا و بهار خوش می‌تپد، در حالی که حالا به یاد مرغ خزان افتاده‌ام و این احساس مرا به یاد روزهای با طراوت و دل‌انگیز می‌اندازد."
+        },
+        {
+            "id": 3001817,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شد تحفه مجلست بهارستانی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352895,
+            "poemId": 80813,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ارستانی",
+            "plainText": "ای دیده ز نقش تو نگارستانی\r\nسلک مژه بی گل تو خارستانی\r\nاز مرغ خزان رسیده خاطر من\r\nشد تحفه مجلست بهارستانی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای دیده ز نقش تو نگارستانی</p></div>\r\n<div class=\"m2\"><p>سلک مژه بی گل تو خارستانی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از مرغ خزان رسیده خاطر من</p></div>\r\n<div class=\"m2\"><p>شد تحفه مجلست بهارستانی</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

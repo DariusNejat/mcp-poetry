@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987556,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گنجشک توام که پای بستم کردی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من مثل گنجشکی هستم که تو با پای خودت به من آسیب زدی و از دانه‌های اندوه و غم من تغذیه کردی."
+        },
+        {
+            "id": 2987555,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز دانه اندوه و غمم پروردی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987554,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با رشته ز دست تو پریدم صد بار",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من بارها از بند تو آزاد شدم، اما هر بار دوباره همان بند را به دستانت دادم."
+        },
+        {
+            "id": 2987553,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بازم به همان رشته به دست آوردی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351683,
+            "poemId": 79770,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وردی",
+            "plainText": "گنجشک توام که پای بستم کردی\r\nوز دانه اندوه و غمم پروردی\r\nبا رشته ز دست تو پریدم صد بار\r\nبازم به همان رشته به دست آوردی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گنجشک توام که پای بستم کردی</p></div>\r\n<div class=\"m2\"><p>وز دانه اندوه و غمم پروردی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>با رشته ز دست تو پریدم صد بار</p></div>\r\n<div class=\"m2\"><p>بازم به همان رشته به دست آوردی</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488323,
+                    "poemId": 79770,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 18,
+                    "relationOrder": 1,
+                    "poetName": "انوری",
+                    "poetImageUrl": "/api/ganjoor/poet/image/anvari.gif",
+                    "fullUrl": "/anvari/divan-anvari/robaeea/sh399",
+                    "fullTitle": "انوری » دیوان اشعار » رباعیات » رباعی شمارهٔ ۳۹۹",
+                    "htmlExcerpt": "<p>دی در چمن آن زمان که طوفی کردی</p>\r\n<p>با گل گفتم کز آن شرابی خوردی</p>\r\n<p>گل گفت که سهل بود گفتم که برو</p>\r\n<p>چون جامه دریدی ز چه رنگ آوردی</p>",
+                    "targetPoemId": 29221,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

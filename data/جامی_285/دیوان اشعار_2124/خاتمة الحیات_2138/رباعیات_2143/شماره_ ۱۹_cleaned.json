@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3002151,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دوران فلک نیست به ما راست هنوز",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دوران زمان هنوز به ما وفادار نیست و ما همچنان درگیر هیجان و شور و شعف هستیم."
+        },
+        {
+            "id": 3002150,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با ما در بند شور و غوغاست هنوز",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002149,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بی جرم بریخت خون ما خسته دلان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بی‌دلیل خون ما دلی‌شکسته‌ها ریخته می‌شود و جالب اینکه، هنوز خود ما را گناهکار می‌دانند."
+        },
+        {
+            "id": 3002148,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وین طرفه که جرم از طرف ماست هنوز",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352914,
+            "poemId": 80832,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "استهنوز",
+            "plainText": "دوران فلک نیست به ما راست هنوز\r\nبا ما در بند شور و غوغاست هنوز\r\nبی جرم بریخت خون ما خسته دلان\r\nوین طرفه که جرم از طرف ماست هنوز",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دوران فلک نیست به ما راست هنوز</p></div>\r\n<div class=\"m2\"><p>با ما در بند شور و غوغاست هنوز</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بی جرم بریخت خون ما خسته دلان</p></div>\r\n<div class=\"m2\"><p>وین طرفه که جرم از طرف ماست هنوز</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 494977,
+                    "poemId": 80832,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 51,
+                    "relationOrder": 1,
+                    "poetName": "شاه نعمت‌الله ولی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/shahnematollah.gif",
+                    "fullUrl": "/shahnematollah/robaeeshv/sh174",
+                    "fullTitle": "شاه نعمت‌الله ولی » رباعیات » رباعی شمارهٔ ۱۷۴",
+                    "htmlExcerpt": "<p>با ریش سفید میر رعناست هنوز</p>\r\n<p>و اندر طلب دلبر زیباست هنوز</p>\r\n<p>با ریش سفید و چشمهای سیهش</p>\r\n<p>اندر سر او مایهٔ سوداست هنوز</p>",
+                    "targetPoemId": 47944,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

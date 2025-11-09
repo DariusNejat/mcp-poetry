@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987674,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "این کاسه که من بی تو به لب می آرم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این کاسه‌ای که من بدون تو به لب می‌آورم، به خاطر شادی و خوشی نیست."
+        },
+        {
+            "id": 2987675,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نی از پی شادی و طرب می آرم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987676,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چشم سیه تو روز من کرد سیاه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نگاه تو باعث شد که روزم تاریک و غم‌انگیز شود؛ به همین دلیل، ناچارم شب را برای سیاهی روز خود انتخاب کنم."
+        },
+        {
+            "id": 2987730,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روز سیه خویش به شب می آرم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351629,
+            "poemId": 79716,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "بمیارم",
+            "plainText": "این کاسه که من بی تو به لب می آرم\r\nنی از پی شادی و طرب می آرم\r\nچشم سیه تو روز من کرد سیاه\r\nروز سیه خویش به شب می آرم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>این کاسه که من بی تو به لب می آرم</p></div>\r\n<div class=\"m2\"><p>نی از پی شادی و طرب می آرم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چشم سیه تو روز من کرد سیاه</p></div>\r\n<div class=\"m2\"><p>روز سیه خویش به شب می آرم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488065,
+                    "poemId": 79716,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 154,
+                    "relationOrder": 1,
+                    "poetName": "مشتاق اصفهانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/moshtagh.gif",
+                    "fullUrl": "/moshtagh/divan/robaee/sh160",
+                    "fullTitle": "مشتاق اصفهانی » دیوان اشعار » رباعیات » شمارهٔ ۱۶۰",
+                    "htmlExcerpt": "<p>هر ناله که از غمت بلب می‌آرم</p>\r\n<p>زو آتش را بتاب و تب می‌آرم</p>\r\n<p>از روز جزا بمجرمان صعب‌تر است</p>\r\n<p>روزی که من از غمت بشب می‌آرم</p>",
+                    "targetPoemId": 121964,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

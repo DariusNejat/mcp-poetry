@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2259253,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نبایدت که پریشان شود قواعد ملک",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نباید بگذاری که اصول و قوانین این سرزمین به هم بریزد؛ بلکه باید دل مردم را از آشفتگی و ناراحتی دور نگه‌داری."
+        },
+        {
+            "id": 2259254,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نگاه دار دل مردم از پریشانی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259256,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چنانکه طایفه‌ای در پناه جاه تواند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر گروهی از افراد در سایه‌ی مقام و قدرت خود احساس امنیت و آرامش می‌کنند، تو نیز می‌توانی با دعا و نماز، به این حس امنیت و آرامش دست پیدا کنی."
+        },
+        {
+            "id": 2259275,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تو در پناه دعا و نماز ایشانی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 29980,
+            "poemId": 28265,
+            "poemFullTitle": "سعدی » مواعظ » قطعات » شمارهٔ ۲۱۸",
+            "poemFullUrl": "/saadi/mavaez/ghete2/sh218",
+            "audioTitle": "شمارهٔ ۲۱۸",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "dce53e1e-da1a-412a-96cb-a2fb3c7826ee",
+            "mp3FileCheckSum": "82fec2fbc4f5bd7cb962c88f32036507",
+            "mp3SizeInBytes": 575230,
+            "publishDate": "2025-01-14T22:34:56.385793",
+            "fileLastUpdated": "2025-01-16T03:07:55.2422285",
+            "mp3Url": "https://i.ganjoor.net/ak/28265-fz-188000055.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/29980",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143336,
+            "poemId": 28265,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یشانی",
+            "plainText": "نبایدت که پریشان شود قواعد ملک\r\nنگاه دار دل مردم از پریشانی\r\nچنانکه طایفه ای در پناه جاه تواند\r\nتو در پناه دعا و نماز ایشانی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نبایدت که پریشان شود قواعد ملک</p></div>\r\n<div class=\"m2\"><p>نگاه دار دل مردم از پریشانی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چنانکه طایفه‌ای در پناه جاه تواند</p></div>\r\n<div class=\"m2\"><p>تو در پناه دعا و نماز ایشانی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

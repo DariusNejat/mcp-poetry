@@ -1,0 +1,152 @@
+{
+    "verses": [
+        {
+            "id": 1942040,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "افسوس که نامهٔ جوانی طی شد،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: متأسفانه دوران جوانی به پایان رسید و فصل تازهٔ زندگی هم از بین رفت."
+        },
+        {
+            "id": 1942039,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وان تازه‌بهار زندگانی دی شد؛",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1941976,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حالی که ورا نام جوانی گفتند،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در حالی که به نام جوانی صحبت می‌کردند، مشخص نشد که او چه زمانی آمد و چه زمانی تغییر کرد."
+        },
+        {
+            "id": 1941977,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "معلوم نشد که او کیْ آمد، کیْ شد!",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 216,
+            "poemId": 50290,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » گردش دوران  [۵۶-۳۵] » رباعی ۳۵",
+            "poemFullUrl": "/khayyam/tarane/tkh4/sh1",
+            "audioTitle": "رباعی ۳۵",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "f6a63a92-104a-4288-9083-7b0357bb0e48",
+            "mp3FileCheckSum": "1c1c0b88008a3008c7834b70a4ad67db",
+            "mp3SizeInBytes": 158976,
+            "publishDate": "2016-08-10T00:00:00",
+            "fileLastUpdated": "2016-08-10T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50290.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/216",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 280863,
+            "poemId": 50290,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "شد",
+            "plainText": "افسوس که نامه جوانی طی شد\r\nوان تازه بهار زندگانی دی شد\r\nحالی که ورا نام جوانی گفتند\r\nمعلوم نشد که او کیْ آمد کیْ شد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>افسوس که نامهٔ جوانی طی شد،</p></div>\r\n<div class=\"m2\"><p>وان تازه‌بهار زندگانی دی شد؛</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>حالی که ورا نام جوانی گفتند،</p></div>\r\n<div class=\"m2\"><p>معلوم نشد که او کیْ آمد، کیْ شد!</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 66394303,
+                    "poemId": 50290,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 67,
+                    "relationOrder": 1,
+                    "poetName": "کمال‌الدین اسماعیل",
+                    "poetImageUrl": "/api/ganjoor/poet/image/kamal.gif",
+                    "fullUrl": "/kamal/robaeek-kamal/sh286",
+                    "fullTitle": "کمال‌الدین اسماعیل » رباعیات » شمارهٔ ۲۸۶",
+                    "htmlExcerpt": "<p>تا با لب تو لبم هم دآواز نشد</p>\r\n<p>وندر ره وصل با تو دمساز نشد</p>\r\n<p>اگر گریه دو چشم من فراهم نامد</p>\r\n<p>وز خنده دهان من زهم باز نششد</p>",
+                    "targetPoemId": 72023,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 66394304,
+                    "poemId": 50290,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 106,
+                    "relationOrder": 2,
+                    "poetName": "ابن یمین",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ebneyamin.gif",
+                    "fullUrl": "/ebneyamin/divan/robaee/sh296",
+                    "fullTitle": "ابن یمین » دیوان اشعار » رباعیات » شمارهٔ ۲۹۶",
+                    "htmlExcerpt": "<p>نفسیست مرا که تشنگیش ار بکشد</p>\r\n<p>شربت ز کف حور بمنت نچشد</p>\r\n<p>من چشم سیه دوست ازان دارم کو</p>\r\n<p>بهر سیهی ز سرمه منت نکشد</p>",
+                    "targetPoemId": 94062,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

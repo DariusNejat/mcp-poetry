@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001769,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شد تلف انبار من اکثر ز تو",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: انبار من به خاطر غم تو بیشتر از هر چیز دیگر خراب شده است، حالا چطور می‌توانم از این دل‌خوری خودم را رها کنم؟"
+        },
+        {
+            "id": 3001768,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون نزنم بر خود ازین غصه کارد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001767,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نیست جز این کیفر آن کو نهاد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که کیسه‌ای پر از غذا را در پیشگاه سگی گرسنه قرار می‌دهد، جز این مجازات ندارد."
+        },
+        {
+            "id": 3001766,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پیش سگ گرسنه انبان آرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352804,
+            "poemId": 80722,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 19,
+            "ganjoorMetre": {
+                "id": 19,
+                "urlSlug": null,
+                "rhythm": "مفتعلن مفتعلن فاعلن (سریع مطوی مکشوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 19766
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ارد",
+            "plainText": "شد تلف انبار من اکثر ز تو\r\nچون نزنم بر خود ازین غصه کارد\r\nنیست جز این کیفر آن کو نهاد\r\nپیش سگ گرسنه انبان آرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>شد تلف انبار من اکثر ز تو</p></div>\r\n<div class=\"m2\"><p>چون نزنم بر خود ازین غصه کارد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نیست جز این کیفر آن کو نهاد</p></div>\r\n<div class=\"m2\"><p>پیش سگ گرسنه انبان آرد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

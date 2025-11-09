@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002232,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن مه که ز شاه قصه چون بنویسد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آن دختر زیبایی که در داستان‌ها وصفش می‌شود، نام او را به گونه‌ای بر آسمان آبی می‌نویسند که همیشه در یادها بماند."
+        },
+        {
+            "id": 3002231,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر لوح سپهر نیلگون بنویسد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002230,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بادش چندان بقا که در سیرت او",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نسل باد، آنقدر ماندگار است که می‌تواند داستان‌ها و تاریخ‌های زیادی را از ویژگی‌های او به تصویر بکشد."
+        },
+        {
+            "id": 3002229,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صد دفتر تاریخ فزون بنویسد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352939,
+            "poemId": 80857,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ونبنویسد",
+            "plainText": "آن مه که ز شاه قصه چون بنویسد\r\nبر لوح سپهر نیلگون بنویسد\r\nبادش چندان بقا که در سیرت او\r\nصد دفتر تاریخ فزون بنویسد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>آن مه که ز شاه قصه چون بنویسد</p></div>\r\n<div class=\"m2\"><p>بر لوح سپهر نیلگون بنویسد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بادش چندان بقا که در سیرت او</p></div>\r\n<div class=\"m2\"><p>صد دفتر تاریخ فزون بنویسد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

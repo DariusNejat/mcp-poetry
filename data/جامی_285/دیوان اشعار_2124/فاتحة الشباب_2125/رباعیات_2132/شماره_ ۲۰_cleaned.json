@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2987367,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روزم به غم جهان فرسوده گذشت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: روز من در غم و اندوه جهانی سپری شد و شب را در آرزو و حسرت گذرانده‌ام."
+        },
+        {
+            "id": 2987433,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شب در هوس بوده و نابوده گذشت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987368,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عمری که ازو دمی جهانی ارزد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: عمر انسان اگر چه از یک لحظه در زندگی یک جهان ارزش دارد، اما به هر حال، در نهایت به بیهوده‌گویی و تفکرات بی‌فایده گذرانده می‌شود."
+        },
+        {
+            "id": 2987421,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "القصه به فکرهای بیهوده گذشت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 61250,
+            "authorName": "ho۳ein۰۲۱",
+            "authorUrl": "",
+            "commentDate": "2020-08-27T09:37:49",
+            "htmlComment": "<p>فوق العاده انشاء شده</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "e9da0f15-61cd-439a-89f2-08d937c64aa5",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 351552,
+            "poemId": 79639,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ودهگذشت",
+            "plainText": "روزم به غم جهان فرسوده گذشت\r\nشب در هوس بوده و نابوده گذشت\r\nعمری که ازو دمی جهانی ارزد\r\nالقصه به فکرهای بیهوده گذشت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>روزم به غم جهان فرسوده گذشت</p></div>\r\n<div class=\"m2\"><p>شب در هوس بوده و نابوده گذشت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>عمری که ازو دمی جهانی ارزد</p></div>\r\n<div class=\"m2\"><p>القصه به فکرهای بیهوده گذشت</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 487241,
+                    "poemId": 79639,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh162",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۱۶۲",
+                    "htmlExcerpt": "<p>روزم به غم جهان فرسوده گذشت</p>\r\n<p>شب در هوس بوده و نابوده گذشت</p>\r\n<p>عمری که ازو دمی جهانی ارزد</p>\r\n<p>القصه به فکرهای بیهوده گذشت</p>",
+                    "targetPoemId": 20670,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

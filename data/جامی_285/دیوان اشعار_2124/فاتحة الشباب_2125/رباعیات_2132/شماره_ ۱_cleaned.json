@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987752,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سبحانک لا علم لنا الا ما",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: خداوندا، تو پاکی و ما هیچ علمی جز آنچه به ما آموخته‌ای، نداریم و به ما الهام کرده‌ای."
+        },
+        {
+            "id": 2987713,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "علمت و الهمت لنا الهاما",
+            "languageId": 2,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987344,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ما را برهان ز ما و آگاهی ده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ما را از خودمان نجات ده و از حقیقتی که با ما داری، به ما آگاه کن."
+        },
+        {
+            "id": 2987343,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از سر معینی که داری با ما",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351533,
+            "poemId": 79620,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اما",
+            "plainText": "سبحانک لا علم لنا الا ما\r\nعلمت و الهمت لنا الهاما\r\nما را برهان ز ما و آگاهی ده\r\nاز سر معینی که داری با ما",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سبحانک لا علم لنا الا ما</p></div>\r\n<div class=\"m2\"><p>علمت و الهمت لنا الهاما</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ما را برهان ز ما و آگاهی ده</p></div>\r\n<div class=\"m2\"><p>از سر معینی که داری با ما</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002289,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عمری گفتم غذا ز کافور کنم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سال‌ها تلاش کرده‌ام تا با خوردن غذاهای خاص، تمایل و اشتیاق به لذت‌های دنیوی را از خود دور کنم."
+        },
+        {
+            "id": 3002288,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا شهوت طبع را ز خود دور کنم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002287,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اکنون که بیاض شیب کافورم داد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اکنون که موهای سفید من مانند کافور شده‌اند، از روی نادانی به سمت زندگی بی‌خیالی می‌روم."
+        },
+        {
+            "id": 3002286,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از بی خردی میل سقنقور کنم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352925,
+            "poemId": 80843,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ورکنم",
+            "plainText": "عمری گفتم غذا ز کافور کنم\r\nتا شهوت طبع را ز خود دور کنم\r\nاکنون که بیاض شیب کافورم داد\r\nاز بی خردی میل سقنقور کنم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>عمری گفتم غذا ز کافور کنم</p></div>\r\n<div class=\"m2\"><p>تا شهوت طبع را ز خود دور کنم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اکنون که بیاض شیب کافورم داد</p></div>\r\n<div class=\"m2\"><p>از بی خردی میل سقنقور کنم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

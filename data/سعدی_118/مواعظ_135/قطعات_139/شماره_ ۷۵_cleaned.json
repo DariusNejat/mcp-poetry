@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2258492,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هیچ دانی که آب دیدهٔ پیر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آیا می‌دانی چرا اشک‌های یک نفر پیر از چشمان جوان نمی‌ریزد؟"
+        },
+        {
+            "id": 2258493,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از دو چشم جوان چرا نچکد؟",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258494,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "برف بر بام سالخوردهٔ ماست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برف روی سقف خانه‌ی پیر ماست و امیدواریم آب از سقف خانه‌ی شما نچکد."
+        },
+        {
+            "id": 2258495,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آب در خانهٔ شما نچکد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143194,
+            "poemId": 28122,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انچکد",
+            "plainText": "هیچ دانی که آب دیده پیر\r\nاز دو چشم جوان چرا نچکد\r\nبرف بر بام سالخورده ماست\r\nآب در خانه شما نچکد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هیچ دانی که آب دیدهٔ پیر</p></div>\r\n<div class=\"m2\"><p>از دو چشم جوان چرا نچکد؟</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>برف بر بام سالخوردهٔ ماست</p></div>\r\n<div class=\"m2\"><p>آب در خانهٔ شما نچکد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

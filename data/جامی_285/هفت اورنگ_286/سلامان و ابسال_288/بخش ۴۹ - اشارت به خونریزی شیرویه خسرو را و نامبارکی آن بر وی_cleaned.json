@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2928170,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "غرقه خون چون خسرو از شیرویه خفت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خسرو به شدت دچار درد و رنج شده و در حالتی که خونین است، بر روی زمین افتاده. او در این حالت، نکته‌ای مثبت درباره شیرویه بیان می‌کند."
+        },
+        {
+            "id": 2928168,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نکته ای خوش در حق شیرویه گفت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2928167,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که بدان شاخی که آب از اصل خورد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این بیت به این معناست که آن شاخه‌ای که از ریشه به آب می‌رسد، از آب جدا شده و به سمت ریشه خود حرکت کرده است. این تصویر نشان‌دهندهٔ ارتباط عمیق و وابستگی بین ریشه و سرشاخه‌هاست و نمادین می‌تواند به تلاش و هدف‌مندی در زندگی اشاره کند."
+        },
+        {
+            "id": 2928166,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سر کشید از آب و قصد اصل کرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2928165,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اصل را چون کند و شد میدان فراخ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که اصل و حقیقت به عرصه‌ای وسیع و بدون محدودیت می‌آید، مانند این است که درختی که خشک و بی‌بار شده، دیگر شاخ و برگش بر زمین افتاده است."
+        },
+        {
+            "id": 2928164,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خشک و بی بر بر زمین افتاد شاخ",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 314005,
+            "poemId": 65871,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 6,
+            "ganjoorMetre": {
+                "id": 6,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+                "name": null,
+                "description": null,
+                "verseCount": 139484
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "",
+            "plainText": "غرقه خون چون خسرو از شیرویه خفت\r\nنکته ای خوش در حق شیرویه گفت\r\nکه بدان شاخی که آب از اصل خورد\r\nسر کشید از آب و قصد اصل کرد\r\nاصل را چون کند و شد میدان فراخ\r\nخشک و بی بر بر زمین افتاد شاخ",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>غرقه خون چون خسرو از شیرویه خفت</p></div>\r\n<div class=\"m2\"><p>نکته ای خوش در حق شیرویه گفت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>که بدان شاخی که آب از اصل خورد</p></div>\r\n<div class=\"m2\"><p>سر کشید از آب و قصد اصل کرد</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>اصل را چون کند و شد میدان فراخ</p></div>\r\n<div class=\"m2\"><p>خشک و بی بر بر زمین افتاد شاخ</p></div></div>",
+            "poemFormat": 3,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

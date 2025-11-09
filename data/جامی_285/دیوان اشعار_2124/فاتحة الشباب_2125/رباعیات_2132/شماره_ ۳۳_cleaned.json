@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987373,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا کی ز رخت پرده گشایم گستاخ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تا کی باید بی‌پروا به چهره‌ات نگاهی بیندازم و جسورانه لبانت را ببوسم؟"
+        },
+        {
+            "id": 2987372,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز لعل لبت بوسه ربایم گستاخ",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987371,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زین پس قدم از تارک سرخواهم ساخت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از این به بعد، قدم‌هایم را از روی سرم برمی‌دارم تا بتوانم با جسارت به سمت تو بیایم."
+        },
+        {
+            "id": 2987370,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا چند به پا سوی تو آیم گستاخ",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351565,
+            "poemId": 79652,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ایمگستاخ",
+            "plainText": "تا کی ز رخت پرده گشایم گستاخ\r\nوز لعل لبت بوسه ربایم گستاخ\r\nزین پس قدم از تارک سرخواهم ساخت\r\nتا چند به پا سوی تو آیم گستاخ",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا کی ز رخت پرده گشایم گستاخ</p></div>\r\n<div class=\"m2\"><p>وز لعل لبت بوسه ربایم گستاخ</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زین پس قدم از تارک سرخواهم ساخت</p></div>\r\n<div class=\"m2\"><p>تا چند به پا سوی تو آیم گستاخ</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

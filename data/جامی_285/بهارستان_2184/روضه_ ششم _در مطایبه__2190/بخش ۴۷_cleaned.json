@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3003626,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شاعری بر فاضلی شعری خواند، چون به اتمام رساند گفت: این را در خلا جا گفته ام. فرمود که والله راست می گویی از این بوی آن می آید!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شاعری شعری را بر فردی فاضل خواند و پس از اتمام شعر گفت: من این را در خلأ گفته‌ام. فرد فاضل با تصدیق گفت: به خداوند، تو راست می‌گویی؛ از این شعر، بوی آن احساس می‌شود!"
+        },
+        {
+            "id": 3003627,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سخنور مگو گو که اشعار او",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سخنران، نیازی به گفتن نیست که اشعارش از دریای تیره یا زلال سرچشمه می‌گیرند."
+        },
+        {
+            "id": 3003628,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز بحر کدر یا صفا آمده ست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003629,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زند صاحب ذوق را بر مشام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نسیم دلپذیری به مشام صاحب ذوقی می‌رسد که منشأ آن مشخص نیست."
+        },
+        {
+            "id": 3003610,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نسیمی که آن از کجا آمده ست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364183,
+            "poemId": 83821,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 23,
+            "ganjoorMetre": {
+                "id": 23,
+                "urlSlug": null,
+                "rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)",
+                "name": null,
+                "description": null,
+                "verseCount": 175420
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اامدهست",
+            "plainText": "سخنور مگو گو که اشعار او\r\nز بحر کدر یا صفا آمده ست\r\nزند صاحب ذوق را بر مشام\r\nنسیمی که آن از کجا آمده ست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سخنور مگو گو که اشعار او</p></div>\r\n<div class=\"m2\"><p>ز بحر کدر یا صفا آمده ست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زند صاحب ذوق را بر مشام</p></div>\r\n<div class=\"m2\"><p>نسیمی که آن از کجا آمده ست</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

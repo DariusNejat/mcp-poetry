@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001983,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سنبوسه که دی خواجه فرستاد به من",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دیروز، کسی سنبوسه‌ای برایم فرستاد که همراه آن، یک دختر با مزه و بازیگوش نیز به من آورد."
+        },
+        {
+            "id": 3001982,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آورد یکی شوخ پریزاد به من",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001981,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بنشست وز سنبوسه که آورد دو دانگ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نشست و از سنبوسه‌ای که آورد دو قسمت از آن را خورد و چهار قسمت دیگر را به من داد."
+        },
+        {
+            "id": 3001972,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خود خورد و چهار دانگ را داد به من",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352882,
+            "poemId": 80800,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ادبهمن",
+            "plainText": "سنبوسه که دی خواجه فرستاد به من\r\nآورد یکی شوخ پریزاد به من\r\nبنشست وز سنبوسه که آورد دو دانگ\r\nخود خورد و چهار دانگ را داد به من",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سنبوسه که دی خواجه فرستاد به من</p></div>\r\n<div class=\"m2\"><p>آورد یکی شوخ پریزاد به من</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بنشست وز سنبوسه که آورد دو دانگ</p></div>\r\n<div class=\"m2\"><p>خود خورد و چهار دانگ را داد به من</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2258507,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو دولت خواهد آمد بنده‌ای را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که خوشبختی و کامیابی به سراغ کسی بیاید، حتی افرادی که نا آشنا و بیگانه هستند نیز به او نزدیک و رفتارشان مانند خانواده خواهد شد."
+        },
+        {
+            "id": 2258527,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همه بیگانگانش خویش گردند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258528,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو برگردید روز نیکبختی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که خوشبختی به انسان بازگردد، همه چیز اطراف او، از دیوارها گرفته تا درها، به مانند یک خنجر به او حمله‌ور خواهند شد."
+        },
+        {
+            "id": 2258529,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در و دیوار بر وی نیش گردند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143202,
+            "poemId": 28130,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یشگردند",
+            "plainText": "چو دولت خواهد آمد بنده ای را\r\nهمه بیگانگانش خویش گردند\r\nچو برگردید روز نیکبختی\r\nدر و دیوار بر وی نیش گردند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چو دولت خواهد آمد بنده‌ای را</p></div>\r\n<div class=\"m2\"><p>همه بیگانگانش خویش گردند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چو برگردید روز نیکبختی</p></div>\r\n<div class=\"m2\"><p>در و دیوار بر وی نیش گردند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 64957459,
+                    "poemId": 28130,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 106,
+                    "relationOrder": 1,
+                    "poetName": "ابن یمین",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ebneyamin.gif",
+                    "fullUrl": "/ebneyamin/divan/ghete/sh259",
+                    "fullTitle": "ابن یمین » دیوان اشعار » قطعات » شمارهٔ ٢۵٩",
+                    "htmlExcerpt": "<p>چو دولت خواهد آمد بنده ایرا</p>\r\n<p>همه بیگانگانش خویش گردند</p>\r\n<p>چو برگردید روز نیکبختی</p>\r\n<p>در و دیوار با او نیش گردند</p>",
+                    "targetPoemId": 93112,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

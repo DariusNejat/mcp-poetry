@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2258626,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگر ملازم خاک در کسی باشی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر کسی همیشه در کنار خاک و زمین باشد، باید مانند آستانه درب، humble و تواضع داشته باشد."
+        },
+        {
+            "id": 2258627,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو آستانه ندیم خسیت باید بود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258628,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز بهر نعمت دنیا که خاک بر سر او",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای به دست آوردن نعمت‌های دنیوی، باید با ذلت و تحمل سختی‌ها زندگی کرد، مانند مثال‌هایی که پیش‌تر گفتم، که این کار ضروری است."
+        },
+        {
+            "id": 2258629,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "برین مثال که گفتم بسیت باید بود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258630,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هزار سال تنعم کنی بدان نرسد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر هزار سال هم در خوشی و راحتی زندگی کنی، باز هم به اندازه یک لحظه‌ای که به خواسته و آرزوی کسی جامه عمل بپوشانی، ارزش نخواهد داشت."
+        },
+        {
+            "id": 2258631,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که یک زمان به مراد کسیت باید بود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143231,
+            "poemId": 28159,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "سیتبایدبود",
+            "plainText": "اگر ملازم خاک در کسی باشی\r\nچو آستانه ندیم خسیت باید بود\r\nز بهر نعمت دنیا که خاک بر سر او\r\nبرین مثال که گفتم بسیت باید بود\r\nهزار سال تنعم کنی بدان نرسد\r\nکه یک زمان به مراد کسیت باید بود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>اگر ملازم خاک در کسی باشی</p></div>\r\n<div class=\"m2\"><p>چو آستانه ندیم خسیت باید بود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ز بهر نعمت دنیا که خاک بر سر او</p></div>\r\n<div class=\"m2\"><p>برین مثال که گفتم بسیت باید بود</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>هزار سال تنعم کنی بدان نرسد</p></div>\r\n<div class=\"m2\"><p>که یک زمان به مراد کسیت باید بود</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2258610,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از دست تهی کرم نیاید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هرچند که دل خیانت نکند و نیک‌خواه باشد، اما اگر منابع و امکانات کافی نداشته باشد، نمی‌تواند کاری انجام دهد."
+        },
+        {
+            "id": 2258612,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر چند دلش جواد باشد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258620,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مسکین چه کند سوار چالاک",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بیچاره چه کند کسی که سواری چابک دارد ولی به خواسته‌اش نمی‌رسد."
+        },
+        {
+            "id": 2258613,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون اسب نه بر مراد باشد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143186,
+            "poemId": 28114,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 13,
+            "ganjoorMetre": {
+                "id": 13,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن فعولن (هزج مسدس اخرب مقبوض محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 40050
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ادباشد",
+            "plainText": "از دست تهی کرم نیاید\r\nهر چند دلش جواد باشد\r\nمسکین چه کند سوار چالاک\r\nچون اسب نه بر مراد باشد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از دست تهی کرم نیاید</p></div>\r\n<div class=\"m2\"><p>هر چند دلش جواد باشد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>مسکین چه کند سوار چالاک</p></div>\r\n<div class=\"m2\"><p>چون اسب نه بر مراد باشد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 3002079,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هستم ز علایق جهان آزاده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من از تعلقات دنیا آزاد هستم و همه چیز برای شادی و طرب من فراهم است."
+        },
+        {
+            "id": 3002080,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دارم همه اسباب طرب آماده",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002081,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اشعار ندیم و کسب دانش معشوق",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اشعاری را که دوستانم می‌سرایند و دانش آموزی عاشقانه را به دست می‌آورم، در حالی که با صدای دف و نواختن نی، لذت باده را تجربه می‌کنم."
+        },
+        {
+            "id": 3002082,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دفتر دف و کلک نی سیاهی باده",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352874,
+            "poemId": 80792,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اده",
+            "plainText": "هستم ز علایق جهان آزاده\r\nدارم همه اسباب طرب آماده\r\nاشعار ندیم و کسب دانش معشوق\r\nدفتر دف و کلک نی سیاهی باده",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هستم ز علایق جهان آزاده</p></div>\r\n<div class=\"m2\"><p>دارم همه اسباب طرب آماده</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اشعار ندیم و کسب دانش معشوق</p></div>\r\n<div class=\"m2\"><p>دفتر دف و کلک نی سیاهی باده</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 15599446,
+                    "poemId": 80792,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 166,
+                    "relationOrder": 1,
+                    "poetName": "سراج قمری",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ghomri.gif",
+                    "fullUrl": "/ghomri/gozide/robaee/sh18",
+                    "fullTitle": "سراج قمری » گزیدهٔ اشعار » رباعیات » شمارهٔ ۱۸",
+                    "htmlExcerpt": "<p>که رنگم و، باده، لعل چون بیجاده</p>\r\n<p>میلم همه زان بود به سوی باده</p>\r\n<p>خواهم که بود قدح چو جانش زمی است</p>\r\n<p>لب بر لب من نهاده و جان داده</p>",
+                    "targetPoemId": 128675,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 15599447,
+                    "poemId": 80792,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 2,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/divanj/vaseta-eghd/robaee-jv/sh50",
+                    "fullTitle": "جامی » دیوان اشعار » واسطة العقد » رباعیات » شمارهٔ ۵۰",
+                    "htmlExcerpt": "<p>پیری دیدم ز نقش هستی ساده</p>\r\n<p>قفل همه مشکلات را بگشاده</p>\r\n<p>گفتم که اراده چیست ای آزاده</p>\r\n<p>فرمود که ترک ما علیه العاده</p>",
+                    "targetPoemId": 80789,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 15599448,
+                    "poemId": 80792,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 122,
+                    "relationOrder": 3,
+                    "poetName": "اهلی شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ahli.gif",
+                    "fullUrl": "/ahli/ganjefe/senf8/sh7",
+                    "fullTitle": "اهلی شیرازی » رباعیات گنجفه » صنف هشتم که قماش است و کم براست » برگ هفتم شش قماش",
+                    "htmlExcerpt": "<p>ای از غم دهر همچو سرو آزاده</p>\r\n<p>کم چون تو پسر مادر گیتی زاده</p>\r\n<p>در دست بتان ز بهر پای اندازت</p>\r\n<p>نرگس صفتست شش قماش آماده</p>",
+                    "targetPoemId": 105822,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

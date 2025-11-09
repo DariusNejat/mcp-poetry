@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987592,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای یافته مرهم خود از داغ مپرس",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به جای این که از کسی درباره دردهایش بپرسی، بهتر است زیبایی‌ها و نعمت‌های زندگی را ببینی و از آن‌ها لذت ببری."
+        },
+        {
+            "id": 2987591,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نظاره طاووس کن از زاغ مپرس",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987590,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفتار نکو شنو به قایل منگر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به جای اینکه به حرف‌های خوب دیگران توجه کنی، حواست به چیزهای بی‌فایده و بی‌اهمیت نباشد. ساده‌دل، از باغ نپرس که چرا انگور را می‌خوری؛ لذت ببَر!"
+        },
+        {
+            "id": 2987589,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "انگور خور ای ساده دل از باغ مپرس",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351674,
+            "poemId": 79761,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اغمپرس",
+            "plainText": "ای یافته مرهم خود از داغ مپرس\r\nنظاره طاووس کن از زاغ مپرس\r\nگفتار نکو شنو به قایل منگر\r\nانگور خور ای ساده دل از باغ مپرس",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای یافته مرهم خود از داغ مپرس</p></div>\r\n<div class=\"m2\"><p>نظاره طاووس کن از زاغ مپرس</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گفتار نکو شنو به قایل منگر</p></div>\r\n<div class=\"m2\"><p>انگور خور ای ساده دل از باغ مپرس</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

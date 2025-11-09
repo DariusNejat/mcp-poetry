@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3002650,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ابوالحسن فوشنجی - قدس سره - گفته است که در دنیا هیچ چیز ناخوشتر نیست از دوستی که دوستی وی از برای غرضی یا عوضی باشد.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ابوالحسن فوشنجی - رحمت خدا بر او باد - بیان کرده که هیچ چیزی در این دنیا ناراحت‌کننده‌تر از دوستی نیست که به خاطر سود یا فایده‌ای شکل گرفته باشد."
+        },
+        {
+            "id": 3002649,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عاشق که ز هجر دوست دادی خواهد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: عاشق یا به خاطر دوری از محبوبش آرزو دارد که به وصالش برسد، یا اینکه در کنار در ورودی او منتظر بماند."
+        },
+        {
+            "id": 3002648,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یا بر در وصلش ایستادی خواهد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002647,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ناکس تر ازو کس نبود در عالم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچ‌کس در دنیا بدتر از او نیست که به جز دوست، خواسته‌ای از کسی ندارد."
+        },
+        {
+            "id": 3002657,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کز دوست بجز دوست مرادی خواهد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 29765,
+            "poemId": 83690,
+            "poemFullTitle": "جامی » بهارستان » روضهٔ نخستین (در ذکر احوال مشایخ صوفیه) » بخش ۱۸",
+            "poemFullUrl": "/jami/baharestan/rowze1/sh18",
+            "audioTitle": "بخش ۱۸",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "7b941a69-a6d3-4331-8579-da9e48572470",
+            "mp3FileCheckSum": "80d49b2e02cfe607f8c31d2387e76327",
+            "mp3SizeInBytes": 611473,
+            "publishDate": "2024-12-21T23:10:04.7101526",
+            "fileLastUpdated": "2024-12-21T23:09:56.8073264",
+            "mp3Url": "https://i.ganjoor.net/ak/83690-fz-291575092.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/29765",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 363952,
+            "poemId": 83690,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ادیخواهد",
+            "plainText": "عاشق که ز هجر دوست دادی خواهد\r\nیا بر در وصلش ایستادی خواهد\r\nناکس تر ازو کس نبود در عالم\r\nکز دوست بجز دوست مرادی خواهد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>عاشق که ز هجر دوست دادی خواهد</p></div>\r\n<div class=\"m2\"><p>یا بر در وصلش ایستادی خواهد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ناکس تر ازو کس نبود در عالم</p></div>\r\n<div class=\"m2\"><p>کز دوست بجز دوست مرادی خواهد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

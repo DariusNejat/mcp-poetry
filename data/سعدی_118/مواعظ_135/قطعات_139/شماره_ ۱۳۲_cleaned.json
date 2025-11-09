@@ -1,0 +1,172 @@
+{
+    "verses": [
+        {
+            "id": 2259422,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حدیث وقف به جایی رسید در شیراز",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در شیراز خبری از وقف نمانده و اوضاع به گونه‌ای است که تنها می‌توان به اشاره به مشکل ریزش ادرار پرداخت."
+        },
+        {
+            "id": 2259423,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که نیست جز سلس البول را در او ادرار",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259424,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فقیه گرسنه تحصیل چون تواند کرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: فقیه گرسنه چگونه می‌تواند به تحصیل بپردازد؟ مگر این که روزها به گدایی مشغول باشد و شب‌ها دوباره درس را مرور کند."
+        },
+        {
+            "id": 2259425,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مگر به روز گدایی کند، به شب تکرار",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 29174,
+            "authorName": "mohamad",
+            "authorUrl": "",
+            "commentDate": "2011-02-14T13:30:26",
+            "htmlComment": "<p>ایهام زیبای شعر در دو کلمه ادرار و تکرار<br />ادرار:مقرری طلاب -بول<br />تکرار:تکرار درس - تکرار گدایی</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 103209,
+            "authorName": "عباسی-فسا @abbasi۲۱۵۳",
+            "authorUrl": null,
+            "commentDate": "2022-10-29T12:15:30.227769",
+            "htmlComment": "<p>سلسل البول وزن را خراب می کند باید سلس البول باشد</p>\r\n<p>شاید هم بنده نتوانستم بخوانم</p>\r\n<p>چون شک داشتم اصلاح نکردم&nbsp;</p>\r\n<p>شما یک بررسی بفرمایید</p>\r\n<p>در نسخه خطی هم سلس البول آمده</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "b1845812-8183-4af1-0fec-08d9195e53c5",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 103211,
+            "authorName": "عباسی-فسا @abbasi۲۱۵۳",
+            "authorUrl": null,
+            "commentDate": "2022-10-29T13:12:01.2513907",
+            "htmlComment": "<p>سلس البول حالتی است که ادرار در اختیار شخص نیست و قطره قطره خارج می شود<br />ادرار به معنای حقوق و مستمری است در جای دیگر هم سعدی از آن استفاده کرده است<br />مرا در نظامیه ادرار بود<br />شب و روز تلقین و تکرار بود</p>\n<p>یعنی جریان وقف در شیراز به جایی رسیده و تنگ و بسته شده و در اختیار گرفته اند که افراد ذیحق فقط به صورت قطره چکانی در آن حقوق و مستمری می گیرند<br />جریان وقف و وقف خواران در شیراز داستانی مفصل دارد و امروزه هم همین طور باقی مانده البته حافظ هم به آن اشارت دارد<br />فقیه مدرسه دی مست بود و فتوی داد<br />که می حرام ولی به ز مال اوقاف است</p>\n<p>بیت دوم هم آکنده از ایهام است<br />تکرار یک اصطلاح است در درس حوزوی<br />فقیهی که دست و شکمش خالی است چگونه می تواند درس بخواند؟ باید روز گدایی کند و شب درس بخواند&nbsp;<br />البته ظاهرا در زمان سعدی تحصیل به معنی درس خواندن به کار نمی رفته&nbsp;<br />بنابراین معنی دیگری در پشت آن نهفته است تحصیل به معنای کسب روزی است یعنی فقیه فقیر چگونه می تواند کسب روزی کند؟ جز اینکه روز گدایی کند و شب هم آن کار را تکرار کند در اینجا تکرار به معنای اصلی است یعنی دوباره انجام دادن</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "b1845812-8183-4af1-0fec-08d9195e53c5",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143251,
+            "poemId": 28179,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رار",
+            "plainText": "حدیث وقف به جایی رسید در شیراز\r\nکه نیست جز سلس البول را در او ادرار\r\nفقیه گرسنه تحصیل چون تواند کرد\r\nمگر به روز گدایی کند به شب تکرار",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>حدیث وقف به جایی رسید در شیراز</p></div>\r\n<div class=\"m2\"><p>که نیست جز سلس البول را در او ادرار</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>فقیه گرسنه تحصیل چون تواند کرد</p></div>\r\n<div class=\"m2\"><p>مگر به روز گدایی کند، به شب تکرار</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 42872002,
+                    "poemId": 28179,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 122,
+                    "relationOrder": 1,
+                    "poetName": "اهلی شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ahli.gif",
+                    "fullUrl": "/ahli/divan/masnoo/gh2/sh9",
+                    "fullTitle": "اهلی شیرازی » دیوان اشعار » قصاید مصنوع » قصیدهٔ دوم در مدح سلطان یعقوب » بخش ۹ - دایره منتزعه",
+                    "htmlExcerpt": "<p>نه رهروان بره از پاس عدلت آزرده</p>\r\n<p>نه پیر گوشه نشین یابد آفت از طرار</p>\r\n<p>یکی که دید ترا همچو حارث دوران</p>\r\n<p>یقین بمهدی آخر زمان کند اقرار</p>\r\n<p>رهروان از پاس عدلت در امان</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 105538,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 1
+                },
+                {
+                    "id": 42872003,
+                    "poemId": 28179,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 74,
+                    "relationOrder": 2,
+                    "poetName": "صامت بروجردی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/samet.gif",
+                    "fullUrl": "/samet/revayat-val-masaeb/sh2#bn14",
+                    "fullTitle": "صامت بروجردی » کتاب الروایات و المصائب » شمارهٔ ۲ - (سئوال سلمان از بندار یهودی)",
+                    "htmlExcerpt": "<p>ولی به دار فنایم دمی که بود قرار</p>\r\n<p>به سینه بود مرا مهر حیدر کرار</p>",
+                    "targetPoemId": 76706,
+                    "targetSectionIndex": 15,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

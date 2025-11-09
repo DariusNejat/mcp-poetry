@@ -1,0 +1,124 @@
+{
+    "verses": [
+        {
+            "id": 2258572,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "طمعِ خام که سودی بِکُنَم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: امید به سود زود و بی‌زحمت، ممکن است موجب از دست رفتن تمام سرمایه‌ام شود."
+        },
+        {
+            "id": 2258573,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سود، سرمایه به‌یک‌بار بِبُرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258574,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خَر، دعا کرد که بارَش بِبَرَند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خر دعا کرد که بارش را ببرند، اما سیل آمد و هم خر و هم بار را برد."
+        },
+        {
+            "id": 2258575,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سیل بِگْرفت و خَر و بار بِبُرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 14004,
+            "authorName": "مهدی",
+            "authorUrl": "",
+            "commentDate": "2016-12-18T10:31:35",
+            "htmlComment": "<p>درود<br />با عرض پوزش در مصراع اول بیت دوم،\"ببرند\"به گمانم صحیح است.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 74952,
+            "authorName": "محمدرضا",
+            "authorUrl": "http://mreza.ir",
+            "commentDate": "2018-10-01T02:27:31",
+            "htmlComment": "<p>مهدی درست میگه ، تصحیحش کنید لطفا ، ببردند اشتباهه ، مشخصه که اشتباهه ، ببرند درسته</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143179,
+            "poemId": 28107,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 30,
+            "ganjoorMetre": {
+                "id": 30,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلن (رمل مسدس مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12118
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "بارببرد",
+            "plainText": "طمع خام که سودی بکنم\r\nسود سرمایه به یک بار ببرد\r\nخر دعا کرد که بارش ببرند\r\nسیل بگرفت و خر و بار ببرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>طمعِ خام که سودی بِکُنَم</p></div>\r\n<div class=\"m2\"><p>سود، سرمایه به‌یک‌بار بِبُرد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>خَر، دعا کرد که بارَش بِبَرَند</p></div>\r\n<div class=\"m2\"><p>سیل بِگْرفت و خَر و بار بِبُرد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

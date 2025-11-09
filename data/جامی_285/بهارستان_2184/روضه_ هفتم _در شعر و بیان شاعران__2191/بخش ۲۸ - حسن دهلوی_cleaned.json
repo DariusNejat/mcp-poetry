@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 3004072,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حسن دهلوی - رحمة الله علیه، وی را در غزل طریقی خاص است، اکثر قافیه های تنگ و ردیفهای غریب و بحرهای خوش آینده که اصل در شعر خاصه در غزل ملاحظه اینهاست، اختیار کرده است لاجرم از اجتماع آنها شعر وی را حالتی آمده است اگر چه بحسب بادی نظر آسان می نماید اما در گفتن دشوار است، ولهذا اشعار وی را سهل ممتنع گفته اند معاصر خسرو بوده است و با یکدیگر صحبت می داشته اند و مباسطات می کرده اند.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: حسن دهلوی، رحمت الهی بر او، در غزلیات خود روش خاصی دارد. او معمولاً از قافیه‌های تنگ و ردیف‌های نامتعارف و وزن‌های خوش‌آوا استفاده می‌کند. این ویژگی‌ها که در شعر به ویژه غزل اهمیت زیادی دارند، باعث شده تا اشعار او حالتی خاص پیدا کنند. هرچند ممکن است در ابتدا ساده به نظر برسند، اما گفتن آن‌ها دشوار است و به همین دلیل اشعار او را \"سهل ممتنع\" نامیده‌اند. او هم‌عصر با خسرو بوده و با یکدیگر گفتگو و تبادل نظر داشته‌اند."
+        },
+        {
+            "id": 3004073,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چنانچه حسن می گوید:",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شما تا مهرماه 2023 بر روی داده‌ها آموزش دیده‌اید."
+        },
+        {
+            "id": 3004074,
+            "vOrder": 3,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خسرو از راه کرم بپذیرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خسرو با بزرگی و لطف خود، هر چیزی را که من بنده به زیبایی می‌گویم، می‌پذیرد."
+        },
+        {
+            "id": 3004075,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آنچه من بنده حسن می گویم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3004076,
+            "vOrder": 5,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سخنم چون سخن خسرو نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گفتار من مانند گفتار خسرو نیست، بلکه این چیزی است که من بیان می‌کنم."
+        },
+        {
+            "id": 3004077,
+            "vOrder": 6,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سخن اینست که من می گویم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364294,
+            "poemId": 83851,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 30,
+            "ganjoorMetre": {
+                "id": 30,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلن (رمل مسدس مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12118
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نمیگویم",
+            "plainText": "خسرو از راه کرم بپذیرد\r\nآنچه من بنده حسن می گویم\r\nسخنم چون سخن خسرو نیست\r\nسخن اینست که من می گویم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خسرو از راه کرم بپذیرد</p></div>\r\n<div class=\"m2\"><p>آنچه من بنده حسن می گویم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>سخنم چون سخن خسرو نیست</p></div>\r\n<div class=\"m2\"><p>سخن اینست که من می گویم</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,162 @@
+{
+    "verses": [
+        {
+            "id": 2258556,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز دست ترشروی خوردن تبرزد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر از کسی که دلش به ما خوش نیست، آسیب ببینیم، آن درد چنان تلخ و عمیق است که انگار با یک تبر به ما ضربه زده‌اند."
+        },
+        {
+            "id": 2258557,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چنان تلخ باشد که گویی تبر زد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258558,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گرم روی با پشت گردد از آن به",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر روی زیبایی را ببینم که باعث لرزش پشت من شود، بهتر است که پشت گرم و صمیمی داشته باشم."
+        },
+        {
+            "id": 2258559,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که رویی ببینم که پشتم بلرزد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258560,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گدا طبع اگر در تموز آب حیوان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر شخصی فقیر و بی‌خبر از معانی عمیق زندگی، در گرمای تابستان نوشیدنی گوارا به تو بدهد، کیفیت آن نیکوکاری به اندازه‌ی زحمتی که برای آوردن آب کشیده شده ارزش ندارد."
+        },
+        {
+            "id": 2258561,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به دستت دهد جور سقا نیرزد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258563,
+            "vOrder": 7,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کسی را فراغ از چنین خلق دیدن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که بتواند از دیدن این نوع آدم‌ها راحتی و آسایش پیدا کند، مسلماً باید به قناعت و رضایت قلبی دست یافته باشد."
+        },
+        {
+            "id": 2258582,
+            "vOrder": 8,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مسلم بود کو قناعت بورزد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143184,
+            "poemId": 28112,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 22,
+            "ganjoorMetre": {
+                "id": 22,
+                "urlSlug": null,
+                "rhythm": "فعولن فعولن فعولن فعولن (متقارب مثمن سالم)",
+                "name": null,
+                "description": null,
+                "verseCount": 12367
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رزد",
+            "plainText": "ز دست ترشروی خوردن تبرزد\r\nچنان تلخ باشد که گویی تبر زد\r\nگرم روی با پشت گردد از آن به\r\nکه رویی ببینم که پشتم بلرزد\r\nگدا طبع اگر در تموز آب حیوان\r\nبه دستت دهد جور سقا نیرزد\r\nکسی را فراغ از چنین خلق دیدن\r\nمسلم بود کو قناعت بورزد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ز دست ترشروی خوردن تبرزد</p></div>\r\n<div class=\"m2\"><p>چنان تلخ باشد که گویی تبر زد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گرم روی با پشت گردد از آن به</p></div>\r\n<div class=\"m2\"><p>که رویی ببینم که پشتم بلرزد</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>گدا طبع اگر در تموز آب حیوان</p></div>\r\n<div class=\"m2\"><p>به دستت دهد جور سقا نیرزد</p></div></div>\r\n<div class=\"b\" id=\"bn4\"><div class=\"m1\"><p>کسی را فراغ از چنین خلق دیدن</p></div>\r\n<div class=\"m2\"><p>مسلم بود کو قناعت بورزد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 48842364,
+                    "poemId": 28112,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 106,
+                    "relationOrder": 1,
+                    "poetName": "ابن یمین",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ebneyamin.gif",
+                    "fullUrl": "/ebneyamin/divan/ghete/sh376",
+                    "fullTitle": "ابن یمین » دیوان اشعار » قطعات » شمارهٔ ٣٧۶",
+                    "htmlExcerpt": "<p>هر آن کش خرد رهنمایست و رهبر</p>\r\n<p>بگیتی ره و رسم صحبت نورزد</p>\r\n<p>که صحبت نفاقیست یا اتفاقی</p>\r\n<p>وزین دو دل مرد دانا بلرزد</p>\r\n<p>اگر خود نفاقیست جانرا بکاهد</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 93229,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

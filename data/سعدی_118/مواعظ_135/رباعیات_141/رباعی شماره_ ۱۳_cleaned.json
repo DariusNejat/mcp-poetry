@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2256543,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ظلم از دل و دست ملک نیرو ببرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ظلم و ستم باعث می‌شود که قدرت و اعتبار یک کشور و حکومت از بین برود و عدالت نام نیک از زمانه را محو کند."
+        },
+        {
+            "id": 2256542,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عادل ز زمانه نام نیکو ببرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256541,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر تقویت ملک بری ملک بری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر سرزمین را تقویت کنی، خودت هم در امنیت خواهی بود؛ ولی اگر اقدام نکنی، کسانی که کار کنند، بهره‌مند خواهند شد."
+        },
+        {
+            "id": 2256540,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ور تو نکنی هر که کند او ببرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 102085,
+            "poemId": 10612,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وببرد",
+            "plainText": "ظلم از دل و دست ملک نیرو ببرد\r\nعادل ز زمانه نام نیکو ببرد\r\nگر تقویت ملک بری ملک بری\r\nور تو نکنی هر که کند او ببرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ظلم از دل و دست ملک نیرو ببرد</p></div>\r\n<div class=\"m2\"><p>عادل ز زمانه نام نیکو ببرد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر تقویت ملک بری ملک بری</p></div>\r\n<div class=\"m2\"><p>ور تو نکنی هر که کند او ببرد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 42651,
+                    "poemId": 10612,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 117,
+                    "relationOrder": 1,
+                    "poetName": "اوحدالدین کرمانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhad.gif",
+                    "fullUrl": "/ouhad/robaee/bab8/sh85",
+                    "fullTitle": "اوحدالدین کرمانی » دیوان رباعیات » الباب الثامن: فی الخصال المذمومة و ما یتولد منها » شمارهٔ ۸۵",
+                    "htmlExcerpt": "<p>ظلم آب زرخ، زور ز بازو بُبَرد</p>\r\n<p>رنگ از گل وز مشک ختن بو بُبَرد</p>\r\n<p>گر بر سر مظلوم نهی پای به ظلم</p>\r\n<p>گر خود تو سکندری که دست «هم» او بُبَرد</p>",
+                    "targetPoemId": 98607,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

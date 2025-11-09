@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3001827,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا ترک عوایق و علایق نکنی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای عبور از موانع و وابستگی‌ها، باید از همه‌ی مشغله‌ها و تعلقات گذشته خود فاصله بگیری."
+        },
+        {
+            "id": 3001828,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قطع نظر ازکل خلایق نکنی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001829,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در قبله توحید ز روی اخلاص",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در مسیر یک‌سویگی و اعتقاد به خدا، سجده‌ای از روی خلوص و صداقت انجام نمی‌دهی که شایسته و مناسب باشد."
+        },
+        {
+            "id": 3001830,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یک سجده شایسته لایق نکنی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352848,
+            "poemId": 80766,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لایقنکنی",
+            "plainText": "تا ترک عوایق و علایق نکنی\r\nقطع نظر ازکل خلایق نکنی\r\nدر قبله توحید ز روی اخلاص\r\nیک سجده شایسته لایق نکنی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا ترک عوایق و علایق نکنی</p></div>\r\n<div class=\"m2\"><p>قطع نظر ازکل خلایق نکنی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در قبله توحید ز روی اخلاص</p></div>\r\n<div class=\"m2\"><p>یک سجده شایسته لایق نکنی</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 494261,
+                    "poemId": 80766,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh697",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۶۹۷",
+                    "htmlExcerpt": "<p>تا ترک علایق و عوایق نکنی</p>\r\n<p>یک سجدهٔ شایستهٔ لایق نکنی</p>\r\n<p>حقا که ز دام لات و عزی نرهی</p>\r\n<p>تا ترک خود و جمله خلایق نکنی</p>",
+                    "targetPoemId": 21205,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

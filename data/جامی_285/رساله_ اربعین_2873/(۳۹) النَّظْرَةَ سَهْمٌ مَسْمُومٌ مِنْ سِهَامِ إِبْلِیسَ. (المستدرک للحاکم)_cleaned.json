@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 4772412,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دیدن زلف و خال نامحرم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دیدن زلف و خال شخص نامحرم، نشانه‌ای از فریب و دام‌های پنهانی است."
+        },
+        {
+            "id": 4772413,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دانۀ کید و دام تلبیس است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772414,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر نظر ناوکیست زهرآلود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر نگاهی که به سوی کسی می‌اندازیم، ممکن است خطرناک و مملو از فریب باشد، زیرا این نگاه‌ها می‌توانند مانند تیرهایی از کمان شیطان عمل کنند که آسیب‌زا و زهرآلود هستند."
+        },
+        {
+            "id": 4772415,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کان ز شست کمان ابلیس است",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558987,
+            "poemId": 125489,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114336
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یساست",
+            "plainText": "دیدن زلف و خال نامحرم\r\nدانۀ کید و دام تلبیس است\r\nهر نظر ناوکیست زهرآلود\r\nکان ز شست کمان ابلیس است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دیدن زلف و خال نامحرم</p></div>\r\n<div class=\"m2\"><p>دانۀ کید و دام تلبیس است</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هر نظر ناوکیست زهرآلود</p></div>\r\n<div class=\"m2\"><p>کان ز شست کمان ابلیس است</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 9938582,
+                    "poemId": 125489,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/hadighe/hdgh03/sh28#bn3",
+                    "fullTitle": "سنایی » حدیقة الحقیقه و شریعة الطریقه » الباب الثّالث: اندر نعت پیامبر ما محمّد مصطفی علیه‌السّلام و فضیلت وی بر جمیع پیغمبران » بخش ۲۸ - فی مذمّة اعدائه و حسّاده",
+                    "htmlExcerpt": "<p>آنکه مرد دها و تلبیس است</p>\r\n<p>آن ته خال و نه عم که ابلیس است</p>",
+                    "targetPoemId": 49464,
+                    "targetSectionIndex": 4,
+                    "poetMorePoemsLikeThisCount": 1
+                },
+                {
+                    "id": 9938583,
+                    "poemId": 125489,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 76,
+                    "relationOrder": 2,
+                    "poetName": "حزین لاهیجی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/hazin.gif",
+                    "fullUrl": "/hazin/manavi-hz/vadeeat-ol-badeea/sh41#bn34",
+                    "fullTitle": "حزین لاهیجی » مثنویات » ودیعة البدیعه (حدیقهٔ ثانی) » بخش ۴۱",
+                    "htmlExcerpt": "<p>مکر و تلبیس، خوی ابلیس است</p>\r\n<p>همه ریش تو قحبه، تلبیس است</p>",
+                    "targetPoemId": 83645,
+                    "targetSectionIndex": 35,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

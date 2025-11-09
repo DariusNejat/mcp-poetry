@@ -1,0 +1,84 @@
+{
+    "verses": [
+        {
+            "id": 2260074,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کوته‌نظران را نبود جز غم خویش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسانی که دیدگاه‌های تنگ‌نظرانه دارند، فقط به درد و رنج خود فکر می‌کنند، اما افرادی که دیدگاه وسیع‌تری دارند، به مشکلات دیگران و همچنین به خودشان نیز اهمیت می‌دهند."
+        },
+        {
+            "id": 2260068,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صاحبنظران را غم بیگانه و خویش",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146809,
+            "poemId": 31591,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "خویش",
+            "plainText": "کوته نظران را نبود جز غم خویش\r\nصاحبنظران را غم بیگانه و خویش",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>کوته‌نظران را نبود جز غم خویش</p></div>\r\n<div class=\"m2\"><p>صاحبنظران را غم بیگانه و خویش</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 7789199,
+                    "poemId": 31591,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 114,
+                    "relationOrder": 1,
+                    "poetName": "ابوالحسن فراهانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abolhasan.gif",
+                    "fullUrl": "/abolhasan/divan/robaee/sh105",
+                    "fullTitle": "ابوالحسن فراهانی » دیوان اشعار » رباعیات » شمارهٔ  ۱۰۵",
+                    "htmlExcerpt": "<p>هند وی سر زلف تو ای کافر کیش</p>\r\n<p>گر میل ندارد که بدزد و دل خویش</p>\r\n<p>از بهر چه بینمش بر اطراف رخت</p>\r\n<p>چون دزد به ماهتاب پیچان بر خویش</p>",
+                    "targetPoemId": 96368,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002199,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهیم به بستر هلاک افتادن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: می‌خواهیم به جایی برسیم که از اوج و بلندی سقوط کنیم و به عمق خطر و نابودی بیفتیم."
+        },
+        {
+            "id": 3002198,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز پایه عالی به مغاک افتادن",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002197,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ناپخته هنوز میوه جان به کمال",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: میوه‌ی نارس هنوز به بلوغ و کمال نرسیده است، و این به آن معنی است که گاهی برای رسیدن به تکامل باید از درخت وجود خود جدا شده و به خاک بیفتد."
+        },
+        {
+            "id": 3002196,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهد ز درخت تن به خاک افتادن",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352902,
+            "poemId": 80820,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اکافتادن",
+            "plainText": "خواهیم به بستر هلاک افتادن\r\nوز پایه عالی به مغاک افتادن\r\nناپخته هنوز میوه جان به کمال\r\nخواهد ز درخت تن به خاک افتادن",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خواهیم به بستر هلاک افتادن</p></div>\r\n<div class=\"m2\"><p>وز پایه عالی به مغاک افتادن</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ناپخته هنوز میوه جان به کمال</p></div>\r\n<div class=\"m2\"><p>خواهد ز درخت تن به خاک افتادن</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

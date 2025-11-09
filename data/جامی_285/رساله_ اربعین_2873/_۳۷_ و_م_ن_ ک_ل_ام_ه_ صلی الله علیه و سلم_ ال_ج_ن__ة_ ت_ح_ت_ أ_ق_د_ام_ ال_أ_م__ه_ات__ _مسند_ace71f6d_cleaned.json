@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772404,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سر ز مادر مکش که تاج شرف",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچگاه از مادر خود دور نشو، زیرا افتخار و شرف تو از طریق او به دست می‌آید."
+        },
+        {
+            "id": 4772405,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گردی از راه مادران باشد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772406,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خاک شو زیر پای او که بهشت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به خودت بیاموز که در برابر او humble و فروتن باش، زیرا ارزش و مقام او به اندازه‌ای بالاست که بهشت تحت پاهای مادران قرار دارد."
+        },
+        {
+            "id": 4772407,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در قدمگاه مادران باشد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558985,
+            "poemId": 125487,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اهمادرانباشد",
+            "plainText": "سر ز مادر مکش که تاج شرف\r\nگردی از راه مادران باشد\r\nخاک شو زیر پای او که بهشت\r\nدر قدمگاه مادران باشد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سر ز مادر مکش که تاج شرف</p></div>\r\n<div class=\"m2\"><p>گردی از راه مادران باشد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>خاک شو زیر پای او که بهشت</p></div>\r\n<div class=\"m2\"><p>در قدمگاه مادران باشد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

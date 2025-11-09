@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985675,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا نیفتادت ز کار ای پیر کار از رعشه دست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تا زمانی که در کار خود یقین نداری و دستت لرزان است، نباید به خودت اعتماد کنی؛ زیرا وقتی اعتماد نداشته باشی، هیچ کاری از تو برنخواهد آمد."
+        },
+        {
+            "id": 2985674,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نامدت باور که ناید هیچ کار از دست تو",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985673,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چیست دانی جنبش دستت چنین بی اختیار",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آیا می‌دانی که چرا دستت این‌گونه بی‌اختیار حرکت می‌کند؟ یعنی ای غافل، بدان که کنترل از دست تو خارج شده است."
+        },
+        {
+            "id": 2985672,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یعنی ای غافل برون است اختیار از دست تو",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351297,
+            "poemId": 79587,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ارازدستتو",
+            "plainText": "تا نیفتادت ز کار ای پیر کار از رعشه دست\r\nنامدت باور که ناید هیچ کار از دست تو\r\nچیست دانی جنبش دستت چنین بی اختیار\r\nیعنی ای غافل برون است اختیار از دست تو",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا نیفتادت ز کار ای پیر کار از رعشه دست</p></div>\r\n<div class=\"m2\"><p>نامدت باور که ناید هیچ کار از دست تو</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چیست دانی جنبش دستت چنین بی اختیار</p></div>\r\n<div class=\"m2\"><p>یعنی ای غافل برون است اختیار از دست تو</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

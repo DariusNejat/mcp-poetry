@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987487,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یا رب سوی مقصدم ره سیر بده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای خدا، به سوی هدفم راهی بگشا و خواسته‌ام را از کعبه و آتشکده (مکان‌های مقدس) پر کن."
+        },
+        {
+            "id": 2987486,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مقصود دلم ز کعبه و دیر بده",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987485,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با غیر تو شغل ناگوار است مرا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: با دیگری زندگی برایم دشوار است، تنها با خودت می‌توانم آرامش پیدا کنم، پس از دیگران به من طعمی از آسایش بده."
+        },
+        {
+            "id": 2987484,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شغلی با خود، فراغی از غیر بده",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351652,
+            "poemId": 79739,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یربده",
+            "plainText": "یا رب سوی مقصدم ره سیر بده\r\nمقصود دلم ز کعبه و دیر بده\r\nبا غیر تو شغل ناگوار است مرا\r\nشغلی با خود فراغی از غیر بده",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یا رب سوی مقصدم ره سیر بده</p></div>\r\n<div class=\"m2\"><p>مقصود دلم ز کعبه و دیر بده</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>با غیر تو شغل ناگوار است مرا</p></div>\r\n<div class=\"m2\"><p>شغلی با خود، فراغی از غیر بده</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

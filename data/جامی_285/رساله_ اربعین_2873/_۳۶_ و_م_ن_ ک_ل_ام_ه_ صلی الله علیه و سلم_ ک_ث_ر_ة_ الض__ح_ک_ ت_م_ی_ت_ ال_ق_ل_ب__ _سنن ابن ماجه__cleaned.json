@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772400,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خرّم آنکس که بهرِ زنده دلی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شخصی خوشحال و خوشبخت است که برای زنده نگه ‌داشتن روح و دل دیگران، لبخندش را پنهان کند و به نوعی از خنده‌اش صرف‌نظر کند."
+        },
+        {
+            "id": 4772401,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زیر لب خنده را بمیراند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772402,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خنده کم کن که خندۀ بسیار",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: لبخندهایت را کم کن، زیرا خندیدن زیاد می‌تواند دل‌های زنده را بی‌جان کند."
+        },
+        {
+            "id": 4772403,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صد دل زنده را بمیراند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558984,
+            "poemId": 125486,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندهرابمیراند",
+            "plainText": "خرم آنکس که بهر زنده دلی\r\nزیر لب خنده را بمیراند\r\nخنده کم کن که خندۀ بسیار\r\nصد دل زنده را بمیراند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خرّم آنکس که بهرِ زنده دلی</p></div>\r\n<div class=\"m2\"><p>زیر لب خنده را بمیراند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>خنده کم کن که خندۀ بسیار</p></div>\r\n<div class=\"m2\"><p>صد دل زنده را بمیراند</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

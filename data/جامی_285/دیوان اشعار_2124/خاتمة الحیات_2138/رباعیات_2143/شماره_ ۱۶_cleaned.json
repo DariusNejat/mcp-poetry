@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 3002118,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در خلوت تنگ تافت آن شیخ کرخ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در فضایی محصور و دلگیر، آن پیرمرد کرخی به شدت مشغول کار در تنور است، جایی که شب تاریک با بوی ناخوشایند شوره و مخ پر شده است."
+        },
+        {
+            "id": 3002117,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بس گرم تنورکی شب از شوره و مخ",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002116,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گویی که گشاد مالک اندر برزخ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به نظر می‌رسد که مالکی در برزخ، درون قبر شخصی بدبخت، دریچه‌ای به دوزخ باز کرده است."
+        },
+        {
+            "id": 3002115,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در گور شقی دریچه ای از دوزخ",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352911,
+            "poemId": 80829,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "خ",
+            "plainText": "در خلوت تنگ تافت آن شیخ کرخ\r\nبس گرم تنورکی شب از شوره و مخ\r\nگویی که گشاد مالک اندر برزخ\r\nدر گور شقی دریچه ای از دوزخ",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>در خلوت تنگ تافت آن شیخ کرخ</p></div>\r\n<div class=\"m2\"><p>بس گرم تنورکی شب از شوره و مخ</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گویی که گشاد مالک اندر برزخ</p></div>\r\n<div class=\"m2\"><p>در گور شقی دریچه ای از دوزخ</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 61125668,
+                    "poemId": 80829,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 93,
+                    "relationOrder": 1,
+                    "poetName": "رضاقلی خان هدایت",
+                    "poetImageUrl": "/api/ganjoor/poet/image/rhedayat.gif",
+                    "fullUrl": "/rhedayat/riazolarefin/rowze2/sh31#bn7",
+                    "fullTitle": "رضاقلی خان هدایت » تذکرهٔ ریاض العارفین » روضهٔ دوم در ذکر فضلا و محقّقین حکما » بخش ۳۱ - خیام نیشابوری",
+                    "htmlExcerpt": "<p>خوش باش که بعد از من و تو ماه بسی</p>\r\n<p>از سلخ به غرّه آید از غره به سلخ</p>",
+                    "targetPoemId": 88314,
+                    "targetSectionIndex": 7,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 61125669,
+                    "poemId": 80829,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 187,
+                    "relationOrder": 2,
+                    "poetName": "صفی علیشاه",
+                    "poetImageUrl": "/api/ganjoor/poet/image/safi.gif",
+                    "fullUrl": "/safi/divan/robaee/sh34",
+                    "fullTitle": "صفی علیشاه » دیوان اشعار » رباعیات » شمارهٔ ۳۴",
+                    "htmlExcerpt": "<p>ای ماه من ای نگار شیرین پاسخ</p>\r\n<p>دی رقت و جهان ز فرودین شد خلخ</p>\r\n<p>بر خیز و بر افروز بزیبائی رخ</p>\r\n<p>تا بر همه نو بهار گرددد فرخ</p>",
+                    "targetPoemId": 138706,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

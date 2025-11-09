@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 3002954,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بامدادی موبد موبدان با قباد همعنان می رفت مرکب وی به دفع فضلات قوایم خود را از دم تا سم بیالود و تشویر تمام به وی راه یافت در آن اثنا قباد وی را از آداب همرکابی ملوک و همعنانی سلاطین سؤال کرد.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: صبحگاهی، موبد موبدان همراه با قباد در حال حرکت بود. اسب او به دلیل دفع فضلات دچار کثیفی شده بود و تمام بدنش به این حالت درآمده بود. در همین حین، قباد از او درباره آداب همراهی پادشاهان و هم‌نشینی با سلاطین پرسید."
+        },
+        {
+            "id": 3002953,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفت: یکی آن است که در شبی که بامداد آن با پادشاه سواری خواهد کرد مرکب خود را چندان علف ندهد که بامداد موجب تشویر راکب گردد قباد استحسان وی کرد و گفت: بدین حسن کیاست و صدق فراست که رسیده ای به آنچه رسیده ای.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: او گفت: یکی از ویژگی‌ها این است که در شبی که فردا پادشاه با اسب سوار می‌شود، باید به اسب خود زیاد علف ندهد تا در صبح وقتی سوار شد، اسب نتواند به خوبی حرکت کند. قباد این نکته را پسندید و گفت: به خاطر این تدبیر و درک صحیح، به این جایگاه رسیده‌ای."
+        },
+        {
+            "id": 3002952,
+            "vOrder": 3,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ناخردمند که بر قاعده طبع رود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که بی‌توجه به ویژگی‌های طبیعی و انسانی خود عمل کند، به راحتی از مسیر درست و صحیح دور می‌شود."
+        },
+        {
+            "id": 3002951,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همه آداب وی افتد ز ره صدق و صواب",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002950,
+            "vOrder": 5,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لیک بخرد که به دستور خرد کار کند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر انسان با عقل و خرد خود عمل کند، می‌تواند از زیبایی‌های ادب و درستی رفتار بیاموزد و به نتیجه‌ای خوب برسد."
+        },
+        {
+            "id": 3002949,
+            "vOrder": 6,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شود از حسن کیاست ادب آموز دواب",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364018,
+            "poemId": 83730,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "واب",
+            "plainText": "ناخردمند که بر قاعده طبع رود\r\nهمه آداب وی افتد ز ره صدق و صواب\r\nلیک بخرد که به دستور خرد کار کند\r\nشود از حسن کیاست ادب آموز دواب",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ناخردمند که بر قاعده طبع رود</p></div>\r\n<div class=\"m2\"><p>همه آداب وی افتد ز ره صدق و صواب</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>لیک بخرد که به دستور خرد کار کند</p></div>\r\n<div class=\"m2\"><p>شود از حسن کیاست ادب آموز دواب</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2256631,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از دست مده طریق احسان پدر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: راه نیکی و محبت به پدر را از دست نده، زیرا از این طریق به مقام و نعمت‌های او دست می‌یابی."
+        },
+        {
+            "id": 2256630,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا بر بخوری ز ملک و فرمان پدر",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256629,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جان پدرت از ان جهان می‌گوید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: جان پدرت از دنیا سخن می‌گوید، پس مواظب باش که به خواسته‌ام عمل کنی، جان پدر."
+        },
+        {
+            "id": 2256628,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زنهار خلاف من مکن جان پدر",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 102105,
+            "poemId": 10632,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انپدر",
+            "plainText": "از دست مده طریق احسان پدر\r\nتا بر بخوری ز ملک و فرمان پدر\r\nجان پدرت از ان جهان می گوید\r\nزنهار خلاف من مکن جان پدر",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از دست مده طریق احسان پدر</p></div>\r\n<div class=\"m2\"><p>تا بر بخوری ز ملک و فرمان پدر</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>جان پدرت از ان جهان می‌گوید</p></div>\r\n<div class=\"m2\"><p>زنهار خلاف من مکن جان پدر</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 21577349,
+                    "poemId": 10632,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 177,
+                    "relationOrder": 1,
+                    "poetName": "سوزنی سمرقندی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/soozani.gif",
+                    "fullUrl": "/soozani/divan/hazl/robaee/sh1",
+                    "fullTitle": "سوزنی سمرقندی » دیوان اشعار » هزلیات » رباعیات » شمارهٔ ۱",
+                    "htmlExcerpt": "<p>ای دزد هجا و مدح دیوان پدر</p>\r\n<p>گوئی که شدم سوار میدان پدر</p>\r\n<p>من رستم شعرم و تو سهراب منی</p>\r\n<p>از خنجر من جان نبری جان پدر</p>",
+                    "targetPoemId": 132504,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 21577350,
+                    "poemId": 10632,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 148,
+                    "relationOrder": 2,
+                    "poetName": "آذر بیگدلی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/azar.gif",
+                    "fullUrl": "/azar/divan/robaee/sh88",
+                    "fullTitle": "آذر بیگدلی » دیوان اشعار » رباعیات » شمارهٔ ۸۸",
+                    "htmlExcerpt": "<p>ای رفته سوی خلد، ز دامان پدر</p>\r\n<p>وی داده بچنگ غم گریبان پدر</p>\r\n<p>با اینهمه مهربانی آخر دیدی</p>\r\n<p>با جان پدر چه کردی ای جان پدر؟!</p>",
+                    "targetPoemId": 119009,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

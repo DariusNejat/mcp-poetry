@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002263,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا بر سر خود پات نبینم نروم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تا زمانی که بر سر خودم پاتی نبینم به جایی نمی‌روم و تا وقتی که در خودت جایی نبینم از جایی نمی‌روم."
+        },
+        {
+            "id": 3002262,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا بر در خود جات نبینم نروم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002261,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بهر تو ز دیده منظری ساخته ام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای تو از دیده‌ام منظره‌ای ساخته‌ام تا در آن تماشا کنم و از خودم دور نشوم."
+        },
+        {
+            "id": 3002260,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در منظر خود تات نبینم نروم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352920,
+            "poemId": 80838,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اتنبینمنروم",
+            "plainText": "تا بر سر خود پات نبینم نروم\r\nتا بر در خود جات نبینم نروم\r\nبهر تو ز دیده منظری ساخته ام\r\nدر منظر خود تات نبینم نروم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا بر سر خود پات نبینم نروم</p></div>\r\n<div class=\"m2\"><p>تا بر در خود جات نبینم نروم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بهر تو ز دیده منظری ساخته ام</p></div>\r\n<div class=\"m2\"><p>در منظر خود تات نبینم نروم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

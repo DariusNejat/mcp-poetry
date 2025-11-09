@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772304,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مرد را هرچه بگذرد به زبان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هرچه زمان بگذرد، اگر مرد عیبی بگوید، زبان او را نمی‌تواند عذر کند و فراتر از آن عمل کردن، نادرست است."
+        },
+        {
+            "id": 4772305,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عیب باشد ورای آن کردن",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772306,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وعده در ذمّۀ کَرَم قرض است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وعده‌ و قول‌هایی که می‌دهیم مانند قرضی است که باید به آن عمل کنیم و در واقع بر ما فرض است که آن را ادا کنیم."
+        },
+        {
+            "id": 4772307,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فرض باشد ادای آن کردن",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558960,
+            "poemId": 125462,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ایانکردن",
+            "plainText": "مرد را هرچه بگذرد به زبان\r\nعیب باشد ورای آن کردن\r\nوعده در ذمۀ کرم قرض است\r\nفرض باشد ادای آن کردن",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>مرد را هرچه بگذرد به زبان</p></div>\r\n<div class=\"m2\"><p>عیب باشد ورای آن کردن</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>وعده در ذمّۀ کَرَم قرض است</p></div>\r\n<div class=\"m2\"><p>فرض باشد ادای آن کردن</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2258778,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مرکب از بهر راحتی باشد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این شعر می‌گوید که وسیله‌ای که باید موجب آسایش و راحتی انسان شود، در واقع ممکن است باعث زحمت و سختی او شود. به عبارتی، هر آنچه که برای بهبود زندگی طراحی شده، گاهی اوقات می‌تواند باعث ایجاد چالش و مشکل شود."
+        },
+        {
+            "id": 2258779,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بنده از اسب خویش در رنجست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258780,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گوشت قطعا بر استخوانش نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گوشت به‌طور قطع روی استخوانش قرار ندارد؛ اگر راست بگویید، او شبیه اسب شطرنج است."
+        },
+        {
+            "id": 2258781,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "راست خواهی چو اسب شطرنجست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143140,
+            "poemId": 28068,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رنجست",
+            "plainText": "مرکب از بهر راحتی باشد\r\nبنده از اسب خویش در رنجست\r\nگوشت قطعا بر استخوانش نیست\r\nراست خواهی چو اسب شطرنجست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>مرکب از بهر راحتی باشد</p></div>\r\n<div class=\"m2\"><p>بنده از اسب خویش در رنجست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گوشت قطعا بر استخوانش نیست</p></div>\r\n<div class=\"m2\"><p>راست خواهی چو اسب شطرنجست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

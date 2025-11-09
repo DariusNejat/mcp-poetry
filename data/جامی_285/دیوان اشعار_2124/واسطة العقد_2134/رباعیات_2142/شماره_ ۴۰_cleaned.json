@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002064,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با تیغ تو گر سرنفرازم چه کنم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر با تیغ تو سرم را بزنند، چه کار می‌توانم بکنم؟ در راه عشق تو، چه باید بکنم که تسلیم نشوم؟"
+        },
+        {
+            "id": 3002065,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سر در ره عشق تو نبازم چه کنم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002066,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون دولت یافت نشد نصیب دگران",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی خوشبختی و کامیابی به من نرسید و نصیب دیگران شد، با حالتی آشفته و ناهنجار نمی‌توانم خودم را تسلیم کنم. چه باید کرد؟"
+        },
+        {
+            "id": 3002067,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با محنت نایاب نسازم چه کنم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352861,
+            "poemId": 80779,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ازمچهکنم",
+            "plainText": "با تیغ تو گر سرنفرازم چه کنم\r\nسر در ره عشق تو نبازم چه کنم\r\nچون دولت یافت نشد نصیب دگران\r\nبا محنت نایاب نسازم چه کنم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>با تیغ تو گر سرنفرازم چه کنم</p></div>\r\n<div class=\"m2\"><p>سر در ره عشق تو نبازم چه کنم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چون دولت یافت نشد نصیب دگران</p></div>\r\n<div class=\"m2\"><p>با محنت نایاب نسازم چه کنم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,100 @@
+{
+    "verses": [
+        {
+            "id": 3002330,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "می نماید شاخ ریحان ترت بر آفتاب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شاخۀ ریحان تو در برابر آفتاب خودنمایی می‌کند و دل ما را نشان می‌دهد که چگونه در این پیچ و تاب مانده است."
+        },
+        {
+            "id": 3002329,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بین دل ما را که چون مانده‌ست ازین در پیچ و تاب",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352958,
+            "poemId": 80876,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "تاب",
+            "plainText": "می نماید شاخ ریحان ترت بر آفتاب\r\nبین دل ما را که چون مانده ست ازین در پیچ و تاب",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>می نماید شاخ ریحان ترت بر آفتاب</p></div>\r\n<div class=\"m2\"><p>بین دل ما را که چون مانده‌ست ازین در پیچ و تاب</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 5451075,
+                    "poemId": 80876,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 5,
+                    "relationOrder": 1,
+                    "poetName": "مولانا",
+                    "poetImageUrl": "/api/ganjoor/poet/image/moulavi.gif",
+                    "fullUrl": "/moulavi/shams/tarjeeat/sh3#bn22",
+                    "fullTitle": "مولانا » دیوان شمس » ترجیعات » سوم",
+                    "htmlExcerpt": "<p>ای برای آفتابت فتنه گشته آفتاب</p>\r\n<p>روی سرخ من توی از روی زردم رو متاب</p>",
+                    "targetPoemId": 5857,
+                    "targetSectionIndex": 6,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 5451076,
+                    "poemId": 80876,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 74,
+                    "relationOrder": 2,
+                    "poetName": "صامت بروجردی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/samet.gif",
+                    "fullUrl": "/samet/ashaar-e-mosibat/sh20#bn52",
+                    "fullTitle": "صامت بروجردی » اشعار مصیبت » شمارهٔ ۲۰ - در استغاثه به حضرت امام زمان ارواح العالمین له الفداء",
+                    "htmlExcerpt": "<p>گردن ما شد ذلیل ذلت ذل و رقاب</p>\r\n<p>کفر شد روپوش ایمان ون سحاب آفتاب</p>\r\n<p>رخ ز ما ای آفتاب لطف و احسان بر متاب</p>\r\n<p>سرگذشت ما اگر خواهی ز سربگذشت آب</p>",
+                    "targetPoemId": 76845,
+                    "targetSectionIndex": 18,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

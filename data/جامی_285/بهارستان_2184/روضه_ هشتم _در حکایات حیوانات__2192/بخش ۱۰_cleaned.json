@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3004260,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کبوتر را گفتند چونست که تو دو بچه بیش برنیاری و چون مرغ خانگی بر بیشتر از آن قدرت نداری؟ گفت: بچه کبوتر غذا از حوصله مادر و پدر می خورد و چوژه مرغ خانگی از مزبله بر هر راهگذر، از یک حوصله غذای دو بچه بیش نتوان داد و از نیم مزبله در روزی هزار چوژه توان گشاد.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کبوتر را پرسیدند چرا نمی‌تواند بیش از دو جوجه بیاورد و مانند مرغ خانگی جوجه‌های بیشتری تولید نمی‌کند. او پاسخ داد که جوجه‌های کبوتر غذا را از والدین خود دریافت می‌کنند، اما جوجه‌های مرغ خانگی از زباله‌ها تغذیه می‌کنند و به همین دلیل، کبوتر تنها می‌تواند به دو جوجه خود غذا بدهد، در حالی که مرغ خانگی می‌تواند از زباله‌ها به تعداد زیادی جوجه تغذیه کند."
+        },
+        {
+            "id": 3004259,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهی که شوی حلال روزی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر می‌خواهی روزی‌ات حلال باشد، باید از داشتن زن و فرزند زیاد خودداری کنی."
+        },
+        {
+            "id": 3004258,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همخانه مکن عیال بسیار",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3004257,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دانی که درین سراچه تنگ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: می‌دانی که در این خانه‌ی محدود، نمی‌توان چیزهای حلال زیادی به دست آورد."
+        },
+        {
+            "id": 3004256,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حاصل نشود حلال بسیار",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364329,
+            "poemId": 83865,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 13,
+            "ganjoorMetre": {
+                "id": 13,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن فعولن (هزج مسدس اخرب مقبوض محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 40050
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "البسیار",
+            "plainText": "خواهی که شوی حلال روزی\r\nهمخانه مکن عیال بسیار\r\nدانی که درین سراچه تنگ\r\nحاصل نشود حلال بسیار",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خواهی که شوی حلال روزی</p></div>\r\n<div class=\"m2\"><p>همخانه مکن عیال بسیار</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دانی که درین سراچه تنگ</p></div>\r\n<div class=\"m2\"><p>حاصل نشود حلال بسیار</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

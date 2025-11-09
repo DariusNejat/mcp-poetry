@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2259546,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پادشاهان پاسبانانند مر درویش را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: پادشاهان نگهبانان درویشان هستند و نصیحت‌های پیران ممکن است تلخ و سخت به نظر برسد، اما به آن گوش بده و بدخوی نشو."
+        },
+        {
+            "id": 2259547,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پند پیران تلخ باشد بشنو و بدخو مباش",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259644,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون کمند انداخت دزد و رخت مسکینی ببرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی دزد کمندش را می‌اندازد و لباس یک بیچاره را می‌برد، ممکن است پاسبان خواب باشد. تو یا باید در این وضع خاموش بمانی یا اینکه وارد ماجرا نشوی."
+        },
+        {
+            "id": 2259645,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پاسبان خفته خواهی باش و خواهی گو مباش",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143267,
+            "poemId": 28195,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ومباش",
+            "plainText": "پادشاهان پاسبانانند مر درویش را\r\nپند پیران تلخ باشد بشنو و بدخو مباش\r\nچون کمند انداخت دزد و رخت مسکینی ببرد\r\nپاسبان خفته خواهی باش و خواهی گو مباش",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>پادشاهان پاسبانانند مر درویش را</p></div>\r\n<div class=\"m2\"><p>پند پیران تلخ باشد بشنو و بدخو مباش</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چون کمند انداخت دزد و رخت مسکینی ببرد</p></div>\r\n<div class=\"m2\"><p>پاسبان خفته خواهی باش و خواهی گو مباش</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31640480,
+                    "poemId": 28195,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 134,
+                    "relationOrder": 1,
+                    "poetName": "فرخی یزدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/yazdi.gif",
+                    "fullUrl": "/yazdi/divan/ghazal/sh136",
+                    "fullTitle": "فرخی یزدی » دیوان اشعار » غزلیات » شمارهٔ ۱۳۶",
+                    "htmlExcerpt": "<p>در چمن ای دل چو من غیر از گل یکرو مباش</p>\r\n<p>گر چو من یکرو شدی دربند رنگ و بو مباش</p>\r\n<p>تا نخوانندت بخوان هر جا مشو بی وعده سبز</p>\r\n<p>تا نبینی رنگ زردی چون گل خودرو مباش</p>\r\n<p>گاه سرگردانی و هنگام سختی بهر فکر</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 111493,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

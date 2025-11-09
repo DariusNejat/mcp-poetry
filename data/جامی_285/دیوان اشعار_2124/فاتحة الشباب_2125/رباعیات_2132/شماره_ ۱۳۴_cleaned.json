@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987470,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عالم همه با حوادث آفات است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دنیا پر از حوادث و مشکلات است و کسی که بخواهد تنها به خیال و تصور خود تکیه کند، در واقع چیزی حقیقی را انکار کرده است."
+        },
+        {
+            "id": 2987469,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "منفی ست که وهم می کند اثبات است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987468,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر چیز که رنگ و بوی هستی دارد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر چیزی که دارای ویژگی‌های وجودی مانند رنگ و بو باشد، یا از اثرات خداوند است، یا به صفات او مربوط می‌شود، یا از ذات خود او نشأت می‌گیرد."
+        },
+        {
+            "id": 2987467,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یا فعل حق است یا صفت یا ذات است",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351666,
+            "poemId": 79753,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اتاست",
+            "plainText": "عالم همه با حوادث آفات است\r\nمنفی ست که وهم می کند اثبات است\r\nهر چیز که رنگ و بوی هستی دارد\r\nیا فعل حق است یا صفت یا ذات است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>عالم همه با حوادث آفات است</p></div>\r\n<div class=\"m2\"><p>منفی ست که وهم می کند اثبات است</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هر چیز که رنگ و بوی هستی دارد</p></div>\r\n<div class=\"m2\"><p>یا فعل حق است یا صفت یا ذات است</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

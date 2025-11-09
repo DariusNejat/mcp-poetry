@@ -1,0 +1,152 @@
+{
+    "verses": [
+        {
+            "id": 3002982,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روزی اسکندر با سرهنگان خویش برنشسته بود، یکی از ایشان گفت: خداوند - سبحانه - تو را ملک بزرگ داده است، زنان بسیار کن تا فرزندان تو بسیار گردند و یادگار تو اندر جهان بماند.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: روزی اسکندر در جمع سرهنگ‌های خود نشسته بود که یکی از آنها گفت: خداوند به تو سلطنت بزرگی داده است، پس زنان زیادی بگیر تا فرزندانت زیاد شوند و یاد تو در دنیا باقی بماند."
+        },
+        {
+            "id": 3002981,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جواب داد که یادگار مرد نه فرزندان اوست بلکه سنتهای خوب و سیرتهای نیکوست، نیکو نبود آن کس که بر مردان جهان غلبه کرده است زنان بر وی غلبه کنند.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: او گفت که یادگاری که از یک مرد باقی می‌ماند، فرزندان او نیستند، بلکه سنت‌ها و ویژگی‌های نیکویی است که از او به جا می‌ماند. همچنین به این نکته اشاره کرد که فردی که به دیگران تسلط دارد، در واقع به وسیله‌ای از طرف زنان تحت تأثیر قرار می‌گیرد و این نشان‌دهنده نیکو بودن او نیست."
+        },
+        {
+            "id": 3002980,
+            "vOrder": 3,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو نیست پیش پدر اینقدر یقین که پسر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی که خود پدر هم نتواند به طور قطع تشخیص دهد که آیا فرزندش از گروه نادانان است یا خردمندان، نشان‌دهنده نبودن یقین و اعتماد است."
+        },
+        {
+            "id": 3002979,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز خیل بی خردان است یا خردمندان",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002978,
+            "vOrder": 5,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بس است سیرت نیکو حکیم را فرزند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سیرت خوب یک حکیم کافی است، زیرا فرزند نادان نمی‌تواند به امید فرزندانش باشد."
+        },
+        {
+            "id": 3002882,
+            "vOrder": 6,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زبون زن چه شود بر امید فرزندان",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364039,
+            "poemId": 83746,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندان",
+            "plainText": "چو نیست پیش پدر اینقدر یقین که پسر\r\nز خیل بی خردان است یا خردمندان\r\nبس است سیرت نیکو حکیم را فرزند\r\nزبون زن چه شود بر امید فرزندان",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چو نیست پیش پدر اینقدر یقین که پسر</p></div>\r\n<div class=\"m2\"><p>ز خیل بی خردان است یا خردمندان</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بس است سیرت نیکو حکیم را فرزند</p></div>\r\n<div class=\"m2\"><p>زبون زن چه شود بر امید فرزندان</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 45193570,
+                    "poemId": 83746,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 31,
+                    "relationOrder": 1,
+                    "poetName": "سیف فرغانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/seyf.gif",
+                    "fullUrl": "/seyf/divan-seyf/ghazalsk/sh418",
+                    "fullTitle": "سیف فرغانی » دیوان اشعار » غزلیات » شمارهٔ ۴۱۸",
+                    "htmlExcerpt": "<p>من از خدای جهان عمر می‌خواهم چندان</p>\r\n<p>که غنچه متبسم شود گل خندان</p>\r\n<p>هلال وارش اگر چه جمال کامل نیست</p>\r\n<p>ولی چو مه شودش ملک حسن صد چندان</p>\r\n<p>همی خواهم چو جهانیش آرزومندند</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 63254,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 45193571,
+                    "poemId": 83746,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 158,
+                    "relationOrder": 2,
+                    "poetName": "واعظ قزوینی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/vaez.gif",
+                    "fullUrl": "/vaez/divan/ghazal/sh503",
+                    "fullTitle": "واعظ قزوینی » دیوان اشعار » غزلیات » شمارهٔ ۵۰۳",
+                    "htmlExcerpt": "<p>درست نیست گشودن به خنده لب چندان</p>\r\n<p>که خویش را شکند، پسته چون شود خندان</p>\r\n<p>به ملک صبر ترا خاتم سلیمانیست</p>\r\n<p>جگر شود چو نگیندان گوهر دندان</p>\r\n<p>تو یوسفی و، جهان بقا ترا مصر است</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 124215,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2987736,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهی به بهار گیر خواهی به خزان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر بخواهی می‌توانی به بهار وصل شوی، و اگر بخواهی به خزان، اما جز چنار زیبا و رنگارنگ، کسی نیست."
+        },
+        {
+            "id": 2987735,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کس نیست به جز چنار صباغ رزان",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987715,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آری دستش به عادت رنگرزان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آری، او با عادت خود رنگ‌های مختلفی به دست می‌زند، گاهی سبز و گاهی زرد."
+        },
+        {
+            "id": 2987742,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گه سبز و گهی زرد ازان ست ازان",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351638,
+            "poemId": 79725,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "زان",
+            "plainText": "خواهی به بهار گیر خواهی به خزان\r\nکس نیست به جز چنار صباغ رزان\r\nآری دستش به عادت رنگرزان\r\nگه سبز و گهی زرد ازان ست ازان",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خواهی به بهار گیر خواهی به خزان</p></div>\r\n<div class=\"m2\"><p>کس نیست به جز چنار صباغ رزان</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>آری دستش به عادت رنگرزان</p></div>\r\n<div class=\"m2\"><p>گه سبز و گهی زرد ازان ست ازان</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488102,
+                    "poemId": 79725,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 18,
+                    "relationOrder": 1,
+                    "poetName": "انوری",
+                    "poetImageUrl": "/api/ganjoor/poet/image/anvari.gif",
+                    "fullUrl": "/anvari/divan-anvari/robaeea/sh339",
+                    "fullTitle": "انوری » دیوان اشعار » رباعیات » رباعی شمارهٔ ۳۳۹",
+                    "htmlExcerpt": "<p>باغیست چو نوبهار از رنگ خزان</p>\r\n<p>عیشی که به عمرها توان گفت از آن</p>\r\n<p>یاران همه انگشت زنان گرد رزان</p>\r\n<p>من در غم تو نشسته انگشت‌گزان</p>",
+                    "targetPoemId": 29161,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 488103,
+                    "poemId": 79725,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 122,
+                    "relationOrder": 2,
+                    "poetName": "اهلی شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ahli.gif",
+                    "fullUrl": "/ahli/divan/robaee/sh520",
+                    "fullTitle": "اهلی شیرازی » دیوان اشعار » رباعیات » شمارهٔ ۵۲۰",
+                    "htmlExcerpt": "<p>خوش نیست بهار گلشن دهر از آن</p>\r\n<p>کین چهره سرخ میکند برگ رزان</p>\r\n<p>گلزار جهان بین که ز بد مهری چرخ</p>\r\n<p>در عین بهار نرگسش دیده خزان</p>",
+                    "targetPoemId": 105326,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 488104,
+                    "poemId": 79725,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 115,
+                    "relationOrder": 3,
+                    "poetName": "بابافغانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/faghani.gif",
+                    "fullUrl": "/faghani/divan/robaee/sh31",
+                    "fullTitle": "بابافغانی » دیوان اشعار » رباعیات » شمارهٔ ۳۱",
+                    "htmlExcerpt": "<p>می نوش که شد چمن زر افشان ز خزان</p>\r\n<p>رخ چون گل آتشین کن از آب رزان</p>\r\n<p>کز خاک بسی سرو و قد لاله عذار</p>\r\n<p>آیند روان روند چون باد وزان</p>",
+                    "targetPoemId": 97103,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

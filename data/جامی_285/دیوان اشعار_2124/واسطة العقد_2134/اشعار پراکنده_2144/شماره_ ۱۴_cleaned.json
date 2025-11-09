@@ -1,0 +1,84 @@
+{
+    "verses": [
+        {
+            "id": 3002342,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سمنبر انجمن بین که نی سمن نه چمن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در اینجا به تصویرسازی از حالت و شرایط انگشت گذاری می‌شود. به نظر می‌رسد که فردی به دنبال یافتن نشانه‌هایی از وجود و هویت خود در میان دیگران است. او می‌خواهد ببیند که آیا کسی از وجود او خبر دارد یا خیر، و این نشان دهنده جستجوی او برای ارتباط و معنا در زندگی‌اش است. در حقیقت، او به نوعی مقایسه میان خود و دیگران را مطرح می‌کند تا بفهمد در چه جایگاهی قرار دارد."
+        },
+        {
+            "id": 3002341,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به روزگار تو دارد نشان ز هستی من",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352954,
+            "poemId": 80872,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "من",
+            "plainText": "سمنبر انجمن بین که نی سمن نه چمن\r\nبه روزگار تو دارد نشان ز هستی من",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سمنبر انجمن بین که نی سمن نه چمن</p></div>\r\n<div class=\"m2\"><p>به روزگار تو دارد نشان ز هستی من</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 75298070,
+                    "poemId": 80872,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 173,
+                    "relationOrder": 1,
+                    "poetName": "بلند اقبال",
+                    "poetImageUrl": "/api/ganjoor/poet/image/bolandeghbal.gif",
+                    "fullUrl": "/bolandeghbal/divan/ghazal/sh374",
+                    "fullTitle": "بلند اقبال » دیوان اشعار » غزلیات » شمارهٔ ۳۷۴",
+                    "htmlExcerpt": "<p>فراق یار چه دانی چه می کندبا من</p>\r\n<p>به جان من زند آتش بر آتشم دامن</p>\r\n<p>چنان شود که نماند دگر نم اندر یم</p>\r\n<p>ز سوز دل کشم آهی اگر به دریا من</p>\r\n<p>چنان وود مرا پر نموده عشق از دوست</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 131319,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

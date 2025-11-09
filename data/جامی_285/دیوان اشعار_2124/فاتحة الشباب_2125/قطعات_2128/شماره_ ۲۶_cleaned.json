@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985689,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عشوه شاهد دنیا طمع انگیز بود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: عشق و زیبایی که در دنیا وجود دارد، جذاب و فریبنده است. بهتر است از این زیبایی لذت ببریم و مست این می شویم، تا اینکه از آن دست بکشیم و دچار حسرت شویم."
+        },
+        {
+            "id": 2985688,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جامی آن به که ازین می نشوی مست طمع",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985687,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لقمه تلخ قناعت ز جهان قوت تو بس",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر به قناعت راضی باشی، همان لقمه‌ی تلخی که در دنیا می‌خوری، برایت کافی است. پس برای به دست آوردن نعمت‌های دیگران، طمع نکن و دستت را دراز نکن."
+        },
+        {
+            "id": 2985698,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بهر حلوای کسان کفچه مکن دست طمع",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351282,
+            "poemId": 79572,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ستطمع",
+            "plainText": "عشوه شاهد دنیا طمع انگیز بود\r\nجامی آن به که ازین می نشوی مست طمع\r\nلقمه تلخ قناعت ز جهان قوت تو بس\r\nبهر حلوای کسان کفچه مکن دست طمع",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>عشوه شاهد دنیا طمع انگیز بود</p></div>\r\n<div class=\"m2\"><p>جامی آن به که ازین می نشوی مست طمع</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>لقمه تلخ قناعت ز جهان قوت تو بس</p></div>\r\n<div class=\"m2\"><p>بهر حلوای کسان کفچه مکن دست طمع</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

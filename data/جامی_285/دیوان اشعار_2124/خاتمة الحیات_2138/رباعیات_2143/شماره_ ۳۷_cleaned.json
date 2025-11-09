@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 3002215,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دارم دلی از خون جگر مالامال",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل من از درد و رنج بسیار پر است، ای پیام‌آور صبح یا فرستاده شمال، کجا هستی؟"
+        },
+        {
+            "id": 3002214,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کو قاصد باد صبح یا پیک شمال",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002222,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کز پیر بلادیده کنعان فراق",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از پیر آگاه و حذر کننده کنعان خبرهایی درباره دوری یوسف زیبا از مصر به گوش می‌رسد."
+        },
+        {
+            "id": 3002213,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گوید خبری به یوسف مصر جمال",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352932,
+            "poemId": 80850,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مال",
+            "plainText": "دارم دلی از خون جگر مالامال\r\nکو قاصد باد صبح یا پیک شمال\r\nکز پیر بلادیده کنعان فراق\r\nگوید خبری به یوسف مصر جمال",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دارم دلی از خون جگر مالامال</p></div>\r\n<div class=\"m2\"><p>کو قاصد باد صبح یا پیک شمال</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کز پیر بلادیده کنعان فراق</p></div>\r\n<div class=\"m2\"><p>گوید خبری به یوسف مصر جمال</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 14880869,
+                    "poemId": 80850,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 20,
+                    "relationOrder": 1,
+                    "poetName": "خواجوی کرمانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khajoo.gif",
+                    "fullUrl": "/khajoo/divan/sk/safar/robaee/sh193",
+                    "fullTitle": "خواجوی کرمانی » دیوان اشعار » صنایع الکمال » سفریات » رباعیات » شمارهٔ ۱۹۳",
+                    "htmlExcerpt": "<p>ای ذات تو گلدسته بستان جلال</p>\r\n<p>وی نام تو سر دفتر دیوان کمال</p>\r\n<p>آن شمس که بر فلک شرف دارد هست</p>\r\n<p>در دور زمانه افتخارش بجمال</p>",
+                    "targetPoemId": 127954,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 1
+                },
+                {
+                    "id": 14880870,
+                    "poemId": 80850,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 30,
+                    "relationOrder": 2,
+                    "poetName": "شیخ بهایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/bahaee.gif",
+                    "fullUrl": "/bahaee/kashkool/d1b3/sh1#bn65",
+                    "fullTitle": "شیخ بهایی » کشکول » دفتر اول - قسمت سوم » بخش اول - قسمت اول",
+                    "htmlExcerpt": "<p>سگ به نطق آمد که ای صاحب کمال</p>\r\n<p>بیحیا من نیستم چشمت بمال!</p>",
+                    "targetPoemId": 80926,
+                    "targetSectionIndex": 47,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,131 @@
+{
+    "verses": [
+        {
+            "id": 2260194,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دروغی که حالی دلت خوش کند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دروغی که به دل انسان شادی بیاورد، بهتر از راستی است که ذهن را به هم ریخته و ناآرام کند."
+        },
+        {
+            "id": 2260195,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به از راستی کت مشوش کند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 46823,
+            "authorName": "مهرداد مهدوی mahdavimehrdad@gmail.com",
+            "authorUrl": "",
+            "commentDate": "2020-03-26T18:24:49",
+            "htmlComment": "<p>در حکایت نخست گلستان نیز، از قول آن پادشاه می‌گوید: دروغ مصلحت‌آمیز، به از راست فتنه‌انگیز.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "53a3f98b-0c13-4f1f-611c-08d9a7443abb",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 97118,
+            "authorName": "Siavash Iran",
+            "authorUrl": null,
+            "commentDate": "2022-05-13T09:35:18.3654496",
+            "htmlComment": "<p>سعدی در جای دیگری میفرماید</p>\r\n<p>گر راست سخن گویی و دربند بمانی</p>\r\n<p>به زان که دروغت دهد از بند رهایی</p>\r\n<p>بنابراین به دروغ دل خوش کردن و تن به آن دادن توصیه سعدی در زندگی اجتماعی نیست</p>\r\n<p>البته دیکتاتورها سعی دارند با دروغ و شستشوی مغزی مردم؛</p>\r\n<p>آنها را به وضع موجود راضی کنند&nbsp;</p>\r\n<p>اما توصیه سعدی در زندگی اجتماعی رد دروغ و جستجوی راستی است .&nbsp;</p>\r\n<p>&nbsp;</p>\r\n<p>&nbsp;</p>\r\n<p>&nbsp;</p>\r\n<p>&nbsp;</p>\r\n<p>&nbsp;</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "4792f008-ac21-4d01-3890-08da349d153d",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 146782,
+            "poemId": 31564,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 23,
+            "ganjoorMetre": {
+                "id": 23,
+                "urlSlug": null,
+                "rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)",
+                "name": null,
+                "description": null,
+                "verseCount": 175420
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وشکند",
+            "plainText": "دروغی که حالی دلت خوش کند\r\nبه از راستی کت مشوش کند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دروغی که حالی دلت خوش کند</p></div>\r\n<div class=\"m2\"><p>به از راستی کت مشوش کند</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 45666911,
+                    "poemId": 31564,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 33,
+                    "relationOrder": 1,
+                    "poetName": "عبید زاکانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/obeyd.gif",
+                    "fullUrl": "/obeyd/aa/sh15",
+                    "fullTitle": "عبید زاکانی » اخلاق الاشراف » باب هفتم در حیاء، وفا، صدق، رحمت و شفقت - مذهب مختار",
+                    "htmlExcerpt": "<p>دروغی که حالی دلت خوش کند</p>\r\n<p>به از راستی کت مشوش کند</p>",
+                    "targetPoemId": 81003,
+                    "targetSectionIndex": 4,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 45666912,
+                    "poemId": 31564,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 172,
+                    "relationOrder": 2,
+                    "poetName": "فیاض لاهیجی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/fayyaz.gif",
+                    "fullUrl": "/fayyaz/divan/masnavi/sh2",
+                    "fullTitle": "فیاض لاهیجی » مثنویات » ساقی‌نامه",
+                    "htmlExcerpt": "<p>ترا دود آتش مشوّش کند</p>\r\n<p>کجا وصل آتش ترا خوش کند</p>",
+                    "targetPoemId": 133341,
+                    "targetSectionIndex": 291,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

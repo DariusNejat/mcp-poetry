@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2985580,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای سهی قد که عمر تو اکثر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای دختر دلربا، عمر تو بیشتر شده و حالا زیبایی‌ات گنجایش و شکوه بیشتری پیدا کرده است."
+        },
+        {
+            "id": 2985579,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گشته مصرف به نحو و تصریف است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985578,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قد و زلف تو را اگر بنده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر بنده تو هم از زیبایی و جذابیت تو تعریف کند، این نشان از عظمت و احترام توست."
+        },
+        {
+            "id": 2985577,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کرده تعریف جای تشریف است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985576,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نبود این جنس نکته بر تو نهان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این نکته درباره تو پنهان نیست که حرف \"الف\" و \"لام\" برای تعریف یک چیز به کار می‌روند."
+        },
+        {
+            "id": 2985575,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که الف لام بهر تعریف است",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351260,
+            "poemId": 79550,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ریفاست",
+            "plainText": "ای سهی قد که عمر تو اکثر\r\nگشته مصرف به نحو و تصریف است\r\nقد و زلف تو را اگر بنده\r\nکرده تعریف جای تشریف است\r\nنبود این جنس نکته بر تو نهان\r\nکه الف لام بهر تعریف است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای سهی قد که عمر تو اکثر</p></div>\r\n<div class=\"m2\"><p>گشته مصرف به نحو و تصریف است</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>قد و زلف تو را اگر بنده</p></div>\r\n<div class=\"m2\"><p>کرده تعریف جای تشریف است</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>نبود این جنس نکته بر تو نهان</p></div>\r\n<div class=\"m2\"><p>که الف لام بهر تعریف است</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

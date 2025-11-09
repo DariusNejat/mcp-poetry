@@ -1,0 +1,72 @@
+{
+    "verses": [
+        {
+            "id": 2263142,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "درویشی به مناجات در می‌گفت: یا رب بر بدان رحمت كن كه بر نیكان خود رحمت كرده‌ای كه مر ایشان را نیک آفریده‌ای.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: یک درویش در حال راز و نیاز بود و می‌گفت: ای خدای من، بر کسانی که بد هستند رحمت کن، همان‌طور که بر خوبان رحمت کرده‌ای، چرا که تو ایشان را به نیکی آفریده‌ای."
+        }
+    ],
+    "recitations": [
+        {
+            "id": 4496,
+            "poemId": 76555,
+            "poemFullTitle": "سعدی » گلستان » باب هشتم در آداب صحبت » حکمت شمارهٔ ۱۰۰",
+            "poemFullUrl": "/saadi/golestan/gbab8/sh100",
+            "audioTitle": "بخش ۱۰۰",
+            "audioArtist": "حمیدرضا محمدی",
+            "audioArtistUrl": "https://t.me/hrmoh",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "49c94e2e-8675-4f7b-ae3a-069955b5fa51",
+            "mp3FileCheckSum": "d2d6955e9e905c14851c05cc04f46357",
+            "mp3SizeInBytes": 132953,
+            "publishDate": "2020-05-14T09:54:27",
+            "fileLastUpdated": "2020-05-14T09:54:27",
+            "mp3Url": "https://i.ganjoor.net/a2/76555.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/4496",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        },
+        {
+            "id": 27096,
+            "poemId": 76555,
+            "poemFullTitle": "سعدی » گلستان » باب هشتم در آداب صحبت » حکمت شمارهٔ ۱۰۰",
+            "poemFullUrl": "/saadi/golestan/gbab8/sh100",
+            "audioTitle": "حکمت شمارهٔ ۱۰۰",
+            "audioArtist": "ابوالفضل حسن زاده",
+            "audioArtistUrl": "https://t.me/safar_be_adabiyat",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "0968c050-9ba6-4dc5-806e-76989bc5d79a",
+            "mp3FileCheckSum": "da996a5b5b649d98e8bb32ae6a498d06",
+            "mp3SizeInBytes": 113901,
+            "publishDate": "2024-05-11T22:47:34.7700103",
+            "fileLastUpdated": "2024-05-11T22:29:10.270958",
+            "mp3Url": "https://i.ganjoor.net/ah/76555-ahz-204080739.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/27096",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 2,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [],
+    "claimedByMultiplePoets": false
+}

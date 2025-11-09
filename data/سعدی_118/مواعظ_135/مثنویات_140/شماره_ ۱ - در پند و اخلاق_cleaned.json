@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2260066,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای چشم و چراغ اهل بینش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای نور و روشنایی افرادی که درک و بینش دارند، هدف از آفرینش تمام موجودات تو هستی."
+        },
+        {
+            "id": 2259974,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مقصود وجود آفرینش",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259816,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صاحب دل لاینام قلبی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دلدار بی‌خبر از خواب و راحت نیست، قلبی که در عشق اوست، همیشه مهمان خداوند است."
+        },
+        {
+            "id": 2259817,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مهمان أبیت عند ربی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259818,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در وصف تو لانبی بعدی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من بعد از تو توان تو را وصف کنم و زبان سعدی هم در بیان تو ناتوان است."
+        },
+        {
+            "id": 2259819,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خود وصف تو و زبان سعدی؟",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143346,
+            "poemId": 28274,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 13,
+            "ganjoorMetre": {
+                "id": 13,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن فعولن (هزج مسدس اخرب مقبوض محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 40050
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "",
+            "plainText": "ای چشم و چراغ اهل بینش\r\nمقصود وجود آفرینش\r\nصاحب دل لاینام قلبی\r\nمهمان أبیت عند ربی\r\nدر وصف تو لانبی بعدی\r\nخود وصف تو و زبان سعدی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای چشم و چراغ اهل بینش</p></div>\r\n<div class=\"m2\"><p>مقصود وجود آفرینش</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>صاحب دل لاینام قلبی</p></div>\r\n<div class=\"m2\"><p>مهمان أبیت عند ربی</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>در وصف تو لانبی بعدی</p></div>\r\n<div class=\"m2\"><p>خود وصف تو و زبان سعدی؟</p></div></div>",
+            "poemFormat": 3,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

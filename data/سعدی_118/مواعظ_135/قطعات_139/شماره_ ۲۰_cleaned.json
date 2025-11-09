@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2258796,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هرگز پر طاووس کسی گفت که زشتست؟",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آیا تا به حال کسی از طاووس زیبا گفت که زشت است؟ یا آیا دیو کسی گفت که بهشت با تمام زیبایی‌هایش خوب نیست؟"
+        },
+        {
+            "id": 2258812,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یا دیو کسی گفت که رضوان بهشتست؟",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258795,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نیکی و بدی در گهر خلق سرشتست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نیکی و بدی در ذات انسان‌ها وجود دارد و فقط بر اساس رفتار و اعمالشان قضاوت می‌شوند و نه به حرف‌هایی که ممکن است درباره‌یشان بگویند."
+        },
+        {
+            "id": 2258793,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از نامه نخوانند مگر آنچه نوشتست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 86853,
+            "authorName": "Polestar",
+            "authorUrl": null,
+            "commentDate": "2021-07-27T10:05:29.0338791",
+            "htmlComment": "<p>رضوان نام فرشته نگهبان بهشت</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "23db0daf-ff3f-4753-8633-08d91a81db89",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143139,
+            "poemId": 28067,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 10,
+            "ganjoorMetre": {
+                "id": 10,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعولن (هزج مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 53273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "شتست",
+            "plainText": "هرگز پر طاووس کسی گفت که زشتست\r\nیا دیو کسی گفت که رضوان بهشتست\r\nنیکی و بدی در گهر خلق سرشتست\r\nاز نامه نخوانند مگر آنچه نوشتست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هرگز پر طاووس کسی گفت که زشتست؟</p></div>\r\n<div class=\"m2\"><p>یا دیو کسی گفت که رضوان بهشتست؟</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نیکی و بدی در گهر خلق سرشتست</p></div>\r\n<div class=\"m2\"><p>از نامه نخوانند مگر آنچه نوشتست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31505149,
+                    "poemId": 28067,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 19,
+                    "relationOrder": 1,
+                    "poetName": "اوحدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhadi.gif",
+                    "fullUrl": "/ouhadi/divano/ghazalo/sh92",
+                    "fullTitle": "اوحدی » دیوان اشعار » غزلیات » غزل شمارهٔ ۹۲",
+                    "htmlExcerpt": "<p>آن ترک پری چهره، که مانند فرشتست</p>\r\n<p>یارب، گل پاکش ز چه ترکیب سرشتست؟</p>\r\n<p>انصاف توان داد که: با لطف وجودش</p>\r\n<p>بنیاد وجود دگران از گل و خشتست</p>\r\n<p>زین بیش مده وعده به فردای بهشتم</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 17046,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31505150,
+                    "poemId": 28067,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 157,
+                    "relationOrder": 2,
+                    "poetName": "نظیری نیشابوری",
+                    "poetImageUrl": "/api/ganjoor/poet/image/naziri.gif",
+                    "fullUrl": "/naziri/divan/ghazal/sh79",
+                    "fullTitle": "نظیری نیشابوری » دیوان اشعار » غزلیات » شمارهٔ ۷۹",
+                    "htmlExcerpt": "<p>این نخل که از چشمه جان رسته که کشتست؟</p>\r\n<p>وین خط که دهد یاد ز معجز که نوشتست؟</p>\r\n<p>ما فتنه ز مشاطه حسنیم نه از عشق</p>\r\n<p>زنار مغان رشته خط و زلف که رشتست؟</p>\r\n<p>جز از اثر دهشت ما وحشت ما نیست</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 123017,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

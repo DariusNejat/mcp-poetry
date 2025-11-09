@@ -1,0 +1,109 @@
+{
+    "verses": [
+        {
+            "id": 2258470,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بسا بساط خداوند ملک دولت را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بسیاری از بارها و امتیازات دنیا که در دست قدرتمندان است، ممکن است به راحتی با اشک و غم مظلومان از بین برود."
+        },
+        {
+            "id": 2258471,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که آب دیدهٔ مظلوم در نورداند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258472,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو قطره قطرهٔ باران خرد بر کهسار",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: باران که به آرامی بر روی کوه‌ها می‌ریزد، می‌تواند سنگ‌های بزرگ را از جای خود حرکت دهد."
+        },
+        {
+            "id": 2258473,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که سنگ‌های درشت از کمر بگرداند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 42667,
+            "authorName": "مجتبی",
+            "authorUrl": "",
+            "commentDate": "2020-01-28T17:35:50",
+            "htmlComment": "<p>درنورداند فعل متعدی از درنوردیدن به معنای زیر و رو کردن است.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "17e22c58-d8ff-4cd2-ad17-08d939ba8137",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143198,
+            "poemId": 28126,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رداند",
+            "plainText": "بسا بساط خداوند ملک دولت را\r\nکه آب دیده مظلوم در نورداند\r\nچو قطره قطره باران خرد بر کهسار\r\nکه سنگ های درشت از کمر بگرداند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بسا بساط خداوند ملک دولت را</p></div>\r\n<div class=\"m2\"><p>که آب دیدهٔ مظلوم در نورداند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چو قطره قطرهٔ باران خرد بر کهسار</p></div>\r\n<div class=\"m2\"><p>که سنگ‌های درشت از کمر بگرداند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

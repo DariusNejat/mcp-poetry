@@ -1,0 +1,139 @@
+{
+    "verses": [
+        {
+            "id": 3003995,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شیخ سعدی شیرازی - رحمه الله تعالی، نام وی مصلح الدین است و همانا که سعدی نسبت به نام ممدوح است وی قدوه متغزلان است هیچ کس پیش از وی بیش از وی طریق غزل نورزیده و سخنان وی همه طوایف را مقبول افتاده یکی از شعرا گفته است و الحق گوهر انصاف سفته:",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شیخ سعدی شیرازی، که نام واقعی‌اش مصلح‌الدین است، یکی از بزرگترین شاعران ایرانی به شمار می‌رود. او به عنوان الگویی برای دیگر غزل‌سرایان شناخته می‌شود و هیچ کس قبل از او به اندازه او در سرودن غزل شهرت نداشته است. آثار او به قدری مورد قبول و پسند مردم از همه طوایف بوده است که یکی از شاعران در توصیفش گفته که او حقیقتاً گوهر انصاف است."
+        },
+        {
+            "id": 3003996,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در شعر سه کس پیمبرانند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در شعر به سه نفر اشاره شده که در مقام پیامبران قرار دارند، هرچند که پیامبر جدیدی بعد از آنها نخواهد آمد."
+        },
+        {
+            "id": 3003997,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر چند که لانبی بعدی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003998,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اوصاف و قصیده و غزل را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: فردوسی، انوری و سعدی هر کدام به زیبایی در قالب‌های شعر مثل وصف، قصیده و غزل مهارت دارند و آثارشان نشان‌دهنده قدرت ادبی و هنری‌شان است."
+        },
+        {
+            "id": 3003999,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فردوسی و انوری و سعدی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 94304,
+            "authorName": "محمدرضا رهبر",
+            "authorUrl": null,
+            "commentDate": "2022-02-17T23:39:41.6475073",
+            "htmlComment": "<p>در قولی دیگر آمده است:</p>\r\n<p>در شعر سه تن پیمبرانند</p>\r\n<p>قولی است که جملگی برآنند</p>\r\n<p>هر چند که لا نبی بعدی</p>\r\n<p>فردوسی و انوری و سعدی</p>\r\n<p>&nbsp;</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "42fd6e1c-06b0-415c-a801-08d9f1ea4e90",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 364292,
+            "poemId": 83848,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 13,
+            "ganjoorMetre": {
+                "id": 13,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن فعولن (هزج مسدس اخرب مقبوض محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 40050
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "عدی",
+            "plainText": "در شعر سه کس پیمبرانند\r\nهر چند که لانبی بعدی\r\nاوصاف و قصیده و غزل را\r\nفردوسی و انوری و سعدی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>در شعر سه کس پیمبرانند</p></div>\r\n<div class=\"m2\"><p>هر چند که لانبی بعدی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اوصاف و قصیده و غزل را</p></div>\r\n<div class=\"m2\"><p>فردوسی و انوری و سعدی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 2006527,
+                    "poemId": 83848,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 7,
+                    "relationOrder": 1,
+                    "poetName": "سعدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saadi.gif",
+                    "fullUrl": "/saadi/mavaez/masnaviat/sh1#bn3",
+                    "fullTitle": "سعدی » مواعظ » مثنویات » شمارهٔ ۱ - در پند و اخلاق",
+                    "htmlExcerpt": "<p>در وصف تو لانبی بعدی</p>\r\n<p>خود وصف تو و زبان سعدی؟</p>",
+                    "targetPoemId": 28274,
+                    "targetSectionIndex": 4,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

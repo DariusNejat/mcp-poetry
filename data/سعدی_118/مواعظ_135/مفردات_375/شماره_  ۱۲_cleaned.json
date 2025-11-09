@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2260142,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "این بار نه بانگ چنگ و نای و دهلست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این بار خبری از موسیقی و ساز و آواز نیست، زیرا اکنون زمان نبرد با شیر و مبارزه با مغولان فرارسیده است."
+        },
+        {
+            "id": 2260143,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کاین بار شکار شیر و جنگ مغلست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 28409,
+            "poemId": 31556,
+            "poemFullTitle": "سعدی » مواعظ » مفردات » شمارهٔ  ۱۲",
+            "poemFullUrl": "/saadi/mavaez/mofradat/sh12",
+            "audioTitle": "شمارهٔ  ۱۲",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "49c37b9c-e412-4c7f-8e9f-849743d0664b",
+            "mp3FileCheckSum": "26c5044dd744db9593e7914130f7807b",
+            "mp3SizeInBytes": 346979,
+            "publishDate": "2024-08-25T05:51:52.0585636",
+            "fileLastUpdated": "2024-08-25T05:51:08.5328134",
+            "mp3Url": "https://i.ganjoor.net/aj/31556-fz-514469624.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/28409",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146774,
+            "poemId": 31556,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لست",
+            "plainText": "این بار نه بانگ چنگ و نای و دهلست\r\nکاین بار شکار شیر و جنگ مغلست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>این بار نه بانگ چنگ و نای و دهلست</p></div>\r\n<div class=\"m2\"><p>کاین بار شکار شیر و جنگ مغلست</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 7692489,
+                    "poemId": 31556,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 67,
+                    "relationOrder": 1,
+                    "poetName": "کمال‌الدین اسماعیل",
+                    "poetImageUrl": "/api/ganjoor/poet/image/kamal.gif",
+                    "fullUrl": "/kamal/robaeek-kamal/sh104",
+                    "fullTitle": "کمال‌الدین اسماعیل » رباعیات » شمارهٔ ۱۰۴",
+                    "htmlExcerpt": "<p>هر چند که روی لاله بس دلگسلست</p>\r\n<p>در هجر تو چشم من زر و بیش خجلست</p>\r\n<p>سرتاسر عالم ار همه کام دلست</p>\r\n<p>هر چ آن نه غم تو باشد از من بحلست</p>",
+                    "targetPoemId": 71841,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 7692490,
+                    "poemId": 31556,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 7,
+                    "relationOrder": 2,
+                    "poetName": "سعدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saadi.gif",
+                    "fullUrl": "/saadi/divan/robaees/sh17",
+                    "fullTitle": "سعدی » دیوان اشعار » رباعیات » رباعی شمارهٔ ۱۷",
+                    "htmlExcerpt": "<p>خیزم بروم چو صبر نامحتملست</p>\r\n<p>جان در قدمش کنم که آرام دلست</p>\r\n<p>و اقرار کنم برابر دشمن و دوست</p>\r\n<p>کانکس که مرا بکشت از من بحلست</p>",
+                    "targetPoemId": 10078,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

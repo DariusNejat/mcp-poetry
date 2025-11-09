@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2987681,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای حسن بتان ماه سیما از تو",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای حسن و زیبایی که مانند ماهی، زیبایی تو باعث می‌شود که دل ما به سمت تو کشیده شود."
+        },
+        {
+            "id": 2987680,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وی جانب شان میل دل ما از تو",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987679,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خون شد دل ما ز دست ایشان یا رب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل ما از دست آنها به درد آمده است. ای خدا، آیا باید از آنها شکایت کنیم یا از خودمان یا از تو؟"
+        },
+        {
+            "id": 2987678,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زیشان نالیم یا ز خود یا از تو",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351642,
+            "poemId": 79729,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اازتو",
+            "plainText": "ای حسن بتان ماه سیما از تو\r\nوی جانب شان میل دل ما از تو\r\nخون شد دل ما ز دست ایشان یا رب\r\nزیشان نالیم یا ز خود یا از تو",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای حسن بتان ماه سیما از تو</p></div>\r\n<div class=\"m2\"><p>وی جانب شان میل دل ما از تو</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>خون شد دل ما ز دست ایشان یا رب</p></div>\r\n<div class=\"m2\"><p>زیشان نالیم یا ز خود یا از تو</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488163,
+                    "poemId": 79729,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 144,
+                    "relationOrder": 1,
+                    "poetName": "سید حسن غزنوی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/hasan.gif",
+                    "fullUrl": "/hasan/divan/robaee/sh148",
+                    "fullTitle": "سید حسن غزنوی » دیوان اشعار » رباعیات » شمارهٔ ۱۴۸",
+                    "htmlExcerpt": "<p>ای مردم چشم ملک بینا از تو</p>\r\n<p>آموخته جود ابرو دریا از تو</p>\r\n<p>ای نور خدای گشته پیدا از تو</p>\r\n<p>بر خور تو ز دولت خود و ما از تو</p>",
+                    "targetPoemId": 116602,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 488164,
+                    "poemId": 79729,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 9,
+                    "relationOrder": 2,
+                    "poetName": "عطار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/attar.gif",
+                    "fullUrl": "/attar/mokhtarname/bb47/sh3",
+                    "fullTitle": "عطار » مختارنامه » باب چهل و هفتم: در معانیی كه تعلق به شمع دارد » شمارهٔ ۳",
+                    "htmlExcerpt": "<p>ای در سر ذرّه ذرّه سودا از تو</p>\r\n<p>چون ذرّه هزار بی سر و پا از تو</p>\r\n<p>مردی باید چو شمع دل پُر آتش</p>\r\n<p>وآنگاه چو شمع پای بر جا ازتو</p>",
+                    "targetPoemId": 35975,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 488165,
+                    "poemId": 79729,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 76,
+                    "relationOrder": 3,
+                    "poetName": "حزین لاهیجی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/hazin.gif",
+                    "fullUrl": "/hazin/robaee-hz/sh229",
+                    "fullTitle": "حزین لاهیجی » رباعیات » شمارهٔ ۲۲۹",
+                    "htmlExcerpt": "<p>ای در دل هر قطره تمنّا از تو</p>\r\n<p>وی در سر هر حباب سودا از تو</p>\r\n<p>ممنون دل و دیدهٔ خونبار نیم</p>\r\n<p>جام از تو و باده از تو، مینا از تو</p>",
+                    "targetPoemId": 83126,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 1
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

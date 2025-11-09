@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001903,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا کی ز تصوف خر و بار آوردن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تا کی باید در حالتی از ساده‌لوحی زندگی کنیم و به گسترش بی‌ثمر حرف‌ها و مفاهیم بی‌اساس بپردازیم؟ بهتر است به جای این کار، بر روی حقیقت‌ها و نکته‌های عمیق‌تر تمرکز کنیم."
+        },
+        {
+            "id": 3001904,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر جای یکی نکته هزار آوردن",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001905,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خاموش که حاصل همه یک سخن است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سکوت کن، زیرا تمام نتیجه و پیام همه چیز در یک جمله خلاصه می‌شود: پرتو امید و توجه به محبوب."
+        },
+        {
+            "id": 3001925,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روی از همه تافتن به یار آوردن",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352830,
+            "poemId": 80748,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اراوردن",
+            "plainText": "تا کی ز تصوف خر و بار آوردن\r\nبر جای یکی نکته هزار آوردن\r\nخاموش که حاصل همه یک سخن است\r\nروی از همه تافتن به یار آوردن",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا کی ز تصوف خر و بار آوردن</p></div>\r\n<div class=\"m2\"><p>بر جای یکی نکته هزار آوردن</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>خاموش که حاصل همه یک سخن است</p></div>\r\n<div class=\"m2\"><p>روی از همه تافتن به یار آوردن</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

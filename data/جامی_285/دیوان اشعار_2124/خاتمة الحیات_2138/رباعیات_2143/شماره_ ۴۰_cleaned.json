@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002212,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در راه طلب طالب و مطلوب نماند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در مسیر جستجو و طلب، نه جوینده می‌ماند و نه چیزی که او به دنبالش است، همچنین در مجالس خوشگذرانی نیز، نه خواهان و نه چیز مورد علاقه‌اش باقی نمی‌ماند."
+        },
+        {
+            "id": 3002223,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در بزم طرب راغب و مرغوب نماند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002224,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نیل فلک از موج قضا طغیان کرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آسمان به تلاطم آمده و تقدیر به شدت تغییر کرده است؛ در سرزمین مصر، خبر از بقای یوسف و یعقوب نیست و آثاری از آنها باقی نمانده است."
+        },
+        {
+            "id": 3002225,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در مصر بقا یوسف و یعقوب نماند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352935,
+            "poemId": 80853,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وبنماند",
+            "plainText": "در راه طلب طالب و مطلوب نماند\r\nدر بزم طرب راغب و مرغوب نماند\r\nنیل فلک از موج قضا طغیان کرد\r\nدر مصر بقا یوسف و یعقوب نماند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>در راه طلب طالب و مطلوب نماند</p></div>\r\n<div class=\"m2\"><p>در بزم طرب راغب و مرغوب نماند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نیل فلک از موج قضا طغیان کرد</p></div>\r\n<div class=\"m2\"><p>در مصر بقا یوسف و یعقوب نماند</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

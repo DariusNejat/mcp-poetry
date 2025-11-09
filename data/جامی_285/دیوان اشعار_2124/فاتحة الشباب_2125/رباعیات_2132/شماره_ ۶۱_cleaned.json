@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987259,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون شب برسد ز صبح‌خیزان می‌باش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی که شب می‌رسد، باید حالت صبح‌خیزان و شاداب را داشته باشی و وقتی که صبح می‌شود، باید مانند افرادی که در حال رنج و اشک هستند، رفتار کنی."
+        },
+        {
+            "id": 2987260,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون صبح شود ز اشک‌ریزان می‌باش",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987257,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آویز در آن که ناگزیر است تو را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر کسی که به ناچار به سمتی می‌رود، باید از هر چیزی که با او در تضاد است، دوری کند."
+        },
+        {
+            "id": 2987258,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز هرچه خلاف او گریزان می‌باش",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351593,
+            "poemId": 79680,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ریزانمیباش",
+            "plainText": "چون شب برسد ز صبح خیزان می باش\r\nچون صبح شود ز اشک ریزان می باش\r\nآویز در آن که ناگزیر است تو را\r\nوز هرچه خلاف او گریزان می باش",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چون شب برسد ز صبح‌خیزان می‌باش</p></div>\r\n<div class=\"m2\"><p>چون صبح شود ز اشک‌ریزان می‌باش</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>آویز در آن که ناگزیر است تو را</p></div>\r\n<div class=\"m2\"><p>وز هرچه خلاف او گریزان می‌باش</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 487761,
+                    "poemId": 79680,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh371",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۳۷۱",
+                    "htmlExcerpt": "<p>چون شب برسد ز صبح‌خیزان می‌باش</p>\r\n<p>چون شام شود ز اشک‌ریزان می‌باش</p>\r\n<p>آویز در آنکه ناگزیرست ترا</p>\r\n<p>وز هرچه خلاف او گریزان می‌باش</p>",
+                    "targetPoemId": 20879,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

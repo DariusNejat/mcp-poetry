@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3001987,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دل بهر تو صد تیغ ملامت خورده ست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل من برای تو با چکش ملامت شکسته و زخم‌های زیادی از درد عشق و یاد تو خورده است که در روز قیامت مجازاتش را خواهد دید."
+        },
+        {
+            "id": 3001988,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صد زخم ز تیغت به قیامت برده ست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001989,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در عهد تو چون کسی سلامت طلبد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که تو به دنیا آمدی، اگر کسی بخواهد به دنبال سلامتی باشد، متوجه می‌شود که سلامتی دیگر وجود ندارد."
+        },
+        {
+            "id": 3001990,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روزی که تو زاده ای سلامت مرده ست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352879,
+            "poemId": 80797,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ردهست",
+            "plainText": "دل بهر تو صد تیغ ملامت خورده ست\r\nصد زخم ز تیغت به قیامت برده ست\r\nدر عهد تو چون کسی سلامت طلبد\r\nروزی که تو زاده ای سلامت مرده ست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دل بهر تو صد تیغ ملامت خورده ست</p></div>\r\n<div class=\"m2\"><p>صد زخم ز تیغت به قیامت برده ست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در عهد تو چون کسی سلامت طلبد</p></div>\r\n<div class=\"m2\"><p>روزی که تو زاده ای سلامت مرده ست</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 494776,
+                    "poemId": 80797,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 71,
+                    "relationOrder": 1,
+                    "poetName": "قدسی مشهدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ghodsi.gif",
+                    "fullUrl": "/ghodsi/robghm/sh141",
+                    "fullTitle": "قدسی مشهدی » رباعیات » شمارهٔ ۱۴۱",
+                    "htmlExcerpt": "<p>زان روز که زاهد به ریا پی برده‌ست</p>\r\n<p>چون صبح، دلش گرم و نفس افسرده‌ست</p>\r\n<p>شب زنده بسی داشت، ولیکن به سخن</p>\r\n<p>دل را نکند زنده دمش، گر مرده‌ست</p>",
+                    "targetPoemId": 74682,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

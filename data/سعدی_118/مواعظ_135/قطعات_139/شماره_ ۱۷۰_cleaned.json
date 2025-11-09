@@ -1,0 +1,86 @@
+{
+    "verses": [
+        {
+            "id": 2259588,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مثل وقوفک عندالله فی ملاء",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: روز قیامت، زمانی که همه انسان‌ها در برابر خداوند حاضر می‌شوند، تو نیز باید بیدار و هوشیار باشی تا از هشدارها و نکات عبرت‌آموز غافل نشوی."
+        },
+        {
+            "id": 2259589,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یوم التغابن و استیقظ لمزدجر",
+            "languageId": 2,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259590,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یا فاعل الذنب هل ترضی لنفسک فی",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: ای کسی که مرتکب گناه شده‌ای، آیا راضی هستی که به‌ عنوان اسیر در زندان بمانی و برادرانت در آرامش و راحتی بر تخت‌ها نشسته باشند؟"
+        },
+        {
+            "id": 2259591,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قید الاساری و اخوان علی سرر",
+            "languageId": 2,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143288,
+            "poemId": 28217,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": null,
+            "ganjoorMetre": null,
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ر",
+            "plainText": "مثل وقوفک عندالله فی ملاء\r\nیوم التغابن و استیقظ لمزدجر\r\nیا فاعل الذنب هل ترضی لنفسک فی\r\nقید الاساری و اخوان علی سرر",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>مثل وقوفک عندالله فی ملاء</p></div>\r\n<div class=\"m2\"><p>یوم التغابن و استیقظ لمزدجر</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>یا فاعل الذنب هل ترضی لنفسک فی</p></div>\r\n<div class=\"m2\"><p>قید الاساری و اخوان علی سرر</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": "ar",
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

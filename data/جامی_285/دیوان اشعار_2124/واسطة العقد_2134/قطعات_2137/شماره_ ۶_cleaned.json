@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2996302,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رنج بیگانه در سفر بردن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تحمل مشکلات و دشواری‌های سفر و دوری از سرزمین خود به مراتب راحت‌تر از تحمل رنج و درد ناشی از دوری از آشنایان و وطن است."
+        },
+        {
+            "id": 2996301,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زآشنای وطن بسی بهتر",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996300,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زیستن چون به کام خصم بود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زندگی کردن وقتی به خواسته‌ی دشمن باشد، بهتر از آن است که بخواهیم زندگی کنیم در حالی که در واقع مرده‌ایم."
+        },
+        {
+            "id": 2996329,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مردن از زیستن بسی بهتر",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352289,
+            "poemId": 80314,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نبسیبهتر",
+            "plainText": "رنج بیگانه در سفر بردن\r\nزآشنای وطن بسی بهتر\r\nزیستن چون به کام خصم بود\r\nمردن از زیستن بسی بهتر",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>رنج بیگانه در سفر بردن</p></div>\r\n<div class=\"m2\"><p>زآشنای وطن بسی بهتر</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زیستن چون به کام خصم بود</p></div>\r\n<div class=\"m2\"><p>مردن از زیستن بسی بهتر</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

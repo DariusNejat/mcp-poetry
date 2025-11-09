@@ -1,0 +1,67 @@
+{
+    "verses": [
+        {
+            "id": 2260200,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در طالع من نیست که نزدیک تو باشم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سرنوشت من به گونه‌ای نیست که بتوانم در کنارت باشم، اما از دور برای تو دعا می‌کنم تا به تو برسند."
+        },
+        {
+            "id": 2260201,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "می‌گویمت از دور دعا گر برسانند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146785,
+            "poemId": 31567,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 10,
+            "ganjoorMetre": {
+                "id": 10,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعولن (هزج مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 53273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "میگویمتازدوردعاگربرسانند",
+            "plainText": "در طالع من نیست که نزدیک تو باشم\r\nمی گویمت از دور دعا گر برسانند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>در طالع من نیست که نزدیک تو باشم</p></div>\r\n<div class=\"m2\"><p>می‌گویمت از دور دعا گر برسانند</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

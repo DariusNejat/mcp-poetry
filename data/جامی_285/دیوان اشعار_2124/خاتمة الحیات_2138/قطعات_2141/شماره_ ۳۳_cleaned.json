@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001715,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هرچند بود آیینه احوال دگر ضد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هرچند که احوال دیگران در آینه منعکس می‌شود، ولی با دیدن عیب‌های آن‌ها، تو می‌توانی هنر و ویژگی‌های خود را بهتر بشناسی."
+        },
+        {
+            "id": 3001714,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از عیب کسان زان هنر خود بشناسی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001713,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کردم خزفی چند به سوی تو روانه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: چندین سفال و ظرف را به سمت تو فرستادم تا ارزش و قیمت گوهر و جواهر خود را بشناسی."
+        },
+        {
+            "id": 3001712,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا قیمت سلک گهر خود بشناسی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352816,
+            "poemId": 80734,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 10,
+            "ganjoorMetre": {
+                "id": 10,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعولن (هزج مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 53273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رخودبشناسی",
+            "plainText": "هرچند بود آیینه احوال دگر ضد\r\nاز عیب کسان زان هنر خود بشناسی\r\nکردم خزفی چند به سوی تو روانه\r\nتا قیمت سلک گهر خود بشناسی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هرچند بود آیینه احوال دگر ضد</p></div>\r\n<div class=\"m2\"><p>از عیب کسان زان هنر خود بشناسی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کردم خزفی چند به سوی تو روانه</p></div>\r\n<div class=\"m2\"><p>تا قیمت سلک گهر خود بشناسی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

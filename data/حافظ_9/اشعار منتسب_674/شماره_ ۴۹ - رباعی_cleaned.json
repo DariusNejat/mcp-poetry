@@ -1,0 +1,109 @@
+{
+    "verses": [
+        {
+            "id": 1940677,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روزی که فلک از تو بریده‌ست مرا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در روزی که آسمان از من دور شده و به تو بی‌توجه است، هیچ‌کس مرا در حالتی شاد و با لبخند ندیده است."
+        },
+        {
+            "id": 1940676,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کس با لب پر خنده ندیده‌ست مرا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1940675,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چندان غم هجران تو بر دل دارم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من از دوری تو غم و اندوه زیادی دارم و خودم این احساس را می‌شناسم، همچنین خالق من نیز از این وضعیت آگاه است."
+        },
+        {
+            "id": 1940674,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "من دانم و آن که آفریده‌ست مرا",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 55226,
+            "authorName": "مصیب",
+            "authorUrl": "",
+            "commentDate": "2021-04-04T10:48:33",
+            "htmlComment": "<p>این می خوره مال مولانا باشه چون آثار هر دوشون رو خوندم</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 350117,
+            "poemId": 78321,
+            "poem": null,
+            "poetId": 2,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یدهستمرا",
+            "plainText": "روزی که فلک از تو بریده ست مرا\r\nکس با لب پر خنده ندیده ست مرا\r\nچندان غم هجران تو بر دل دارم\r\nمن دانم و آن که آفریده ست مرا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>روزی که فلک از تو بریده‌ست مرا</p></div>\r\n<div class=\"m2\"><p>کس با لب پر خنده ندیده‌ست مرا</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چندان غم هجران تو بر دل دارم</p></div>\r\n<div class=\"m2\"><p>من دانم و آن که آفریده‌ست مرا</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

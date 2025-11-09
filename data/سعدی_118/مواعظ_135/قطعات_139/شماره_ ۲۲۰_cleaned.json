@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2259299,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خرم تن آنکه نام نیکش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خوشحال و راضی است کسی که پس از مرگ، نام نیک او در یادها باقی بماند."
+        },
+        {
+            "id": 2259300,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ماند پس مرگ جاودانی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259301,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اینست جزای سنت نیک",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این نتیجه‌ی رفتار نیکو است و اگر عادت بدی داری، باید بدانی که عواقبش چیست."
+        },
+        {
+            "id": 2259302,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ور عادت بد نهی تو دانی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143338,
+            "poemId": 28267,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 13,
+            "ganjoorMetre": {
+                "id": 13,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن فعولن (هزج مسدس اخرب مقبوض محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 40050
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ودانی",
+            "plainText": "خرم تن آنکه نام نیکش\r\nماند پس مرگ جاودانی\r\nاینست جزای سنت نیک\r\nور عادت بد نهی تو دانی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خرم تن آنکه نام نیکش</p></div>\r\n<div class=\"m2\"><p>ماند پس مرگ جاودانی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اینست جزای سنت نیک</p></div>\r\n<div class=\"m2\"><p>ور عادت بد نهی تو دانی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

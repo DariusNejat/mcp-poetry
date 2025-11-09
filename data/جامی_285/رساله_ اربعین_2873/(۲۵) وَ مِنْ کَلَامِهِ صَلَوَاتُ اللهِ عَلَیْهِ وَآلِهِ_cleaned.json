@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772356,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دوستی مغز و پوست دشمنی است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دوستی بین مغز و پوست در واقع دشمنی است؛ پس چه زمانی می‌خواهید از مغز به سمت پوست حرکت کنید؟"
+        },
+        {
+            "id": 4772357,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا کی از مغز سوی پوست شوید",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772358,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به هدایا کنید داد و ستد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هدایا را بین هم رد و بدل کنید تا از این طریق دوستانه تر با یکدیگر ارتباط برقرار کنید."
+        },
+        {
+            "id": 4772359,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا به هم زان وسیله دوست شوید",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558973,
+            "poemId": 125475,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وستشوید",
+            "plainText": "دوستی مغز و پوست دشمنی است\r\nتا کی از مغز سوی پوست شوید\r\nبه هدایا کنید داد و ستد\r\nتا به هم زان وسیله دوست شوید",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دوستی مغز و پوست دشمنی است</p></div>\r\n<div class=\"m2\"><p>تا کی از مغز سوی پوست شوید</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>به هدایا کنید داد و ستد</p></div>\r\n<div class=\"m2\"><p>تا به هم زان وسیله دوست شوید</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

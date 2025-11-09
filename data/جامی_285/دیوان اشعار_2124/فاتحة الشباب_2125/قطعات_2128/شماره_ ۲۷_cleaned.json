@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985713,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "من که از دولت قناعت رست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من که با قناعت به آرامش و رضایت رسیده‌ام، دیگر به خاطر طمع و حرص خودم را در زنجیر نمی‌کنم و آزاد هستم."
+        },
+        {
+            "id": 2985726,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گردن همتم ز غل طمع",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985714,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "طمع از مال و جاه ببریدم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از ثروت و مقام دست کشیدم، زیرا درد فقر بهتر است از ذلت و خواری ناشی از طمع."
+        },
+        {
+            "id": 2985738,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "محنت فاقه به که ذل طمع",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351283,
+            "poemId": 79573,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لطمع",
+            "plainText": "من که از دولت قناعت رست\r\nگردن همتم ز غل طمع\r\nطمع از مال و جاه ببریدم\r\nمحنت فاقه به که ذل طمع",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>من که از دولت قناعت رست</p></div>\r\n<div class=\"m2\"><p>گردن همتم ز غل طمع</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>طمع از مال و جاه ببریدم</p></div>\r\n<div class=\"m2\"><p>محنت فاقه به که ذل طمع</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3001705,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ابلهی را چو بخت برگردد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که بخت به روی کسی نمی‌آید، او در زندگی‌اش با مشکلات و سختی‌هایی مواجه می‌شود که به نوعی به زندگی شخصی و انتخاب‌هایش مربوط است."
+        },
+        {
+            "id": 3001704,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عمر در کار بطن و فرج کند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001703,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از ضعیفان به ظلم بستاند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: افراد ضعیف را مورد ظلم قرار می‌دهد و از طرفی با رقبایش به کارهای ناشایست و فاسد می‌پردازد."
+        },
+        {
+            "id": 3001702,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با حریفان به فسق خرج کند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352789,
+            "poemId": 80707,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رجکند",
+            "plainText": "ابلهی را چو بخت برگردد\r\nعمر در کار بطن و فرج کند\r\nاز ضعیفان به ظلم بستاند\r\nبا حریفان به فسق خرج کند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ابلهی را چو بخت برگردد</p></div>\r\n<div class=\"m2\"><p>عمر در کار بطن و فرج کند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از ضعیفان به ظلم بستاند</p></div>\r\n<div class=\"m2\"><p>با حریفان به فسق خرج کند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 493730,
+                    "poemId": 80707,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 1,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/7ourang/7-1/sd1/sh135#bn12",
+                    "fullTitle": "جامی » هفت اورنگ » سلسلةالذهب » دفتر اول » بخش ۱۳۵ - در مذمت آنان که همت ایشان بتمام مصروف شراب است و طعام",
+                    "htmlExcerpt": "<p>دانش خویش را چو خرج کند</p>\r\n<p>بهر شهوات بطن و فرج کند</p>",
+                    "targetPoemId": 65620,
+                    "targetSectionIndex": 13,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

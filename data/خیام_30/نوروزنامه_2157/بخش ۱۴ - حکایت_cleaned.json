@@ -1,0 +1,86 @@
+{
+    "verses": [
+        {
+            "id": 1942394,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گویند محمد امین بدان روزگار که امیرالمومنین بود به باغ اندر بر لب حوض نشسته بود، و انگشتری از یاقوت در انگشت می گردانید و بدین بیت مثل میزد: شعر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: می‌گویند در زمان امیرالمؤمنین، محمد امین در باغی نشسته بود، کنار حوض و در حال چرخاندن یک انگشتر از یاقوت بر روی انگشتش بود و شعری می‌خواند که به آن شباهت داشت."
+        },
+        {
+            "id": 1942395,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نفلق هاما من رجال اعزه",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: ما مردانی را به یاد می‌آوریم که برای ما عزیز بودند و آنها نیز در زمان خود غافل و نادان بودند."
+        },
+        {
+            "id": 1942396,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "علینا و هم کانوا اعق واظلما",
+            "languageId": 2,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942397,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و بدین معنی مامون را می‌خواست که او را خلاف کرده بود. دران میان از کنیزکیش خشم آمد آن انگشتری به خشم بر وی زد. نگینش بجست و انگشتری و نگین هر دو در حوض افتادند. هر چند کسانی فرو رفتند و طلب کردند و حوض از آب تهی کردند نگینه باز نیافتند بجای نگین یکی سنگ سپید اندر وی نشسته بود، بس روزگار بر وی بر نیامد که طاهر اعور بیامد و با او حرب کرد و هم دران سرای مر او را بکشت. این قدر در معنی انگشتری گفته آمد.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مامون به خاطر عمل ناپسندش مورد خشم قرار گرفت. در این حین، کنیزکی از شدت عصبانیت بر او ضربه‌ای زد و انگشترش از دستش افتاد و به همراه نگینش به داخل حوض سقوط کرد. هرچه افراد تلاش کردند تا آن‌ها را پیدا کنند و حوض را خالی از آب کردند، نتوانستند نگین را پیدا کنند و به جای آن، تنها یک سنگ سفید درون انگشتر قرار داشت. مدتی بعد، طاهر اعور آمد و با او جنگید و در همان محل او را کشت. این نکته در مورد انگشتری به همین مختصر مطرح شده است."
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 356258,
+            "poemId": 81029,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": null,
+            "ganjoorMetre": null,
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ا",
+            "plainText": "نفلق هاما من رجال اعزه\r\nعلینا و هم کانوا اعق واظلما",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نفلق هاما من رجال اعزه</p></div>\r\n<div class=\"m2\"><p>علینا و هم کانوا اعق واظلما</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": "ar",
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

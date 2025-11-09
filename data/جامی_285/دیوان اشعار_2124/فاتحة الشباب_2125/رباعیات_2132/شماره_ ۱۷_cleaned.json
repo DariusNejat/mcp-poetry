@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987321,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قرب تو به اسباب و علل نتوان یافت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نمی‌توان به خاطر وابستگی به علل و عوامل، به نزدیکیت به تو پی برد و بدون رحمت و نعمت ازلی نیز نمی‌توان به این مرتبه رسید."
+        },
+        {
+            "id": 2987320,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بی سابقه فضل ازل نتوان یافت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987319,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر هر چه بود توان گرفتن بدلی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر چه در این دنیا وجود دارد، می‌توان به جای آن چیزی یافت، اما کسی مانند تو را نمی‌توان جایگزین کرد."
+        },
+        {
+            "id": 2987318,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تو بی بدلی تو را بدل نتوان یافت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351549,
+            "poemId": 79636,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لنتوانیافت",
+            "plainText": "قرب تو به اسباب و علل نتوان یافت\r\nبی سابقه فضل ازل نتوان یافت\r\nبر هر چه بود توان گرفتن بدلی\r\nتو بی بدلی تو را بدل نتوان یافت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>قرب تو به اسباب و علل نتوان یافت</p></div>\r\n<div class=\"m2\"><p>بی سابقه فضل ازل نتوان یافت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بر هر چه بود توان گرفتن بدلی</p></div>\r\n<div class=\"m2\"><p>تو بی بدلی تو را بدل نتوان یافت</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 487171,
+                    "poemId": 79636,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 9,
+                    "relationOrder": 1,
+                    "poetName": "عطار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/attar.gif",
+                    "fullUrl": "/attar/mokhtarname/bb39/sh6",
+                    "fullTitle": "عطار » مختارنامه » باب سی و نهم: در صفتِ میان و قدِ معشوق » شمارهٔ ۶",
+                    "htmlExcerpt": "<p>با روی تو ماه را محل نتوان یافت</p>\r\n<p>مثلت ز ابد تا به ازل نتوان یافت</p>\r\n<p>چون بر برِ سیمین تو جویم بدلی</p>\r\n<p>زیرا که بران سیم بدل نتوان یافت</p>",
+                    "targetPoemId": 35671,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

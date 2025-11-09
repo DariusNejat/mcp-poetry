@@ -1,0 +1,136 @@
+{
+    "verses": [
+        {
+            "id": 2258981,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آدمی فضل بر دگر حیوان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: انسان به خاطر ویژگی‌هایی چون جوانمردی و آداب و نزاکت، از دیگر موجودات زنده متمایز است و برتری دارد."
+        },
+        {
+            "id": 2258982,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به جوانمردی و ادب دارد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258983,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر تو گویی به صورت آدمیم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر تو بگویی که ما به شکل آدم‌ها هستیم و عاقل هم هستیم، این حرف عجیب و غریبی است."
+        },
+        {
+            "id": 2258984,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هوشمند این سخن عجب دارد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258777,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پس تو همتای نقش دیواری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شما مانند نقشی بر روی دیواری هستید که تنها گوش و چشم و لب دارد."
+        },
+        {
+            "id": 2258929,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که همین گوش و چشم و لب دارد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143176,
+            "poemId": 28104,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "بدارد",
+            "plainText": "آدمی فضل بر دگر حیوان\r\nبه جوانمردی و ادب دارد\r\nگر تو گویی به صورت آدمیم\r\nهوشمند این سخن عجب دارد\r\nپس تو همتای نقش دیواری\r\nکه همین گوش و چشم و لب دارد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>آدمی فضل بر دگر حیوان</p></div>\r\n<div class=\"m2\"><p>به جوانمردی و ادب دارد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر تو گویی به صورت آدمیم</p></div>\r\n<div class=\"m2\"><p>هوشمند این سخن عجب دارد</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>پس تو همتای نقش دیواری</p></div>\r\n<div class=\"m2\"><p>که همین گوش و چشم و لب دارد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 41991389,
+                    "poemId": 28104,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 170,
+                    "relationOrder": 1,
+                    "poetName": "میرزا حبیب خراسانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/habib.gif",
+                    "fullUrl": "/habib/divan/b2/ghazal/sh119",
+                    "fullTitle": "میرزا حبیب خراسانی » دیوان اشعار » بخش دو » غزلیات » شمارهٔ  ۱۱۹",
+                    "htmlExcerpt": "<p>ترک من سبزه گرد لب دارد</p>\r\n<p>لعل یاقوت گون سلب دارد</p>\r\n<p>میدهد وعده های بوس و کنار</p>\r\n<p>خندهائی که زیر لب دارد</p>\r\n<p>چشم مستش بگاه ناز و عتاب</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 130289,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

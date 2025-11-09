@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001966,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر ظلم خود ار تو ایست خواهی کردن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر بخواهی بر ظلم خود بایستی، باید بدانی که این کار ارزش عمرت را ندارد."
+        },
+        {
+            "id": 3001967,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سرمایه عمر نیست خواهی کردن",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001968,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زین گونه که کافر مظالم شده ای",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تو به این شکل که با ظلم و ستم رفتار کرده‌ای، در نهایت به عاقبت بدی دچار خواهی شد و به هیچ نخواهی رسید."
+        },
+        {
+            "id": 3001969,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آخر ده خود دویست خواهی کردن",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352883,
+            "poemId": 80801,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یستخواهیکردن",
+            "plainText": "بر ظلم خود ار تو ایست خواهی کردن\r\nسرمایه عمر نیست خواهی کردن\r\nزین گونه که کافر مظالم شده ای\r\nآخر ده خود دویست خواهی کردن",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بر ظلم خود ار تو ایست خواهی کردن</p></div>\r\n<div class=\"m2\"><p>سرمایه عمر نیست خواهی کردن</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زین گونه که کافر مظالم شده ای</p></div>\r\n<div class=\"m2\"><p>آخر ده خود دویست خواهی کردن</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

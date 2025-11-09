@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001964,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رفت آنکه طلبگار وصالت باشم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که در پی وصال تو بود رفت و من اکنون می‌خواهم چهره زیبا و خوشبختی‌ات را جستجو کنم."
+        },
+        {
+            "id": 3001965,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جویای رخ خجسته فالت باشم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002058,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بنمای جمال عشق عشاق خودم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: عشق خود را به من نشان بده تا بتوانم عاشق زیبایی تو شوم."
+        },
+        {
+            "id": 3002059,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا عاشق عاشق جمالت باشم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352859,
+            "poemId": 80777,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "التباشم",
+            "plainText": "رفت آنکه طلبگار وصالت باشم\r\nجویای رخ خجسته فالت باشم\r\nبنمای جمال عشق عشاق خودم\r\nتا عاشق عاشق جمالت باشم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>رفت آنکه طلبگار وصالت باشم</p></div>\r\n<div class=\"m2\"><p>جویای رخ خجسته فالت باشم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بنمای جمال عشق عشاق خودم</p></div>\r\n<div class=\"m2\"><p>تا عاشق عاشق جمالت باشم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

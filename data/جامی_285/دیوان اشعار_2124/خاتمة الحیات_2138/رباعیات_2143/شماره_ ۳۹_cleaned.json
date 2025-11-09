@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002207,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کی بنده ز لطف شاه خود بگریزد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: چه کسی می‌تواند از بخشش‌های شاه خود فرار کند و از نعمت‌های بزرگی و مقام خود دور شود؟"
+        },
+        {
+            "id": 3002206,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز مایه عز و جاه خود بگریزد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002205,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جز سایه او نیست پناه دگرش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: جز سایه او، پناه دیگری وجود ندارد و هرگز نمی‌توان پذیرفت که کسی از پناهگاه خود فرار کند."
+        },
+        {
+            "id": 3002204,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حاشا که کس از پناه خود بگریزد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352934,
+            "poemId": 80852,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اهخودبگریزد",
+            "plainText": "کی بنده ز لطف شاه خود بگریزد\r\nوز مایه عز و جاه خود بگریزد\r\nجز سایه او نیست پناه دگرش\r\nحاشا که کس از پناه خود بگریزد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>کی بنده ز لطف شاه خود بگریزد</p></div>\r\n<div class=\"m2\"><p>وز مایه عز و جاه خود بگریزد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>جز سایه او نیست پناه دگرش</p></div>\r\n<div class=\"m2\"><p>حاشا که کس از پناه خود بگریزد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002130,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواجه که ندیده چشم کس خوانش را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آقایی که هیچ‌کس او را ندیده و به خاطر طمع نان دیگران، با دندان به او آسیب نرسانده‌اند."
+        },
+        {
+            "id": 3002129,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نشکسته به دندان طمع نانش را",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002128,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دریوزه گری خواست ز وی مشتی آرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در اینجا فردی که نیازمند کمک است، از شخصی درخواست می‌کند تا به او مقدار کمی آرد بدهد. در این حال، او با مشت به چیزی ضربه می‌زند و دندانش آسیب می‌بیند. این وضعیت نشان‌دهنده‌ی دشواری و چالش‌هایی است که ممکن است در مسیر زندگی اتفاق بیفتد."
+        },
+        {
+            "id": 3002127,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کرد آرد به زخم مشت دندانش را",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352908,
+            "poemId": 80826,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انشرا",
+            "plainText": "خواجه که ندیده چشم کس خوانش را\r\nنشکسته به دندان طمع نانش را\r\nدریوزه گری خواست ز وی مشتی آرد\r\nکرد آرد به زخم مشت دندانش را",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خواجه که ندیده چشم کس خوانش را</p></div>\r\n<div class=\"m2\"><p>نشکسته به دندان طمع نانش را</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دریوزه گری خواست ز وی مشتی آرد</p></div>\r\n<div class=\"m2\"><p>کرد آرد به زخم مشت دندانش را</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

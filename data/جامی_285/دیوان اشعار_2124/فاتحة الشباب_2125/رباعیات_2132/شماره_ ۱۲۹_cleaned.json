@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987452,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نی ترک وجود غم فزاینده کنی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نه می‌توانی درد و غم را از دل بیرون کنی، نه می‌توانی آرزوی زندگی ابدی را در سر بپرورانی."
+        },
+        {
+            "id": 2987451,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نی آرزوی حیات پاینده کنی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987450,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آینده عمر خواهی از رفته فزون",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای اینکه در آینده زندگی بهتری داشته باشی، باید به اعمال و تصمیمات گذشته‌ات نگاه کنی و بفهمی که چه کارهایی را انجام دادی و از آن‌ها چه چیزهایی آموختی."
+        },
+        {
+            "id": 2987449,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در رفته چه کردی که در آینده کنی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351661,
+            "poemId": 79748,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ایندهکنی",
+            "plainText": "نی ترک وجود غم فزاینده کنی\r\nنی آرزوی حیات پاینده کنی\r\nآینده عمر خواهی از رفته فزون\r\nدر رفته چه کردی که در آینده کنی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نی ترک وجود غم فزاینده کنی</p></div>\r\n<div class=\"m2\"><p>نی آرزوی حیات پاینده کنی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>آینده عمر خواهی از رفته فزون</p></div>\r\n<div class=\"m2\"><p>در رفته چه کردی که در آینده کنی</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

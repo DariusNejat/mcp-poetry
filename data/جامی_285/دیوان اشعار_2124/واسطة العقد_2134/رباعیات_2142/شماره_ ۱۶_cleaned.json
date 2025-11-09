@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 3001931,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گاهی ز غمت چو ابر گرینده شوم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گاهی از شدت غم و اندوه مثل ابر اشک می‌ریزم و گاهی به خاطر زیبایی‌ات مانند برق از خوشحالی می‌خندم."
+        },
+        {
+            "id": 3001932,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گاهی به رخت چو برق در خنده شوم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001933,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تو جان منی ز رفتن و آمدنت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تو برای من مثل جان می‌مانی و من از آمدن و رفتن تو شگفت‌زده نمی‌شوم، اگر بمیرم و دوباره زنده شوم."
+        },
+        {
+            "id": 3001934,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نبود عجب ار بمیرم و زنده شوم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352837,
+            "poemId": 80755,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندهشوم",
+            "plainText": "گاهی ز غمت چو ابر گرینده شوم\r\nگاهی به رخت چو برق در خنده شوم\r\nتو جان منی ز رفتن و آمدنت\r\nنبود عجب ار بمیرم و زنده شوم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گاهی ز غمت چو ابر گرینده شوم</p></div>\r\n<div class=\"m2\"><p>گاهی به رخت چو برق در خنده شوم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>تو جان منی ز رفتن و آمدنت</p></div>\r\n<div class=\"m2\"><p>نبود عجب ار بمیرم و زنده شوم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 76022835,
+                    "poemId": 80755,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/tarane/tkh6/sh9",
+                    "fullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » هرچه باداباد  [۱۰۰-۷۴] » رباعی ۸۲",
+                    "htmlExcerpt": "<p>* در پای اجل چو من سرافکنده شوم،</p>\r\n<p>وز بیخ امید عمر بر کنده شوم،</p>\r\n<p>زینهار، گِلَم به جز صراحی نکنید،</p>\r\n<p>باشد که ز بوی می دمی زنده شوم.</p>",
+                    "targetPoemId": 50337,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 76022836,
+                    "poemId": 80755,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 16,
+                    "relationOrder": 2,
+                    "poetName": "خاقانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khaghani.gif",
+                    "fullUrl": "/khaghani/divankh/robaeekh/sh234",
+                    "fullTitle": "خاقانی » دیوان اشعار » رباعیات » رباعی شمارهٔ   ۲۳۴",
+                    "htmlExcerpt": "<p>کشتند مرا کز تو پاکنده شوم</p>\r\n<p>غم نیست اگر بر درت افکنده شوم</p>\r\n<p>تو چشمهٔ حیوانی و من ماهی خضر</p>\r\n<p>هرگه که به تو باز رسم زنده شوم</p>",
+                    "targetPoemId": 15229,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

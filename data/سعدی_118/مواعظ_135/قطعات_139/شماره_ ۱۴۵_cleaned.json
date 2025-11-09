@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2259437,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر چه می‌کرد با ضعیفان دزد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: امروز دزد شحنه به همه کارهایی که با ضعیفان کرده بود، باز کرده و آن‌ها را به رخ می‌کشد."
+        },
+        {
+            "id": 2259438,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شحنه با دزد باز کرد امروز",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259439,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ملخ آمد که بوستان بخورد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ملخی به باغ آمده تا گیاهان را بخورد و باغبان هم امروز باید با ملخ بجنگد تا از باغ دفاع کند."
+        },
+        {
+            "id": 2259440,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بوستانبان ملخ بخورد امروز",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143264,
+            "poemId": 28192,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ردامروز",
+            "plainText": "هر چه می کرد با ضعیفان دزد\r\nشحنه با دزد باز کرد امروز\r\nملخ آمد که بوستان بخورد\r\nبوستانبان ملخ بخورد امروز",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر چه می‌کرد با ضعیفان دزد</p></div>\r\n<div class=\"m2\"><p>شحنه با دزد باز کرد امروز</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ملخ آمد که بوستان بخورد</p></div>\r\n<div class=\"m2\"><p>بوستانبان ملخ بخورد امروز</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

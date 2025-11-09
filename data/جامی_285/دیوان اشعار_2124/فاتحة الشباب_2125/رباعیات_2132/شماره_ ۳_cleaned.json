@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987338,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گه باده و گاه جام خوانیم تو را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گاهی تو را به خاطر شراب می‌خوانیم و گاهی به خاطر جام، گاهی تو را به خاطر دانه‌های زندگی و گاهی به خاطر دام‌های روزگار."
+        },
+        {
+            "id": 2987337,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گه دانه و گاه دام خوانیم تو را",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987336,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جز نام تو بر لوح جهان حرفی نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: جز نام تو روی صفحه این دنیا چیزی دیگر وجود ندارد. حال باید ببینیم به کدام نام تو را بخوانیم."
+        },
+        {
+            "id": 2987335,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آیا به کدام نام خوانیم تو را",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351535,
+            "poemId": 79622,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "امخوانیمتورا",
+            "plainText": "گه باده و گاه جام خوانیم تو را\r\nگه دانه و گاه دام خوانیم تو را\r\nجز نام تو بر لوح جهان حرفی نیست\r\nآیا به کدام نام خوانیم تو را",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گه باده و گاه جام خوانیم تو را</p></div>\r\n<div class=\"m2\"><p>گه دانه و گاه دام خوانیم تو را</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>جز نام تو بر لوح جهان حرفی نیست</p></div>\r\n<div class=\"m2\"><p>آیا به کدام نام خوانیم تو را</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

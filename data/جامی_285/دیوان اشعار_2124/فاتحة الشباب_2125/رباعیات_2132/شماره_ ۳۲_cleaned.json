@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987377,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در رنج خمار بودن ای یار ملیح",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در حالتی که به خاطر عشق و شوق گرفتار رنج و افسردگی هستی، ای دوست زیبا، نادانی است. زیرا عقل می‌گوید نادانی و جهل چیزی زشت و ناپسند است."
+        },
+        {
+            "id": 2987376,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جهل است به حکم عقل والجهل قبیح",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987375,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون دفع خمار جز به می نتوان کرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای رفع حالتی که از نوشیدن مشروبات به وجود آمده، جز با نوشیدن شراب نمی‌توان کاری کرد. پس جامی بیاور که در شرایط ضروری، می‌توان به مواردی که قبلاً منع شده است، اجازه دهید."
+        },
+        {
+            "id": 2987374,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "درده قدحی که الضرورات تبیح",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351564,
+            "poemId": 79651,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "بیح",
+            "plainText": "در رنج خمار بودن ای یار ملیح\r\nجهل است به حکم عقل والجهل قبیح\r\nچون دفع خمار جز به می نتوان کرد\r\nدرده قدحی که الضرورات تبیح",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>در رنج خمار بودن ای یار ملیح</p></div>\r\n<div class=\"m2\"><p>جهل است به حکم عقل والجهل قبیح</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چون دفع خمار جز به می نتوان کرد</p></div>\r\n<div class=\"m2\"><p>درده قدحی که الضرورات تبیح</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

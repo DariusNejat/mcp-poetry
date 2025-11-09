@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987235,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در دیده عیان تو بوده ای من غافل",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من در چشمانت تو را به روشنی می‌دیدم ولی غافل بودم، در دل من تو به طور پنهانی وجود داری و من از آن بی‌خبر بودم."
+        },
+        {
+            "id": 2987234,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در سینه نهان تو بوده ای من غافل",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987289,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از جمله جهان تو را نشان می جستم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من در جستجوی نشانه‌ای از وجودت در عالم بودم، غافل از اینکه خودت تمام عالم هستی بوده‌ای."
+        },
+        {
+            "id": 2987443,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خود جمله جهان تو بوده ای من غافل",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351609,
+            "poemId": 79696,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "هانتوبودهایمنغافل",
+            "plainText": "در دیده عیان تو بوده ای من غافل\r\nدر سینه نهان تو بوده ای من غافل\r\nاز جمله جهان تو را نشان می جستم\r\nخود جمله جهان تو بوده ای من غافل",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>در دیده عیان تو بوده ای من غافل</p></div>\r\n<div class=\"m2\"><p>در سینه نهان تو بوده ای من غافل</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از جمله جهان تو را نشان می جستم</p></div>\r\n<div class=\"m2\"><p>خود جمله جهان تو بوده ای من غافل</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

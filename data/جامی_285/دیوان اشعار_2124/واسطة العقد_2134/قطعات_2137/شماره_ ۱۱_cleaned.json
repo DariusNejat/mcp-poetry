@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2996345,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر قلمزن راکه باشد ظلم خوی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر هنرمندی که ستمی را بر خود احساس کند، شمشیر عدالت پادشاه می‌تواند از او در برابر ظلم دفاع کند."
+        },
+        {
+            "id": 2996344,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دفع ظلمش تیغ عدل شاه به",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996343,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا شود کوتاه دست ظلم او",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای این که ظلم او محدود و کاهش یابد، باید یک ضربه به او وارد کرد تا قدرتش کم شود."
+        },
+        {
+            "id": 2996342,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یک بدست از دست او کوتاه به",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352294,
+            "poemId": 80319,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 6,
+            "ganjoorMetre": {
+                "id": 6,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+                "name": null,
+                "description": null,
+                "verseCount": 139484
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اهبه",
+            "plainText": "هر قلمزن راکه باشد ظلم خوی\r\nدفع ظلمش تیغ عدل شاه به\r\nتا شود کوتاه دست ظلم او\r\nیک بدست از دست او کوتاه به",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر قلمزن راکه باشد ظلم خوی</p></div>\r\n<div class=\"m2\"><p>دفع ظلمش تیغ عدل شاه به</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>تا شود کوتاه دست ظلم او</p></div>\r\n<div class=\"m2\"><p>یک بدست از دست او کوتاه به</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

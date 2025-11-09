@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002334,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون جمع شود ز عقل و دین قافله‌ها",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی که عقل و دین به هم بپیوندند، عشق تو باعث می‌شود که چیزهای بزرگ و والا به چیزهای کوچک و پایین توجه کنند."
+        },
+        {
+            "id": 3002333,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عشق تو کند« عالیها سافلها»",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002332,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عشق تو که فرض ماست چون روی نمود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: عشق تو که برای ما مانند یک مقدس است، وقتی تو ظاهر می‌شوی، اگر لحظه‌ای از دست برود، موضوعی عادی و کم‌اهمیت است."
+        },
+        {
+            "id": 3002331,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سهل است اگر فوت شود نافله‌ها",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352957,
+            "poemId": 80875,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ها",
+            "plainText": "چون جمع شود ز عقل و دین قافله ها\r\nعشق تو کند عالیها سافلها\r\nعشق تو که فرض ماست چون روی نمود\r\nسهل است اگر فوت شود نافله ها",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چون جمع شود ز عقل و دین قافله‌ها</p></div>\r\n<div class=\"m2\"><p>عشق تو کند« عالیها سافلها»</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>عشق تو که فرض ماست چون روی نمود</p></div>\r\n<div class=\"m2\"><p>سهل است اگر فوت شود نافله‌ها</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001805,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جامی نفاق پیشه کن و ترک صدق گیر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دوست داشته باش که به تظاهر و نفاق روی بیاوری و راستگویی را رها کنی، تا از مشکلات و دشمنی‌های مردم خلاص شوی و از دعوای آن‌ها دور بمانی."
+        },
+        {
+            "id": 3001804,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا از خلاف خلق رهی وز نزاعشان",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001803,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ور میل تو به مرکز صدق است و راستی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر خواسته تو راست و صداقت است، باید از جمع و اجتماع دیگران دوری کنی و در میان حقیقت‌ها قرار بگیری."
+        },
+        {
+            "id": 3001802,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یکسو نشین ز دایره اجتماعشان",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352808,
+            "poemId": 80726,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اعشان",
+            "plainText": "جامی نفاق پیشه کن و ترک صدق گیر\r\nتا از خلاف خلق رهی وز نزاعشان\r\nور میل تو به مرکز صدق است و راستی\r\nیکسو نشین ز دایره اجتماعشان",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>جامی نفاق پیشه کن و ترک صدق گیر</p></div>\r\n<div class=\"m2\"><p>تا از خلاف خلق رهی وز نزاعشان</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ور میل تو به مرکز صدق است و راستی</p></div>\r\n<div class=\"m2\"><p>یکسو نشین ز دایره اجتماعشان</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

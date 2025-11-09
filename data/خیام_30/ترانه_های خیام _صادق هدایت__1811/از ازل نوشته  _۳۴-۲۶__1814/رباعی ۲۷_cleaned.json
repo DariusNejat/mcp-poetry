@@ -1,0 +1,152 @@
+{
+    "verses": [
+        {
+            "id": 1941929,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون روزی و عمر بیش‌وکم نتوان‌کرد،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از آنجا که روزها و عمر آدمی قابل افزایش یا کاهش نیستند، نمی‌توان خود را به کم بودن یا زیاد بودن نگران کرد."
+        },
+        {
+            "id": 1941928,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خود را به کم و بیش دُژَم نتوان‌کرد؛",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1941927,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کار من و تو چنان‌که رأی من و تو ست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کار من و تو به گونه‌ای است که همچنان که نظر ماست، حتی نتوانیم از موم با دستان خود شکل دهیم."
+        },
+        {
+            "id": 1941926,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از موم به دست خویش هم نتوان‌کرد.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 185,
+            "poemId": 50282,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » از ازل نوشته  [۳۴-۲۶] » رباعی ۲۷",
+            "poemFullUrl": "/khayyam/tarane/tkh3/sh2",
+            "audioTitle": "رباعی ۲۷",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "dfd3f9f2-52fb-4b05-9936-51dedd9aafba",
+            "mp3FileCheckSum": "3b420bb2ea19b29c910b0f41aa1ab261",
+            "mp3SizeInBytes": 190408,
+            "publishDate": "2016-07-29T00:00:00",
+            "fileLastUpdated": "2016-07-29T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50282.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/185",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 280855,
+            "poemId": 50282,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "منتوانکرد",
+            "plainText": "چون روزی و عمر بیش وکم نتوان کرد\r\nخود را به کم و بیش دژم نتوان کرد\r\nکار من و تو چنان که رأی من و تو ست\r\nاز موم به دست خویش هم نتوان کرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چون روزی و عمر بیش‌وکم نتوان‌کرد،</p></div>\r\n<div class=\"m2\"><p>خود را به کم و بیش دُژَم نتوان‌کرد؛</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کار من و تو چنان‌که رأی من و تو ست</p></div>\r\n<div class=\"m2\"><p>از موم به دست خویش هم نتوان‌کرد.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 309315,
+                    "poemId": 50282,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh74",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۷۴",
+                    "htmlExcerpt": "<p>چون روزی و عمر بیش و کم نتوان کرد</p>\r\n<p>دل را به کم و بیش دژم نتوان کرد</p>\r\n<p>کار من و تو چنان‌که رای من و توست</p>\r\n<p>از موم به دست خویش هم نتوان کرد</p>",
+                    "targetPoemId": 1192,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 309316,
+                    "poemId": 50282,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 46,
+                    "relationOrder": 2,
+                    "poetName": "عرفی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/orfi.gif",
+                    "fullUrl": "/orfi/robaeeor/sh114",
+                    "fullTitle": "عرفی شیرازی » رباعیها » رباعی شمارهٔ ۱۱۴",
+                    "htmlExcerpt": "<p>تا کی برت اظهار عدم نتوان کرد</p>\r\n<p>یک مو ز رعونت تو کم نتوان کرد</p>\r\n<p>دامن به میان برزده خواهی رفتن</p>\r\n<p>جایی که کلاه گوشه خم نتوان کرد</p>",
+                    "targetPoemId": 48833,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

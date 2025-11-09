@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2263193,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو دوستان تو را بر تو دل بیازارم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر دوستانت باعث ناراحتی‌ام شوند، این نشان‌دهنده‌ی وفاداری و حسن نیت آنها نیست و در نظر نیکمردان، چنین رفتاری پسندیده نیست."
+        },
+        {
+            "id": 2263194,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چه حسن عهد بود پیش نیکمردانم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2263195,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بلی حقیقت دعوی دوستی آنست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بله، واقعاً نشانه دوستی این است که دشمنانت را به دوستان تو تبدیل کنم."
+        },
+        {
+            "id": 2263196,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که دشمنان تو را بر تو دوست گردانم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 251617,
+            "poemId": 140617,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ردانم",
+            "plainText": "چو دوستان تو را بر تو دل بیازارم\r\nچه حسن عهد بود پیش نیکمردانم\r\nبلی حقیقت دعوی دوستی آنست\r\nکه دشمنان تو را بر تو دوست گردانم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چو دوستان تو را بر تو دل بیازارم</p></div>\r\n<div class=\"m2\"><p>چه حسن عهد بود پیش نیکمردانم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بلی حقیقت دعوی دوستی آنست</p></div>\r\n<div class=\"m2\"><p>که دشمنان تو را بر تو دوست گردانم</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 43292278,
+                    "poemId": 140617,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 31,
+                    "relationOrder": 1,
+                    "poetName": "سیف فرغانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/seyf.gif",
+                    "fullUrl": "/seyf/divan-seyf/ghazalsk/sh398",
+                    "fullTitle": "سیف فرغانی » دیوان اشعار » غزلیات » شمارهٔ ۳۹۸",
+                    "htmlExcerpt": "<p>گر از ره تو بود خاک را گهر دانم</p>\r\n<p>وراز کف تو بود زهر را شکر دانم</p>\r\n<p>کسی که سیر درین ره (کند) اگر شترست</p>\r\n<p>بسوی کعبه قرب تو راهبر دانم</p>\r\n<p>ورم بکعبه قرب تو راهبر نبود</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 63234,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 43292279,
+                    "poemId": 140617,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 130,
+                    "relationOrder": 2,
+                    "poetName": "اسیر شهرستانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/shahrestani.gif",
+                    "fullUrl": "/shahrestani/divan/ghazal/sh766",
+                    "fullTitle": "اسیر شهرستانی » دیوان اشعار » غزلیات » شمارهٔ ۷۶۶",
+                    "htmlExcerpt": "<p>حدیث لعل تو را گر چه مختصر دانم</p>\r\n<p>غنیمت است که از هیچ بیشتر دانم</p>\r\n<p>به خواب راحتم آسودگی شود بالین</p>\r\n<p>وطن گداخته ام لذت سفر دانم</p>\r\n<p>به زخم کاری دوری تپیدنم اولی</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 109679,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

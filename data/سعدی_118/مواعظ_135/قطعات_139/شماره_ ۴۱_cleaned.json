@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2259051,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بیا که پرده برانداختم ز صورت حال",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بیا که من حال و اوضاع خود را به وضوح بیان کرده‌ام و دیگر نمی‌خواهم درباره‌اش به صورت غیرمستقیم صحبت کنم."
+        },
+        {
+            "id": 2259052,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "من آن نیم که سخن در غلاف خواهم گفت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259053,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دعای خیر تو گویم گرم نواخت کنی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر تو با مهربانی و نیّت خوب با من رفتار کنی، دعای خیر تو را می‌گویم، اما اگر برعکس عمل کنی، من هم به طور متفاوتی پاسخ خواهم داد."
+        },
+        {
+            "id": 2259054,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وگر خلاف کنی بر خلاف خواهم گفت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143160,
+            "poemId": 28088,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لافخواهمگفت",
+            "plainText": "بیا که پرده برانداختم ز صورت حال\r\nمن آن نیم که سخن در غلاف خواهم گفت\r\nدعای خیر تو گویم گرم نواخت کنی\r\nوگر خلاف کنی بر خلاف خواهم گفت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بیا که پرده برانداختم ز صورت حال</p></div>\r\n<div class=\"m2\"><p>من آن نیم که سخن در غلاف خواهم گفت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دعای خیر تو گویم گرم نواخت کنی</p></div>\r\n<div class=\"m2\"><p>وگر خلاف کنی بر خلاف خواهم گفت</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

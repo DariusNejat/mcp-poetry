@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2985709,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر که ناکس بود در اصل و سرشت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر کسی که در نهاد و ذات خود نقص و کاستی داشته باشد، نمی‌تواند به شکل‌های مختلف زمانه تغییر کند و به موفقیت برسد."
+        },
+        {
+            "id": 2985708,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به تقالیب دهر کس نشود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985707,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سگ مگس را اگر کنی مقلوب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر سگ مگس را به زمین بیاندازیم، قلب آن هرگز به حالت سگ تبدیل نخواهد شد."
+        },
+        {
+            "id": 2985706,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قلب آن غیر سگ مگس نشود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351278,
+            "poemId": 79568,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "سنشود",
+            "plainText": "هر که ناکس بود در اصل و سرشت\r\nبه تقالیب دهر کس نشود\r\nسگ مگس را اگر کنی مقلوب\r\nقلب آن غیر سگ مگس نشود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر که ناکس بود در اصل و سرشت</p></div>\r\n<div class=\"m2\"><p>به تقالیب دهر کس نشود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>سگ مگس را اگر کنی مقلوب</p></div>\r\n<div class=\"m2\"><p>قلب آن غیر سگ مگس نشود</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 486852,
+                    "poemId": 79568,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 1,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/7ourang/7-1/sd3/sh33#bn23",
+                    "fullTitle": "جامی » هفت اورنگ » سلسلةالذهب » دفتر سوم » بخش ۳۳ - گفتار در بیان آنکه پادشاهان را از دو کس گریز نیست عالمی که کار دین وی سازد و وزیری که کار دنیای وی پردازد",
+                    "htmlExcerpt": "<p>سگمگس هیچگاه کس نشود</p>\r\n<p>قلب او غیر سگمگس نشود</p>",
+                    "targetPoemId": 65804,
+                    "targetSectionIndex": 24,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 486853,
+                    "poemId": 79568,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 147,
+                    "relationOrder": 2,
+                    "poetName": "ادیب الممالک",
+                    "poetImageUrl": "/api/ganjoor/poet/image/adib.gif",
+                    "fullUrl": "/adib/divan/tarkib/sh8#bn77",
+                    "fullTitle": "ادیب الممالک » دیوان اشعار » ترکیبات » شمارهٔ ۸",
+                    "htmlExcerpt": "<p>گفت صید منت هوس نشود</p>\r\n<p>زانکه عنقا شکار کس نشود</p>\r\n<p>گفتمش آنچه گفته ای صدقست</p>\r\n<p>لیک این بنده باز پس نشود</p>\r\n<p>دام برچین ز ره که باز سپید</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 118039,
+                    "targetSectionIndex": 6,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

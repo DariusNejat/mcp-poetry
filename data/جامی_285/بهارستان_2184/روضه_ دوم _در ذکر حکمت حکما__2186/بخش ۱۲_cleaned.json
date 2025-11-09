@@ -1,0 +1,80 @@
+{
+    "verses": [
+        {
+            "id": 3002805,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بزرجمهر را پرسیدند که کدام پادشاه پاکیزه تر؟ گفت: آن که پاکیزگان از وی ایمن باشند و گناهکاران از وی ترسند.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از بزرجمهر پرسیدند که کدام پادشاه پاکدست تر است. او پاسخ داد: پادشاهی که افراد درستکار در امنیت باشند و کسانی که مرتکب گناه شده‌اند از او بترسند."
+        },
+        {
+            "id": 3002795,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شاه آن باشد که روشن خاطر و بخرد بود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: پادشاه واقعی کسی است که دارای قلبی روشن و دانایی باشد. حال نیکوکاران از او خوب است، اما حال بدکاران از او بد خواهد بود."
+        },
+        {
+            "id": 3002793,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نیکوان را حال ازو نیکو، بدان را بد بود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364003,
+            "poemId": 83720,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "دبود",
+            "plainText": "شاه آن باشد که روشن خاطر و بخرد بود\r\nنیکوان را حال ازو نیکو بدان را بد بود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>شاه آن باشد که روشن خاطر و بخرد بود</p></div>\r\n<div class=\"m2\"><p>نیکوان را حال ازو نیکو، بدان را بد بود</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

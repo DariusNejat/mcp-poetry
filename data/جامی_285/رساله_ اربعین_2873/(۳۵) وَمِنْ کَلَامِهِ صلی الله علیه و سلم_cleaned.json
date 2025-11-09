@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 4772396,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سخن نرم گوی با سایل",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر با کسی صحبت می‌کنی، خوش‌زبان و مهربان باش؛ حتی اگر نمی‌خواهی چیزی به او بدهی یا کمکی از مال و دارایی‌ات به او نکنی."
+        },
+        {
+            "id": 4772397,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر ز مالَش نمی دهی نفقه",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772398,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زآنکه در روی اهل حاجت هست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به دلیل اینکه برای کسانی که نیازمند هستند، گفتن یک کلام خوشایند به مانند صدقه‌ای نیکوست."
+        },
+        {
+            "id": 4772399,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قول خوش از مقولۀ صدقه",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558983,
+            "poemId": 125485,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "قه",
+            "plainText": "سخن نرم گوی با سایل\r\nگر ز مالش نمی دهی نفقه\r\nزآنکه در روی اهل حاجت هست\r\nقول خوش از مقولۀ صدقه",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سخن نرم گوی با سایل</p></div>\r\n<div class=\"m2\"><p>گر ز مالَش نمی دهی نفقه</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زآنکه در روی اهل حاجت هست</p></div>\r\n<div class=\"m2\"><p>قول خوش از مقولۀ صدقه</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 23447418,
+                    "poemId": 125485,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 177,
+                    "relationOrder": 1,
+                    "poetName": "سوزنی سمرقندی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/soozani.gif",
+                    "fullUrl": "/soozani/divan/ghete/sh2",
+                    "fullTitle": "سوزنی سمرقندی » دیوان اشعار » قطعات » شمارهٔ ۲ - صدر دنیا و دین",
+                    "htmlExcerpt": "<p>صدر دنیا و دین که خاک درت</p>\r\n<p>اهل دیز است سرمه حدقه</p>\r\n<p>در عالیت را ملوک زنند</p>\r\n<p>بوسه بر آستانه و طبقه</p>\r\n<p>بست عدل تو ایدی ظلمه</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 132269,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

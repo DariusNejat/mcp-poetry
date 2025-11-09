@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002054,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای پایه بخل از تو شده پست سخا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای منبع بخل، سخاوت تو باعث شده که دنیا با لطف تو به مستی بیفتد و در نتیجه مقام بخل به شدت کاهش یابد."
+        },
+        {
+            "id": 3002048,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز ساغر لطف تو جهان مست سخا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002049,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "می بود سخا پی سپر بخل شده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این بیت به نوعی بیانگر این است که زمانی که سخاوت و generosity بر سر بخل و خودخواهی غالب می‌شود، دستان بخشنده تو نیز در این امر نقش دارند و می‌توانند مانع از بروز بخل شوند. به عبارت دیگر، وقتی که فردی با سخاوت و generosity رفتار می‌کند، می‌تواند بخل را از خود دور کند و برتری سخاوت را نشان دهد."
+        },
+        {
+            "id": 3002050,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بگرفت سخای دست تو دست سخا",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352866,
+            "poemId": 80784,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ستسخا",
+            "plainText": "ای پایه بخل از تو شده پست سخا\r\nوز ساغر لطف تو جهان مست سخا\r\nمی بود سخا پی سپر بخل شده\r\nبگرفت سخای دست تو دست سخا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای پایه بخل از تو شده پست سخا</p></div>\r\n<div class=\"m2\"><p>وز ساغر لطف تو جهان مست سخا</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>می بود سخا پی سپر بخل شده</p></div>\r\n<div class=\"m2\"><p>بگرفت سخای دست تو دست سخا</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

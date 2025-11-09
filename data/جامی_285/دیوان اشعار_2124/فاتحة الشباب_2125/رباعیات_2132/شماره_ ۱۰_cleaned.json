@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987349,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یک ذره ز ذرات جهان پیدا نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچ ذره‌ای از ذرات جهان نیست که در آن نوری از وجود تو نمایان نباشد."
+        },
+        {
+            "id": 2987329,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کز نور تو لمعه ای در آن پیدا نیست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987328,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از غیر نشان تو همی جستم دی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دیروز و امروز در جستجوی نشانه‌ای از غیر تو بودم، اما هیچ اثری از آن پیدا نمی‌شود."
+        },
+        {
+            "id": 2987327,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و امروز ز غیر تو نشان پیدا نیست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351542,
+            "poemId": 79629,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انپیدانیست",
+            "plainText": "یک ذره ز ذرات جهان پیدا نیست\r\nکز نور تو لمعه ای در آن پیدا نیست\r\nاز غیر نشان تو همی جستم دی\r\nو امروز ز غیر تو نشان پیدا نیست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یک ذره ز ذرات جهان پیدا نیست</p></div>\r\n<div class=\"m2\"><p>کز نور تو لمعه ای در آن پیدا نیست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از غیر نشان تو همی جستم دی</p></div>\r\n<div class=\"m2\"><p>و امروز ز غیر تو نشان پیدا نیست</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

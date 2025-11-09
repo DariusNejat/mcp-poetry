@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987607,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از زلف تو تاری نربودم رفتم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من نتوانستم تار مویی از زلف تو بزنم و از راز لب‌های تو نیز چیزی نشنیدم و از این جهان وداع کردم."
+        },
+        {
+            "id": 2987606,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز لعل تو رازی نشنودم رفتم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987605,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زنگ غمت از دل نزدودم رفتم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از دل من غم تو دور نشد، به هر حال، من تصمیم گرفتم که بروم. به همین سادگی، من چنین حسی داشتم و از آنجا رفتم."
+        },
+        {
+            "id": 2987604,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "القصه چنان کامده بودم رفتم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351622,
+            "poemId": 79709,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ودمرفتم",
+            "plainText": "از زلف تو تاری نربودم رفتم\r\nوز لعل تو رازی نشنودم رفتم\r\nزنگ غمت از دل نزدودم رفتم\r\nالقصه چنان کامده بودم رفتم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از زلف تو تاری نربودم رفتم</p></div>\r\n<div class=\"m2\"><p>وز لعل تو رازی نشنودم رفتم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زنگ غمت از دل نزدودم رفتم</p></div>\r\n<div class=\"m2\"><p>القصه چنان کامده بودم رفتم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772320,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نکشد بهرِ مال دنیا رنج",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچ‌کس نباید برای به دست آوردن مال دنیوی زحمت بکشد، هر که می‌خواهد به کمال برسد، باید به بهره‌ای از دیانت توجه کند."
+        },
+        {
+            "id": 4772321,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر که خواهد کمال بهرۀ دِین",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772322,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چهرۀ دین مکَن به ناخن دَین",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: چهرۀ دین را با کارهای ناقص و نادرست مخدوش نکن تا زیبایی واقعی آن کم نشود."
+        },
+        {
+            "id": 4772323,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا نکاهد جمال چهرۀ دِین",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558964,
+            "poemId": 125466,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "هرۀدین",
+            "plainText": "نکشد بهر مال دنیا رنج\r\nهر که خواهد کمال بهرۀ دین\r\nچهرۀ دین مکن به ناخن دین\r\nتا نکاهد جمال چهرۀ دین",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نکشد بهرِ مال دنیا رنج</p></div>\r\n<div class=\"m2\"><p>هر که خواهد کمال بهرۀ دِین</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چهرۀ دین مکَن به ناخن دَین</p></div>\r\n<div class=\"m2\"><p>تا نکاهد جمال چهرۀ دِین</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

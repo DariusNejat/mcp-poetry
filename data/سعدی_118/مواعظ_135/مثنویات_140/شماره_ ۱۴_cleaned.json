@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2259880,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چه رند پریشان شوریده بخت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این بیت به یک فرد باهوش و بی‌پروا اشاره دارد که در شرایط دشوار زندگی قرار دارد و همچنین به زاهدی اشاره می‌کند که خود را به سختی می‌اندازد و از زندگی آسان صرف‌نظر می‌کند. در واقع، این بیت تضاد بین دو نوع شخصیت را به تصویر می‌کشد: یکی که به دنبال لذت و آزادی است و دیگری که بر خود فشار می‌آورد و زندگی را سخت می‌گیرد."
+        },
+        {
+            "id": 2259861,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چه زاهد که بر خود کند کار سخت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259881,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به زهد و ورع کوش و صدق و صفا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به پرهیزکاری و دیانت تلاش کن و در صداقت و خلوص کوشا باش، ولی بر محمد (مصطفی) بیفزای."
+        },
+        {
+            "id": 2259860,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ولیکن میفزای بر مصطفی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259858,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از اندازه بیرون سپیدی مخواه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از حد فراتر نرو و از سپیدی نگران نباش، زیرا اگر از حد بگذرد، به زشتی مبدل می‌شود و سیاهی در آن جایی نخواهد داشت."
+        },
+        {
+            "id": 2259839,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که مذموم باشد، چه جای سیاه",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143378,
+            "poemId": 28287,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 23,
+            "ganjoorMetre": {
+                "id": 23,
+                "urlSlug": null,
+                "rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)",
+                "name": null,
+                "description": null,
+                "verseCount": 175420
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "",
+            "plainText": "چه رند پریشان شوریده بخت\r\nچه زاهد که بر خود کند کار سخت\r\nبه زهد و ورع کوش و صدق و صفا\r\nولیکن میفزای بر مصطفی\r\nاز اندازه بیرون سپیدی مخواه\r\nکه مذموم باشد چه جای سیاه",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چه رند پریشان شوریده بخت</p></div>\r\n<div class=\"m2\"><p>چه زاهد که بر خود کند کار سخت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>به زهد و ورع کوش و صدق و صفا</p></div>\r\n<div class=\"m2\"><p>ولیکن میفزای بر مصطفی</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>از اندازه بیرون سپیدی مخواه</p></div>\r\n<div class=\"m2\"><p>که مذموم باشد، چه جای سیاه</p></div></div>",
+            "poemFormat": 3,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

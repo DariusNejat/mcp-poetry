@@ -1,0 +1,60 @@
+{
+    "verses": [
+        {
+            "id": 2260295,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 16,
+            "sectionIndex2": 10,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و لو ان حبا بالملام یزول",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: اگر محبت با سرزنش‌ها از بین می‌رفت، قطعاً رفتارهای تهمت‌آمیزی که دیگران می‌زنند را می‌شنیدم."
+        },
+        {
+            "id": 2260296,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 16,
+            "sectionIndex2": 10,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لسمعت افکا یفتریه عذول",
+            "languageId": 2,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 563941,
+            "poemId": 125550,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 16,
+            "number": 16,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": null,
+            "ganjoorMetre": null,
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ول",
+            "plainText": "و لو ان حبا بالملام یزول\r\nلسمعت افکا یفتریه عذول",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>و لو ان حبا بالملام یزول</p></div>\r\n<div class=\"m2\"><p>لسمعت افکا یفتریه عذول</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": "ar",
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002277,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جامی روزی فلک به دادت برسد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: روزی آسمان به یاری‌ات می‌آید و از چنگال زمان تو را رها می‌کند."
+        },
+        {
+            "id": 3002276,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز بند زمانه صد گشادت برسد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002275,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پای از سر خویش و کرسی از زانو کن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای رسیدن به خواسته‌هایت، باید از خودت و زندگی‌ات راضی باشی و به خودت اعتماد کنی. وقتی بر روی اصول و اهداف خود تمرکز کنی و آنها را جدی بگیری، می‌توانی به آرزوهایت نزدیک‌تر شوی."
+        },
+        {
+            "id": 3002274,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا دست به دامن مرادت برسد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352928,
+            "poemId": 80846,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ادتبرسد",
+            "plainText": "جامی روزی فلک به دادت برسد\r\nوز بند زمانه صد گشادت برسد\r\nپای از سر خویش و کرسی از زانو کن\r\nتا دست به دامن مرادت برسد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>جامی روزی فلک به دادت برسد</p></div>\r\n<div class=\"m2\"><p>وز بند زمانه صد گشادت برسد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>پای از سر خویش و کرسی از زانو کن</p></div>\r\n<div class=\"m2\"><p>تا دست به دامن مرادت برسد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

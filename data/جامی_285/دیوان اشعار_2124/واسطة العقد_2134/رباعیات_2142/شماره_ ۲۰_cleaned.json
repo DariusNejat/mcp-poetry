@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001836,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون دیده ببندم به خیال تو خوشم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی چشمانم را می‌بندم، فکر تو مرا خوشحال می‌کند و زمانی که چشمانم را باز می‌کنم، زیبایی‌های تو باعث خوشحالی‌ام می‌شود."
+        },
+        {
+            "id": 3001837,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون بگشایم به خط و خال تو خوشم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001838,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "القصه چه در خواب و چه در بیداری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به طور خلاصه، در هر حالت چه خواب باشم چه بیدار، همیشه در حال لذت بردن از زیبایی تو هستم."
+        },
+        {
+            "id": 3001839,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دایم به تماشای جمال تو خوشم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352841,
+            "poemId": 80759,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "التوخوشم",
+            "plainText": "چون دیده ببندم به خیال تو خوشم\r\nچون بگشایم به خط و خال تو خوشم\r\nالقصه چه در خواب و چه در بیداری\r\nدایم به تماشای جمال تو خوشم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چون دیده ببندم به خیال تو خوشم</p></div>\r\n<div class=\"m2\"><p>چون بگشایم به خط و خال تو خوشم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>القصه چه در خواب و چه در بیداری</p></div>\r\n<div class=\"m2\"><p>دایم به تماشای جمال تو خوشم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

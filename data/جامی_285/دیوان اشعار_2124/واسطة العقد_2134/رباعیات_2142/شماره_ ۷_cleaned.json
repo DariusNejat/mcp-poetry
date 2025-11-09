@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001895,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از شهر عدم آمده ام سوی وجود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من از دنیای ناموجودی به دنیای وجود آمده‌ام و در این جهان ملموس احساس غریبگی می‌کنم. در مسیر وجود، به نوعی احساس بی‌کسی دارم."
+        },
+        {
+            "id": 3001896,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "افتاده غریبم به سرکوی وجود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001897,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفتی که درین کوی چه خواهی جامی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گفتی در این مکان چه چیزی می‌خواهی؟ من می‌خواهم حالتی از عدم داشته باشم که هیچ نشانه‌ای از وجود را حس نکنم."
+        },
+        {
+            "id": 3001899,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهم عدمی که نشنود بوی وجود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352828,
+            "poemId": 80746,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ویوجود",
+            "plainText": "از شهر عدم آمده ام سوی وجود\r\nافتاده غریبم به سرکوی وجود\r\nگفتی که درین کوی چه خواهی جامی\r\nخواهم عدمی که نشنود بوی وجود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از شهر عدم آمده ام سوی وجود</p></div>\r\n<div class=\"m2\"><p>افتاده غریبم به سرکوی وجود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گفتی که درین کوی چه خواهی جامی</p></div>\r\n<div class=\"m2\"><p>خواهم عدمی که نشنود بوی وجود</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002087,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ماییم ز فیض جود آن جان و جهان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ما از نعمت بخشش و generosity آن منبع هستی هستیم و این دنیا و زندگی مادی در درک و شناخت آن منبع زایل و ناپدید شده‌اند."
+        },
+        {
+            "id": 3002088,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فانی شده در شهود آن جان و جهان",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002089,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بس نیست شدیم و هست تا روشن شد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ما به اندازه کافی خوب شدیم و هنوز هم وجود داریم تا زمانی که دنیا به پایان برسد و زندگی و هستی به نابودی برسند."
+        },
+        {
+            "id": 3002090,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نابود جهان و بود آن جان و جهان",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352876,
+            "poemId": 80794,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ودانجانوجهان",
+            "plainText": "ماییم ز فیض جود آن جان و جهان\r\nفانی شده در شهود آن جان و جهان\r\nبس نیست شدیم و هست تا روشن شد\r\nنابود جهان و بود آن جان و جهان",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ماییم ز فیض جود آن جان و جهان</p></div>\r\n<div class=\"m2\"><p>فانی شده در شهود آن جان و جهان</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بس نیست شدیم و هست تا روشن شد</p></div>\r\n<div class=\"m2\"><p>نابود جهان و بود آن جان و جهان</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

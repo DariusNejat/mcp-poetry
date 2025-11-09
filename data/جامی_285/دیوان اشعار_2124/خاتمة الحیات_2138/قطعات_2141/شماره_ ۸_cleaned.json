@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3001689,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عالم از مردم پر است اما نباشد در میان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در میان مردم، افرادی هستند که به نظر می‌رسد تنها در ظاهر خود را انسان نشان می‌دهند و از نظر فکر و درک، تفاوتی با حیوانات ندارند. این افراد فقط به حس شنوایی و تنفس خود اکتفا کرده‌اند و از عمق وجود انسانی خود غافل‌اند."
+        },
+        {
+            "id": 3001688,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فارق ایشان ز گاو و خر بجز گوش و دمی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001687,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کرد دانا وضع آیینه که چون آن را گهی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: عالم آگاه می‌داند که وقتی آینه را جلوی خود قرار دهد، چهره‌ی مردم را در آن می‌بیند."
+        },
+        {
+            "id": 3001686,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پیش روی خود نهد آید به چشمش مردمی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352791,
+            "poemId": 80709,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "دمی",
+            "plainText": "عالم از مردم پر است اما نباشد در میان\r\nفارق ایشان ز گاو و خر بجز گوش و دمی\r\nکرد دانا وضع آیینه که چون آن را گهی\r\nپیش روی خود نهد آید به چشمش مردمی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>عالم از مردم پر است اما نباشد در میان</p></div>\r\n<div class=\"m2\"><p>فارق ایشان ز گاو و خر بجز گوش و دمی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کرد دانا وضع آیینه که چون آن را گهی</p></div>\r\n<div class=\"m2\"><p>پیش روی خود نهد آید به چشمش مردمی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 68613753,
+                    "poemId": 80709,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/divans/ghgh/sh194",
+                    "fullTitle": "سنایی » دیوان اشعار » قصاید و قطعات » شمارهٔ ۱۹۴",
+                    "htmlExcerpt": "<p>خود درشتی گر ببیند کور چشم و کور دل</p>\r\n<p>خواه با او مردمی کن خواه با او کژدمی</p>\r\n<p>هر که از بی‌چشم دارد مردمی و شرم چشم</p>\r\n<p>همچنان باشد که دارد چشم ز ارزن گندمی</p>\r\n<p>مردمی کردن کی آید از خری کز روی طبع</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 27534,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

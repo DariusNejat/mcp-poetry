@@ -1,0 +1,67 @@
+{
+    "verses": [
+        {
+            "id": 2260101,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سفله را قوت مده چندانکه مستولی شود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به کسی که شایستگی ندارد و پایش به کارهای بزرگ باز می‌شود، نباید قدرت و موقعیتی داده شود تا سلطه پیدا کند. اگر به او این امکان را بدهیم، مانند گرگی خواهد بود که هرچه دندان‌هایش تیزتر باشد، خونریزی‌اش بیشتر می‌شود."
+        },
+        {
+            "id": 2260086,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گرگ را چندانکه دندان تیزتر خونریزتر",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146800,
+            "poemId": 31582,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "گرگراچندانکهدندانتیزترخونریزتر",
+            "plainText": "سفله را قوت مده چندانکه مستولی شود\r\nگرگ را چندانکه دندان تیزتر خونریزتر",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سفله را قوت مده چندانکه مستولی شود</p></div>\r\n<div class=\"m2\"><p>گرگ را چندانکه دندان تیزتر خونریزتر</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

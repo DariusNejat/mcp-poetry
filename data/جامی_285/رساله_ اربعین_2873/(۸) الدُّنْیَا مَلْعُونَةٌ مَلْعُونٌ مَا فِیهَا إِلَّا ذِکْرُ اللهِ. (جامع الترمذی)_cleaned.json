@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772288,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هدفِ لعنتِ خدای آمد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هدف از کلام خدایان این است که دنیایی را خلق کنند و هر آنچه که در این دنیا وجود دارد."
+        },
+        {
+            "id": 4772289,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دُنییُ و هرچه هست در دنییٰ",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772290,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "غیرِ ذکرِ خدا که صاحب ذکر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به جز یاد خدا، هیچ چیز دیگری در این جهان و آن جهان به اندازه یاد او رحمت‌آور نیست."
+        },
+        {
+            "id": 4772291,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در دو عالم به رحمت است اُولیٰ",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558956,
+            "poemId": 125458,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114336
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یٰ",
+            "plainText": "هدف لعنت خدای آمد\r\nدنیی و هرچه هست در دنییٰ\r\nغیر ذکر خدا که صاحب ذکر\r\nدر دو عالم به رحمت است اولیٰ",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هدفِ لعنتِ خدای آمد</p></div>\r\n<div class=\"m2\"><p>دُنییُ و هرچه هست در دنییٰ</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>غیرِ ذکرِ خدا که صاحب ذکر</p></div>\r\n<div class=\"m2\"><p>در دو عالم به رحمت است اُولیٰ</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

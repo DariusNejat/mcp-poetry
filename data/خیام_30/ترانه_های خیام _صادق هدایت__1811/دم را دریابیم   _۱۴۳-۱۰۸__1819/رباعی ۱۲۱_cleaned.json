@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 1942246,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ساقی، گل و سبزه بس طربناک شده‌است،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای ساقی، گل و سبزه به شدت شاداب و سرزنده شده‌اند، اما توجه کن که هفتهٔ آینده همه این زیبایی‌ها از بین خواهند رفت و به خاک تبدیل خواهند شد."
+        },
+        {
+            "id": 1942252,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دریاب که هفتهٔ دگر خاک شده‌است؛",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942262,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "می نوش و گُلی بچین، که تا در نگری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نوشیدن از زندگی و چیدن گل‌ها را غنیمت بشمار، زیرا زمان زیادی نگذشته که زیبایی‌ها از بین رفته و به خاک و علف بی‌ارزش تبدیل شده‌اند."
+        },
+        {
+            "id": 1942270,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گل خاک شده‌است و سبزه خاشاک شده‌است.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 305,
+            "poemId": 50376,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » دم را دریابیم   [۱۴۳-۱۰۸] » رباعی ۱۲۱",
+            "poemFullUrl": "/khayyam/tarane/tkh8/sh14",
+            "audioTitle": "رباعی ۱۲۰",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "15314fa6-ed79-4b30-841a-8539bbfd9092",
+            "mp3FileCheckSum": "6b3d4d2fbb9622bf0252173b96fbf8cc",
+            "mp3SizeInBytes": 175148,
+            "publishDate": "2016-08-12T00:00:00",
+            "fileLastUpdated": "2016-08-12T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50376.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/305",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 280949,
+            "poemId": 50376,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اکشدهاست",
+            "plainText": "ساقی گل و سبزه بس طربناک شده است\r\nدریاب که هفته دگر خاک شده است\r\nمی نوش و گلی بچین که تا در نگری\r\nگل خاک شده است و سبزه خاشاک شده است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ساقی، گل و سبزه بس طربناک شده‌است،</p></div>\r\n<div class=\"m2\"><p>دریاب که هفتهٔ دگر خاک شده‌است؛</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>می نوش و گُلی بچین، که تا در نگری</p></div>\r\n<div class=\"m2\"><p>گل خاک شده‌است و سبزه خاشاک شده‌است.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

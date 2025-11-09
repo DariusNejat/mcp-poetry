@@ -1,0 +1,60 @@
+{
+    "verses": [
+        {
+            "id": 2260300,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 16,
+            "sectionIndex2": 9,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سلام علیکم اهل بیت کرامة",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: سلام بر شما اهل منزلت و کرامت، که پناهگاه نیازمندان و مامن ترسیدگانید."
+        },
+        {
+            "id": 2260294,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 16,
+            "sectionIndex2": 9,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و مقصد محتاج و مأمن خائف",
+            "languageId": 2,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 563943,
+            "poemId": 125549,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 16,
+            "number": 16,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": null,
+            "ganjoorMetre": null,
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ف",
+            "plainText": "سلام علیکم اهل بیت کرامة\r\nو مقصد محتاج و مأمن خایف",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سلام علیکم اهل بیت کرامة</p></div>\r\n<div class=\"m2\"><p>و مقصد محتاج و مأمن خائف</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": "ar",
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

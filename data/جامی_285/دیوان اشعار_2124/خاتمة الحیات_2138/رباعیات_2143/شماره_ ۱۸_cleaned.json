@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002135,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن گل که اجل به سینه چاک افکندش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آن گلی که مرگ با چاک کردن سینه‌اش به آن آسیب زد، دلش را پر از درد و زخم کرد."
+        },
+        {
+            "id": 3002154,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صد رخنه به جان دردناک افکندش",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002153,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون نیم شکفت غنچه بشکافته سر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که غنچه‌ای که هنوز به طور کامل شکفته نشده بود، باز شد، ستمگران خسته و بی‌رحم آن را بی‌رحمانه به خاک انداختند."
+        },
+        {
+            "id": 3002152,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تیغ ستم خسان به خاک افکندش",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352913,
+            "poemId": 80831,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اکافکندش",
+            "plainText": "آن گل که اجل به سینه چاک افکندش\r\nصد رخنه به جان دردناک افکندش\r\nچون نیم شکفت غنچه بشکافته سر\r\nتیغ ستم خسان به خاک افکندش",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>آن گل که اجل به سینه چاک افکندش</p></div>\r\n<div class=\"m2\"><p>صد رخنه به جان دردناک افکندش</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چون نیم شکفت غنچه بشکافته سر</p></div>\r\n<div class=\"m2\"><p>تیغ ستم خسان به خاک افکندش</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

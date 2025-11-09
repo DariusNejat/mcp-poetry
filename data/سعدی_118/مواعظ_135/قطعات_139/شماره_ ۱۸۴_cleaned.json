@@ -1,0 +1,109 @@
+{
+    "verses": [
+        {
+            "id": 2259107,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر بد که به خود نمی‌پسندی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر چیزی که خودت دوست نداری، با دیگران هم نکن، ای برادر من."
+        },
+        {
+            "id": 2259108,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با کس مکن ای برادر من",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259109,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر مادر خویش دوست داری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر به مادر خود علاقه‌مندی، به مادر من توهین نکن."
+        },
+        {
+            "id": 2259110,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دشنام مده به مادر من",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 59727,
+            "authorName": "محمد پولادی",
+            "authorUrl": "",
+            "commentDate": "2020-06-06T10:19:53",
+            "htmlComment": "<p>اگر انسان ها به این توصیه طلائی حضرت سعدی در زندگی خود عمل نماید جامعه گلستان خواهد شد.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143302,
+            "poemId": 28231,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 13,
+            "ganjoorMetre": {
+                "id": 13,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن فعولن (هزج مسدس اخرب مقبوض محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 40050
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ادرمن",
+            "plainText": "هر بد که به خود نمی پسندی\r\nبا کس مکن ای برادر من\r\nگر مادر خویش دوست داری\r\nدشنام مده به مادر من",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر بد که به خود نمی‌پسندی</p></div>\r\n<div class=\"m2\"><p>با کس مکن ای برادر من</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر مادر خویش دوست داری</p></div>\r\n<div class=\"m2\"><p>دشنام مده به مادر من</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

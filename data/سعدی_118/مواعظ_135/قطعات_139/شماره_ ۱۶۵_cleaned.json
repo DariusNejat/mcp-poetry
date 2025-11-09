@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2259549,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مراد و مطلب دنیا و آخرت نبرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تنها کسی می‌تواند به هدف و مقصود واقعی دنیا و آخرت برسد که دارای جوانمردی و فضیلت باشد."
+        },
+        {
+            "id": 2259550,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مگر کسی که جوانمرد باشد و بسام",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259551,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تو نیکنام شوی در زمانه ورنه بسست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر در دنیا به نیکی معروف شوی، این امر به خاطر حکمت الهی است که بر رزق و روزی مردم تقسیم می‌کند."
+        },
+        {
+            "id": 2259552,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خدای عز وجل رزق خلق را قسام",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143283,
+            "poemId": 28212,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "سام",
+            "plainText": "مراد و مطلب دنیا و آخرت نبرد\r\nمگر کسی که جوانمرد باشد و بسام\r\nتو نیکنام شوی در زمانه ورنه بسست\r\nخدای عز وجل رزق خلق را قسام",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>مراد و مطلب دنیا و آخرت نبرد</p></div>\r\n<div class=\"m2\"><p>مگر کسی که جوانمرد باشد و بسام</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>تو نیکنام شوی در زمانه ورنه بسست</p></div>\r\n<div class=\"m2\"><p>خدای عز وجل رزق خلق را قسام</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

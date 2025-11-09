@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 3003547,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شخصی بر شاعری بیتی خواند که قافیه در یک مصراع راء مهمله مضموم آورده بود و در یکی زاء معجمه مکسور. شاعر گفت: این قافیه راست نیست زیرا که یک جا حرف راست بی نقطه و یکجا حرف زاست به نقطه.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شخصی شعری را برای شاعری خواند که در یکی از مصراع‌ها حرف \"ر\" بدون نقطه و در مصراع دیگر حرف \"ز\" با نقطه آمده بود. شاعر پاسخ داد که این قافیه درست نیست، چون در یک مصراع حرف \"ر\" بدون نقطه و در مصراع دیگر حرف \"ز\" با نقطه وجود دارد."
+        },
+        {
+            "id": 3003548,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن شخص گفت: این را نقطه مزن. شاعر گفت: یک جا قافیه مضموم است و یک جا مکسور. گفت: بنگرید این چه نادان مردیست، من می گویم نقطه مزن وی اعراب می کند‍",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آن شخص گفت: اینجا نقطه نگذار. شاعر پاسخ داد: در یک جا قافیه نادرست است و در جای دیگر هم به درستی آمده. او ادامه داد: ببینید چه آدم نادانی است، من می‌گویم نقطه نگذار و او در عوض به اضافه کردن نشانه‌های زبانی مشغول است."
+        },
+        {
+            "id": 3003549,
+            "vOrder": 3,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن سفله که مدح را ز ذم نشناسد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که به خوبی تفاوت مدح و ذم را درک نمی‌کند و نمی‌تواند بین پیروزی و شکست یا جمع و تفریق تمایز قائل شود، در واقع فرد نادانی است."
+        },
+        {
+            "id": 3003550,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فتح از کسر و کسر ز ضم نشناسد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003552,
+            "vOrder": 5,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زو در عجبم که چون دم از شعر زند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من در شگفتی‌ام که چگونه کسی که درباره شعر صحبت می‌کند، نتواند شعر را از زبان و الفاظش تشخیص دهد."
+        },
+        {
+            "id": 3003561,
+            "vOrder": 6,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کو شعر و شعیر را ز هم نشناسد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364177,
+            "poemId": 83817,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "منشناسد",
+            "plainText": "آن سفله که مدح را ز ذم نشناسد\r\nفتح از کسر و کسر ز ضم نشناسد\r\nزو در عجبم که چون دم از شعر زند\r\nکو شعر و شعیر را ز هم نشناسد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>آن سفله که مدح را ز ذم نشناسد</p></div>\r\n<div class=\"m2\"><p>فتح از کسر و کسر ز ضم نشناسد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زو در عجبم که چون دم از شعر زند</p></div>\r\n<div class=\"m2\"><p>کو شعر و شعیر را ز هم نشناسد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

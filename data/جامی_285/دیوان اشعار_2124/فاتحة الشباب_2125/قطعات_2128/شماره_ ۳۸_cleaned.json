@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2985633,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مشو مغرور حسن خوبرویان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از زیبایی‌های دلربا و موهای جذاب معشوقان فریب نخور، زیرا این زیبایی‌ها می‌توانند فریبنده باشند."
+        },
+        {
+            "id": 2985632,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به زلف دلکش و روی نگارین",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985631,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کز اینها گیردت دل سال دیگر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر تو از این‌طور موضوعات دل‌گیر شوی، سال آینده مانند سال‌های خوب، از نیکوکاران بهره‌مند خواهی شد."
+        },
+        {
+            "id": 2985642,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چنان کامسال از خوبان پارین",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351294,
+            "poemId": 79584,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ارین",
+            "plainText": "مشو مغرور حسن خوبرویان\r\nبه زلف دلکش و روی نگارین\r\nکز اینها گیردت دل سال دیگر\r\nچنان کامسال از خوبان پارین",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>مشو مغرور حسن خوبرویان</p></div>\r\n<div class=\"m2\"><p>به زلف دلکش و روی نگارین</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کز اینها گیردت دل سال دیگر</p></div>\r\n<div class=\"m2\"><p>چنان کامسال از خوبان پارین</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 487039,
+                    "poemId": 79584,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 38,
+                    "relationOrder": 1,
+                    "poetName": "فخرالدین اسعد گرگانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/asad.gif",
+                    "fullUrl": "/asad/veysoramin/sh48#bn77",
+                    "fullTitle": "فخرالدین اسعد گرگانی » ویس و رامین » بخش ۴۸ - آگاهى یافتن موبد از رامین و رفتن او در باغ",
+                    "htmlExcerpt": "<p>نگار دست آن روی نگارین</p>\r\n<p>چو زلفینش سیاه و نغز و شیرین</p>",
+                    "targetPoemId": 33593,
+                    "targetSectionIndex": 78,
+                    "poetMorePoemsLikeThisCount": 1
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

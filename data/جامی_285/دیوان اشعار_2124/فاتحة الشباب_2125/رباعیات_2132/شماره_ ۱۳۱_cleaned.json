@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987463,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در دعوی لاف معنی از من بگریخت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در ادعای شگفتی از من دور شد، چه خوب که از مدعی که دزد است، دور شدم."
+        },
+        {
+            "id": 2987480,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خوش آنکه ز مدعی رهزن بگریخت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987464,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر جا ز در خانه درآمد دعوی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر جا که دعوی و بیان معنا از در خانه خارج شد، به سرعت از روزنه فرار کرد."
+        },
+        {
+            "id": 2987479,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "معنی به شتاب از ره روزن بگریخت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351663,
+            "poemId": 79750,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "زنبگریخت",
+            "plainText": "در دعوی لاف معنی از من بگریخت\r\nخوش آنکه ز مدعی رهزن بگریخت\r\nهر جا ز در خانه درآمد دعوی\r\nمعنی به شتاب از ره روزن بگریخت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>در دعوی لاف معنی از من بگریخت</p></div>\r\n<div class=\"m2\"><p>خوش آنکه ز مدعی رهزن بگریخت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هر جا ز در خانه درآمد دعوی</p></div>\r\n<div class=\"m2\"><p>معنی به شتاب از ره روزن بگریخت</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

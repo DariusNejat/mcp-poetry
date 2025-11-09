@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2259286,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از من بگوی شاه رعیت نواز را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این جمله به بیان نگرش فردی نسبت به رفتار شاه و تأثیرات او بر مردم اختصاص دارد. در این متن، شخص بیان می‌کند که شاه باید به مردم اهمیت بیشتری بدهد و نباید تنها به فکر آبادانی ملک خود باشد. در واقع، او تأکید می‌کند که توجه و محبت رهبری به رعایا، نقش مهمی در بهبود وضعیت جامعه دارد و نباید این موضوع نادیده گرفته شود."
+        },
+        {
+            "id": 2259287,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "منت منه که ملک خود آباد می‌کنی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259288,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و ابله که تیشه بر قدم خویش می‌زند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آدم نادانی که خودش را اذیت می‌کند و به خود آسیب می‌زند، چه فایده‌ای دارد که از دیگران کمک بخواهد یا فریاد بزند؟"
+        },
+        {
+            "id": 2259289,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بدبخت گو ز دست که فریاد می‌کنی؟",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143344,
+            "poemId": 28273,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ادمیکنی",
+            "plainText": "از من بگوی شاه رعیت نواز را\r\nمنت منه که ملک خود آباد می کنی\r\nو ابله که تیشه بر قدم خویش می زند\r\nبدبخت گو ز دست که فریاد می کنی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از من بگوی شاه رعیت نواز را</p></div>\r\n<div class=\"m2\"><p>منت منه که ملک خود آباد می‌کنی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>و ابله که تیشه بر قدم خویش می‌زند</p></div>\r\n<div class=\"m2\"><p>بدبخت گو ز دست که فریاد می‌کنی؟</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 72186156,
+                    "poemId": 28273,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 122,
+                    "relationOrder": 1,
+                    "poetName": "اهلی شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ahli.gif",
+                    "fullUrl": "/ahli/divan/ghazal/sh1316",
+                    "fullTitle": "اهلی شیرازی » دیوان اشعار » غزلیات » شمارهٔ ۱۳۱۶",
+                    "htmlExcerpt": "<p>اول ز عاشقان به وفا یاد می‌کنی</p>\r\n<p>عاشق چو شد فریفته بیداد می‌کنی</p>\r\n<p>گویا به عشوه یار توام یاد می‌کنی</p>\r\n<p>شادم بدین قدر که دلم شاد می‌کنی</p>\r\n<p>خواهند عاشقان تو خود را ز رشک سوخت</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 104478,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,124 @@
+{
+    "verses": [
+        {
+            "id": 2256627,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر آدمیی بادهٔ گلرنگ بخور",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر انسانی هستی، از شراب خوش‌رنگ بنوش و از نغمه‌های نای و صدای چنگ لذت ببر."
+        },
+        {
+            "id": 2256626,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر نالهٔ نای و نغمهٔ چنگ بخور",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256625,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر بنگ خوری چو سنگ مانی بر جای",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر به جای مصرف مواد مخدر مانند الکل (بنگ) سوخت مانی سنگین و مقاوم باشی، یکباره با این حالت مانند این می‌مانی که به جای مصرف الکل، سنگ بخوری."
+        },
+        {
+            "id": 2256624,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یکباره چو بنگ می‌خوری سنگ بخور",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 67821,
+            "authorName": "محمد",
+            "authorUrl": "",
+            "commentDate": "2017-03-06T23:46:47",
+            "htmlComment": "<p>و له فی الحشیشیه!</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 112547,
+            "authorName": "فاطمه دِل سَبُک (مهر۱۳۲۵ - تیر۱۴۰۲/یزد)",
+            "authorUrl": null,
+            "commentDate": "2023-10-10T23:36:39.431638",
+            "htmlComment": "<p>سعدی بین شراب و مواد مخدر, شراب را توصیه می کند. مواد مخدر انسان را به سمت سکون و بی تحرکی, سنگ شدن و نهایتا مرگ نزدیک می کند.</p>\n<p>همچنین خوردن شراب به تنهایی آنهم بدون انجام تشریفات آن نیز منع می کند تا همان اعتیاد به الکل و عوارض ناشی از آن نیز اتفاق نیفتد!</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "7d8f807d-2f0b-496a-481c-08d9555377a0",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 102106,
+            "poemId": 10633,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نگبخور",
+            "plainText": "گر آدمیی باده گلرنگ بخور\r\nبر ناله نای و نغمه چنگ بخور\r\nگر بنگ خوری چو سنگ مانی بر جای\r\nیکباره چو بنگ می خوری سنگ بخور",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گر آدمیی بادهٔ گلرنگ بخور</p></div>\r\n<div class=\"m2\"><p>بر نالهٔ نای و نغمهٔ چنگ بخور</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر بنگ خوری چو سنگ مانی بر جای</p></div>\r\n<div class=\"m2\"><p>یکباره چو بنگ می‌خوری سنگ بخور</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

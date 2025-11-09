@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2256471,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر دولت و مکنت که قضا می‌بخشد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر گونه ثروت و قدرتی که سرنوشت به انسان می‌دهد، نباید موجب شود که ما در این فکر باشیم که چرا این نعمت را عطا کرده است."
+        },
+        {
+            "id": 2256470,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در وهم نیاید که چرا می‌بخشد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256469,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بخشنده نه از کیسهٔ ما می‌بخشد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بخشنده واقعی کسی نیست جز خداوند، و آنچه ما به دیگران می‌دهیم، از دارایی ما نیست. خداوند از فضل و بخشش خود به دیگران عطا می‌کند."
+        },
+        {
+            "id": 2256468,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ملک آن خداست تا کرا می‌بخشد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 102089,
+            "poemId": 10616,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رامیبخشد",
+            "plainText": "هر دولت و مکنت که قضا می بخشد\r\nدر وهم نیاید که چرا می بخشد\r\nبخشنده نه از کیسه ما می بخشد\r\nملک آن خداست تا کرا می بخشد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر دولت و مکنت که قضا می‌بخشد</p></div>\r\n<div class=\"m2\"><p>در وهم نیاید که چرا می‌بخشد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بخشنده نه از کیسهٔ ما می‌بخشد</p></div>\r\n<div class=\"m2\"><p>ملک آن خداست تا کرا می‌بخشد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

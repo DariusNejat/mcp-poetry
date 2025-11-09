@@ -1,0 +1,67 @@
+{
+    "verses": [
+        {
+            "id": 2260182,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خورشید که بر جامهٔ درویش افتد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که خورشید بر لباس یک درویش می‌تابد، نشان‌دهندهٔ این است که بخت و اقبال او رو به زوال است و این امر به مانند ابری است که در پیش روی او قرار می‌گیرد. "
+        },
+        {
+            "id": 2260176,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از بخت نگونش ابر در پیش افتد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146791,
+            "poemId": 31573,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یشافتد",
+            "plainText": "خورشید که بر جامه درویش افتد\r\nاز بخت نگونش ابر در پیش افتد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خورشید که بر جامهٔ درویش افتد</p></div>\r\n<div class=\"m2\"><p>از بخت نگونش ابر در پیش افتد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

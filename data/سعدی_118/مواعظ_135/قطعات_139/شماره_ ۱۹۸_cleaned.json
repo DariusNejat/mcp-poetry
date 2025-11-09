@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2259337,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بشنو از من سخنی، حقِّ پدرفرزندی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از من صحبت گوش کن، اینکه فرزند بر پدرش حق دارد، اگر تو به نظر و اندیشه من راضی باشی."
+        },
+        {
+            "id": 2259338,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گَر به رآی من و اندیشه‌ی من خرسندی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259339,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چیست، دانی، سرِ دین‌داری و دانش‌مندی؟",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: چیست، می‌دانی، اصل و نهایت دین‌داری و دانش‌مندی؟ آن را بپذیر، که اگر به سمت تو بیاید، خوشنودی تو را جلب کند!"
+        },
+        {
+            "id": 2259340,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن روا دار، که گَر بَر تو رَوَد، بِپْسَندی!",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143316,
+            "poemId": 28245,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "سندی",
+            "plainText": "بشنو از من سخنی حق پدرفرزندی\r\nگر به رآی من و اندیشه ی من خرسندی\r\nچیست دانی سر دین داری و دانش مندی\r\nآن روا دار که گر بر تو رود بپسندی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بشنو از من سخنی، حقِّ پدرفرزندی</p></div>\r\n<div class=\"m2\"><p>گَر به رآی من و اندیشه‌ی من خرسندی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چیست، دانی، سرِ دین‌داری و دانش‌مندی؟</p></div>\r\n<div class=\"m2\"><p>آن روا دار، که گَر بَر تو رَوَد، بِپْسَندی!</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

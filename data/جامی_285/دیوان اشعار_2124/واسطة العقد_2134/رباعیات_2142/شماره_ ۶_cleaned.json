@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3001898,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جانا لبم از ذکر تو خاموش مباد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: عزیزم، مبادا زبانم از یاد تو ساکت شود و مبادا یاد تو از ذهنم پاک گردد."
+        },
+        {
+            "id": 3001892,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یاد تو ز خاطرم فراموش مباد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001893,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هرجا ز شمایلت حدیثی گذرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر جا که سخنی از زیبایی‌ات بشنوم، وجود من جز به شنوایی درنمی‌آید."
+        },
+        {
+            "id": 3001894,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ذرات وجود من بجز گوش مباد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352827,
+            "poemId": 80745,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وشمباد",
+            "plainText": "جانا لبم از ذکر تو خاموش مباد\r\nیاد تو ز خاطرم فراموش مباد\r\nهرجا ز شمایلت حدیثی گذرد\r\nذرات وجود من بجز گوش مباد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>جانا لبم از ذکر تو خاموش مباد</p></div>\r\n<div class=\"m2\"><p>یاد تو ز خاطرم فراموش مباد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هرجا ز شمایلت حدیثی گذرد</p></div>\r\n<div class=\"m2\"><p>ذرات وجود من بجز گوش مباد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 494140,
+                    "poemId": 80745,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 67,
+                    "relationOrder": 1,
+                    "poetName": "کمال‌الدین اسماعیل",
+                    "poetImageUrl": "/api/ganjoor/poet/image/kamal.gif",
+                    "fullUrl": "/kamal/robaeek-kamal/sh203",
+                    "fullTitle": "کمال‌الدین اسماعیل » رباعیات » شمارهٔ ۲۰۳",
+                    "htmlExcerpt": "<p>بی روی توام صبر و دل و هوش مباد</p>\r\n<p>بی یاد تو هر می که خورم نوش مباد</p>\r\n<p>هرچند ترا زمن نمی آید یاد</p>\r\n<p>هرگز غم تو مرا فراموش مباد</p>",
+                    "targetPoemId": 71940,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

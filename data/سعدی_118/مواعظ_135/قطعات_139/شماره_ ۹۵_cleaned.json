@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2258735,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رسم و آیین پادشاهانست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: پادشاهان معمولاً افراد با دانش و خرد را گرامی می‌دارند و به آن‌ها ارج می‌نهند."
+        },
+        {
+            "id": 2258718,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که خردمند را عزیز کنند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258716,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز پس عهد او وفاداری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: پس از گذشت زمان قرارداد، وفاداری را با فرزند خردمند هم نشان می‌دهند."
+        },
+        {
+            "id": 2258701,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با خردمندزاده نیز کنند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143214,
+            "poemId": 28142,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یزکنند",
+            "plainText": "رسم و آیین پادشاهانست\r\nکه خردمند را عزیز کنند\r\nوز پس عهد او وفاداری\r\nبا خردمندزاده نیز کنند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>رسم و آیین پادشاهانست</p></div>\r\n<div class=\"m2\"><p>که خردمند را عزیز کنند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>وز پس عهد او وفاداری</p></div>\r\n<div class=\"m2\"><p>با خردمندزاده نیز کنند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31517165,
+                    "poemId": 28142,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/hadighe/hdgh10/sh10#bn14",
+                    "fullTitle": "سنایی » حدیقة الحقیقه و شریعة الطریقه » الباب العاشر فی سبب تصنیف الکتاب و بیان کتابة هذا الکتاب رعایة لذوی الالباب » بخش ۱۰ - اندر تفضیل سخن خویش گوید",
+                    "htmlExcerpt": "<p>آنگهی کاب را عزیز کنند</p>\r\n<p>در زمان جای او گمیز کنند</p>",
+                    "targetPoemId": 49766,
+                    "targetSectionIndex": 15,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772324,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صاحب حرص را از خوان کرم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که چشم به مال و ثروت دیگران دارد و به طور مداوم در جستجوی زیاده‌خواهی است، هرگز نمی‌تواند از لطف و بخشش دیگران بهره‌مند شود."
+        },
+        {
+            "id": 4772325,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فیض احسان نمی‌رسد هرگز",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772326,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به قناعت گرای کان مالی‌ست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به رضایت و قناعت بپرداز، زیرا ثروتی وجود دارد که هیچگاه به انتها نمی‌رسد."
+        },
+        {
+            "id": 4772327,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که به پایان نمی‌رسد هرگز",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558965,
+            "poemId": 125467,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اننمیرسدهرگز",
+            "plainText": "صاحب حرص را از خوان کرم\r\nفیض احسان نمی رسد هرگز\r\nبه قناعت گرای کان مالی ست\r\nکه به پایان نمی رسد هرگز",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>صاحب حرص را از خوان کرم</p></div>\r\n<div class=\"m2\"><p>فیض احسان نمی‌رسد هرگز</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>به قناعت گرای کان مالی‌ست</p></div>\r\n<div class=\"m2\"><p>که به پایان نمی‌رسد هرگز</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

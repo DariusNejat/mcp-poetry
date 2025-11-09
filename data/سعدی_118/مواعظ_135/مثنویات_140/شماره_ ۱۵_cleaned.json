@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2259840,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دشنام تو سر به سر شنیدم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من تمام دشنام‌های تو را شنیدم و احساس کردم که نمی‌توانم در برابر آنها مقاومت کنم."
+        },
+        {
+            "id": 2259841,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "امکان مقاومت ندیدم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259842,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با مثل تو کرده به مدارا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: با شخصی مثل تو تا به حال به آرامی رفتار کرده‌ام و تا زمانی که فرصت بوده، به سوالات و پاسخ‌هایم توجه کرده‌ام."
+        },
+        {
+            "id": 2259843,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا وقت بود جواب ما را",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259844,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن روز که از عمل بیفتی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که نتوانی به خوبی عمل کنی، آنچه که خودت گفته‌ای با گوش خودت می‌شنوی."
+        },
+        {
+            "id": 2259845,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با گوش تو آید آنچه گفتی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143382,
+            "poemId": 28288,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 13,
+            "ganjoorMetre": {
+                "id": 13,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن فعولن (هزج مسدس اخرب مقبوض محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 40050
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "",
+            "plainText": "دشنام تو سر به سر شنیدم\r\nامکان مقاومت ندیدم\r\nبا مثل تو کرده به مدارا\r\nتا وقت بود جواب ما را\r\nآن روز که از عمل بیفتی\r\nبا گوش تو آید آنچه گفتی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دشنام تو سر به سر شنیدم</p></div>\r\n<div class=\"m2\"><p>امکان مقاومت ندیدم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>با مثل تو کرده به مدارا</p></div>\r\n<div class=\"m2\"><p>تا وقت بود جواب ما را</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>آن روز که از عمل بیفتی</p></div>\r\n<div class=\"m2\"><p>با گوش تو آید آنچه گفتی</p></div></div>",
+            "poemFormat": 3,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

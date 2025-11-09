@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2996281,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای سفله بس که گفته تو خنده آورد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای بی‌مقدار، چه بس که سخنان تو برای مردم خنده‌آور است و آنها برای فرار از ملالت خود به خواندن آن روی می‌آورند."
+        },
+        {
+            "id": 2996280,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خوانند مردمان پی دفع ملالتش",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996279,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفتی بود جزالت شعرم چنانکه آب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گفتی که شعر من از شدت خجالت مثل آب خواهد بود که به زمین فرو می‌رود."
+        },
+        {
+            "id": 2996278,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهد فرو رود به زمین از خجالتش",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996277,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آری به هر که شعر بری لت بود جزاش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بله، هر کسی که شعری بگوید، پاداش آن چه خواهد بود جز این که جزایش را در کلام دیگران ببیند."
+        },
+        {
+            "id": 2996276,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کو شعر کس که باشد ازینسان جزا لتش",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352308,
+            "poemId": 80333,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "التش",
+            "plainText": "ای سفله بس که گفته تو خنده آورد\r\nخوانند مردمان پی دفع ملالتش\r\nگفتی بود جزالت شعرم چنانکه آب\r\nخواهد فرو رود به زمین از خجالتش\r\nآری به هر که شعر بری لت بود جزاش\r\nکو شعر کس که باشد ازینسان جزا لتش",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای سفله بس که گفته تو خنده آورد</p></div>\r\n<div class=\"m2\"><p>خوانند مردمان پی دفع ملالتش</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گفتی بود جزالت شعرم چنانکه آب</p></div>\r\n<div class=\"m2\"><p>خواهد فرو رود به زمین از خجالتش</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>آری به هر که شعر بری لت بود جزاش</p></div>\r\n<div class=\"m2\"><p>کو شعر کس که باشد ازینسان جزا لتش</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

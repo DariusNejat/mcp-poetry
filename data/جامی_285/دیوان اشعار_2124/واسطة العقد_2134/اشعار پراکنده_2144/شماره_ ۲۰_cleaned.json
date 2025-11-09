@@ -1,0 +1,67 @@
+{
+    "verses": [
+        {
+            "id": 3002326,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از نقش شفا بسم دلا وصل حبیب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در این بیت شاعر به این موضوع اشاره می‌کند که عشق و وصل به معشوق، مانند دارویی شفا بخش است و کسی که آن را تجربه کرده، دیگر نیازی به درمان‌های موقتی و ناقص ندارد. بنابراین، او به تداوم و اصل این احساس تاکید می‌کند و از درمان‌های ناقص و موقتی که نمی‌توانند عمق احساس را درک کنند، پرهیز می‌کند."
+        },
+        {
+            "id": 3002325,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حاشا که خرم به نسیه درمان طبیب",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352960,
+            "poemId": 80878,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "بیب",
+            "plainText": "از نقش شفا بسم دلا وصل حبیب\r\nحاشا که خرم به نسیه درمان طبیب",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از نقش شفا بسم دلا وصل حبیب</p></div>\r\n<div class=\"m2\"><p>حاشا که خرم به نسیه درمان طبیب</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3003369,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شخصی زشت رویی را دید که از گناهان استغفار می کرد و نجات از آتش دوزخ می طلبید گفت: ای دوست بدین روی چرا بر دوزخ بخیلی می کنی و آن را از آتش دریغ می داری؟",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شخصی به فردی با ظاهری ناپسند برخورد کرد که از گناهان خود توبه می‌کرد و درخواست نجات از آتش جهنم داشت. او به شوخی گفت: ای دوست، با این چهره چرا می‌خواهی خود را از آتش جهنم نجات دهی و در واقع آن را از آتش محروم می‌کنی؟"
+        },
+        {
+            "id": 3003361,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون نبینی تو روی خود زان رو",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر تو به چهره‌ی خود توجه نکنی، دیدن چهره‌ی کسان دیگر برایت خوشایند نخواهد بود."
+        },
+        {
+            "id": 3003362,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر کسان ناخوش است نی بر تو",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003363,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر بدین رو در آتشت فکنند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر به خاطر این وضعیت تو را در آتش بیندازند، این آتش است که متأسف است، نه تو."
+        },
+        {
+            "id": 3003364,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حیف بر آتش است نی بر تو",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364132,
+            "poemId": 83789,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "شاستنیبرتو",
+            "plainText": "چون نبینی تو روی خود زان رو\r\nبر کسان ناخوش است نی بر تو\r\nگر بدین رو در آتشت فکنند\r\nحیف بر آتش است نی بر تو",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چون نبینی تو روی خود زان رو</p></div>\r\n<div class=\"m2\"><p>بر کسان ناخوش است نی بر تو</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر بدین رو در آتشت فکنند</p></div>\r\n<div class=\"m2\"><p>حیف بر آتش است نی بر تو</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

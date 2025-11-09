@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987506,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از پنجه پنج و ششدر شش بدرآی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از میان سختی‌ها و چالش‌های زندگی خارج شو و به سوی آزادی و آرامش برو، تا بتوانی از کشمکش‌های دنیا و مشکلات آن رهایی یابی."
+        },
+        {
+            "id": 2987505,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز کشمکش سپهر سرکش بدرآی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987504,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهی که چشی ذوق خوشی های عدم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر می‌خواهی طعم خوشی‌های زندگی را بچشی، باید از ناخوشی‌های وجود خود فاصله بگیری."
+        },
+        {
+            "id": 2987503,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از ناخوشی وجود خود خوش بدرآی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351657,
+            "poemId": 79744,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "شبدرای",
+            "plainText": "از پنجه پنج و ششدر شش بدرآی\r\nوز کشمکش سپهر سرکش بدرآی\r\nخواهی که چشی ذوق خوشی های عدم\r\nاز ناخوشی وجود خود خوش بدرآی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از پنجه پنج و ششدر شش بدرآی</p></div>\r\n<div class=\"m2\"><p>وز کشمکش سپهر سرکش بدرآی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>خواهی که چشی ذوق خوشی های عدم</p></div>\r\n<div class=\"m2\"><p>از ناخوشی وجود خود خوش بدرآی</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

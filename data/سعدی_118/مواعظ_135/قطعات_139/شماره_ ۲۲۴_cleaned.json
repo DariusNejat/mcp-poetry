@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2259294,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو بندگان کمر بسته شرط خدمت را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که بندگان با اراده و جدیت در خدمتگزاری آمده‌اند، این درست است که به خاطر خطاهای کوچک‌تر آن‌ها را مورد سرزنش قرار ندهی و آنان را در تنگنا قرار ندهی."
+        },
+        {
+            "id": 2259293,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روا بود که به کمترگناه بند کنی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259278,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تو نیز بنده‌ای آخر ستیز نتوان برد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تو هم در نهایت بنده‌ای و نمی‌توانی با خواسته‌های خداوند مبارزه کنی، پس چقدر می‌خواهی مقاومت کنی؟"
+        },
+        {
+            "id": 2259279,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خلاف امر خداوندگار چند کنی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143342,
+            "poemId": 28271,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندکنی",
+            "plainText": "چو بندگان کمر بسته شرط خدمت را\r\nروا بود که به کمترگناه بند کنی\r\nتو نیز بنده ای آخر ستیز نتوان برد\r\nخلاف امر خداوندگار چند کنی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چو بندگان کمر بسته شرط خدمت را</p></div>\r\n<div class=\"m2\"><p>روا بود که به کمترگناه بند کنی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>تو نیز بنده‌ای آخر ستیز نتوان برد</p></div>\r\n<div class=\"m2\"><p>خلاف امر خداوندگار چند کنی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

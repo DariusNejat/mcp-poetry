@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 1941904,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "* آن‌کس که زمین و چرخِ اَفلاک نهاد،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آن‌کس که زمین و آسمان را خلق کرد، درد و رنج بسیاری را بر دل کسانی که غمگین هستند، وارد کرد."
+        },
+        {
+            "id": 1941903,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بس داغ که او بر دلِ غمناک نهاد؛",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1941902,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بسیار لبِ چو لعل و زُلفینِ چو مشک",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بسیاری از زیبایی‌ها و جذابیت‌ها در دنیای واقعی و طبیعی وجود دارند که به شکل‌های مختلف دیده می‌شوند؛ مانند لب‌های زیبا و موی سیاه و خوشبو. این زیبایی‌ها همچون نغمه‌ای در دل زمین و خاک به گوش می‌رسند."
+        },
+        {
+            "id": 1941901,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در طَبلِ زمین و حُقّهِٔ خاک نهاد!",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 11700,
+            "authorName": "اردشیر",
+            "authorUrl": "",
+            "commentDate": "2016-09-12T23:34:53",
+            "htmlComment": "<p>تریاک بسیار گران و با ارزش است صرفنظر از مخدر بودن آن در داروینی و درمان دردها از گذشته های دور استفاده میشده است و گرانبها بوده است <br />در آخر رباعی استاد زمین را به حقه وافور تشبیه کرده حقه وافور تریاک را که بسیار گرانبها است به تفاله ای در دل خود تبدیل میکند <br />زمین هم إنسان را در بطن خود به خاک تبدیل می کند<br />انسانی که خانواده آش او را با ارزش ترین گوهر خود می دانند <br />با رفتن إنسان به دل خاک غم بر دل بازماندگان می ماند</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 280852,
+            "poemId": 50279,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اکنهاد",
+            "plainText": "آن کس که زمین و چرخ افلاک نهاد\r\nبس داغ که او بر دل غمناک نهاد\r\nبسیار لب چو لعل و زلفین چو مشک\r\nدر طبل زمین و حقه خاک نهاد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>* آن‌کس که زمین و چرخِ اَفلاک نهاد،</p></div>\r\n<div class=\"m2\"><p>بس داغ که او بر دلِ غمناک نهاد؛</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بسیار لبِ چو لعل و زُلفینِ چو مشک</p></div>\r\n<div class=\"m2\"><p>در طَبلِ زمین و حُقّهِٔ خاک نهاد!</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 309266,
+                    "poemId": 50279,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh57",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۵۷",
+                    "htmlExcerpt": "<p>آن‌کس که زمین و چرخ و افلاک نهاد</p>\r\n<p>بس داغ که او بر دل غمناک نهاد</p>\r\n<p>بسیار لب چو لعل و زلفین چو مشک</p>\r\n<p>در طبل زمین و حقهٔ خاک نهاد</p>",
+                    "targetPoemId": 1175,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

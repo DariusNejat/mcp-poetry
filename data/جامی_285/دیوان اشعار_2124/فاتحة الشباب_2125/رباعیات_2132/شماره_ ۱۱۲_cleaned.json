@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2987695,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یا من ملکوت کل شی ء بیده",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: ای کسی که سلطنت همه چیز در دست توست، خوشا به حال آنکه تو را برای فردا ذخیره کند."
+        },
+        {
+            "id": 2987711,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "طوبی لمن ارتضاک ذخرا لغده",
+            "languageId": 2,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987710,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "این بس که دلم جز تو نخواهد کامی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل من فقط تو را می‌طلبد؛ تو هر چه می‌خواهی، به من بده یا نده."
+        },
+        {
+            "id": 2987709,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تو خواه بده کام دلم خواه مده",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351644,
+            "poemId": 79731,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ده",
+            "plainText": "یا من ملکوت کل شی ء بیده\r\nطوبی لمن ارتضاک ذخرا لغده\r\nاین بس که دلم جز تو نخواهد کامی\r\nتو خواه بده کام دلم خواه مده",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یا من ملکوت کل شی ء بیده</p></div>\r\n<div class=\"m2\"><p>طوبی لمن ارتضاک ذخرا لغده</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>این بس که دلم جز تو نخواهد کامی</p></div>\r\n<div class=\"m2\"><p>تو خواه بده کام دلم خواه مده</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 75148187,
+                    "poemId": 79731,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 137,
+                    "relationOrder": 1,
+                    "poetName": "جهان ملک خاتون",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jahan.gif",
+                    "fullUrl": "/jahan/divan/robaee/sh294",
+                    "fullTitle": "جهان ملک خاتون » دیوان اشعار » رباعیات » شمارهٔ ۲۹۴",
+                    "htmlExcerpt": "<p>دستارچه از غم جهان آسوده</p>\r\n<p>گه بر لب جانبخش تو گه بردیده</p>\r\n<p>بیچاره کسی که در فراق رخ تو</p>\r\n<p>خون جگر از دیده جان پالوده</p>",
+                    "targetPoemId": 114167,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 75148188,
+                    "poemId": 79731,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 93,
+                    "relationOrder": 2,
+                    "poetName": "رضاقلی خان هدایت",
+                    "poetImageUrl": "/api/ganjoor/poet/image/rhedayat.gif",
+                    "fullUrl": "/rhedayat/riazolarefin/rowze2/sh3#bn23",
+                    "fullTitle": "رضاقلی خان هدایت » تذکرهٔ ریاض العارفین » روضهٔ دوم در ذکر فضلا و محقّقین حکما » بخش ۳ - افضل کاشی نَوَّر اللّه مَرقده",
+                    "htmlExcerpt": "<p>ای در لبِ بحر و تشنه در خواب شده</p>\r\n<p>ای بر سر گنج و وز گدایی مرده</p>",
+                    "targetPoemId": 88286,
+                    "targetSectionIndex": 16,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

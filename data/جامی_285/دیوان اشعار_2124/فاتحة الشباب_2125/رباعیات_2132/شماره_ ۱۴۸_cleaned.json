@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987530,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سرخی ز لب لعل به سنگ آوردن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این جمله به زیبایی و جذابیت ظاهری اشاره دارد. در آن گفته شده که سرخی لب مثل لعل (جواهری قرمزرنگ) است و می‌توان با سنگی سخت، آن را به دست آورد. همچنین از گل و گیاه بویی خوش و رنگ دلپذیر برمی‌آید. به طور کلی، این عبارت به زیبایی‌های طبیعی و توانایی ایجاد جذابیت اشاره می‌کند."
+        },
+        {
+            "id": 2987529,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز گل به گیاه بوی و رنگ آوردن",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987528,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مقصود دل از کام نهنگ آوردن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل می‌تواند از عمق درد و رنج، به خواسته‌اش برسد، اما نمی‌تواند تو را به آسانی به دست آورد."
+        },
+        {
+            "id": 2987527,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بتوان، نتوان تو را به چنگ آوردن",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351680,
+            "poemId": 79767,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نگاوردن",
+            "plainText": "سرخی ز لب لعل به سنگ آوردن\r\nوز گل به گیاه بوی و رنگ آوردن\r\nمقصود دل از کام نهنگ آوردن\r\nبتوان نتوان تو را به چنگ آوردن",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سرخی ز لب لعل به سنگ آوردن</p></div>\r\n<div class=\"m2\"><p>وز گل به گیاه بوی و رنگ آوردن</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>مقصود دل از کام نهنگ آوردن</p></div>\r\n<div class=\"m2\"><p>بتوان، نتوان تو را به چنگ آوردن</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488322,
+                    "poemId": 79767,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh529",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۵۲۹",
+                    "htmlExcerpt": "<p>از باده بروی شیخ رنگ آوردن</p>\r\n<p>اسلام ز جانب فرنگ آوردن</p>\r\n<p>ناقوس به کعبه در درنگ آوردن</p>\r\n<p>بتوان نتوان ترا بچنگ آوردن</p>",
+                    "targetPoemId": 21037,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

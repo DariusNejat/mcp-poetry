@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987526,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دل از روش مؤمن و ترسا برکن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل را از روش مؤمن و ترسا جدا کن و به مراسم مغان بپرداز، چون باید نماد خود را بشکنی."
+        },
+        {
+            "id": 2987525,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زنار مغان ببر چلیپا بشکن",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987524,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خود را به سر کوی مه ما افکن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خودت را در کوچه‌های عشق ما رها کن، تا بتوانی چهره‌ی دل‌انگیزش را مشاهده کنی."
+        },
+        {
+            "id": 2987523,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "می بین رخ جانفزاش مهما امکن",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351681,
+            "poemId": 79768,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "کن",
+            "plainText": "دل از روش مؤمن و ترسا برکن\r\nزنار مغان ببر چلیپا بشکن\r\nخود را به سر کوی مه ما افکن\r\nمی بین رخ جانفزاش مهما امکن",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دل از روش مؤمن و ترسا برکن</p></div>\r\n<div class=\"m2\"><p>زنار مغان ببر چلیپا بشکن</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>خود را به سر کوی مه ما افکن</p></div>\r\n<div class=\"m2\"><p>می بین رخ جانفزاش مهما امکن</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 51936904,
+                    "poemId": 79768,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 122,
+                    "relationOrder": 1,
+                    "poetName": "اهلی شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ahli.gif",
+                    "fullUrl": "/ahli/divan/masnoo/gh1/sh2#bn146",
+                    "fullTitle": "اهلی شیرازی » دیوان اشعار » قصاید مصنوع » قصیدهٔ اول بنام امیر علیشیر » بخش ۲",
+                    "htmlExcerpt": "<p>مست نظریست نیک بین عیب مکن</p>\r\n<p>تلخی منما شیشه عیشش مشکن</p>",
+                    "targetPoemId": 105519,
+                    "targetSectionIndex": 22,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

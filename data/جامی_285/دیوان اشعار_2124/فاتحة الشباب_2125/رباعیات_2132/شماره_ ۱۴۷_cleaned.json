@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987534,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر مسند ناز خفته ای با دگران",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تو بر تخت ناز خوابیده‌ای و با دیگران، گنجینه‌ای از رازها را به اشتراک گذاشته‌ای."
+        },
+        {
+            "id": 2987533,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صد گوهر راز سفته ای با دگران",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987532,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با من سخن ار نگویی این بس که رسد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر با من صحبت نکنی، همین برای من کافی است که آنچه را به دیگران می‌گویی، در گوشم می‌رسد."
+        },
+        {
+            "id": 2987531,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در گوش من آنچه گفته ای با دگران",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351679,
+            "poemId": 79766,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فتهایبادگران",
+            "plainText": "بر مسند ناز خفته ای با دگران\r\nصد گوهر راز سفته ای با دگران\r\nبا من سخن ار نگویی این بس که رسد\r\nدر گوش من آنچه گفته ای با دگران",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بر مسند ناز خفته ای با دگران</p></div>\r\n<div class=\"m2\"><p>صد گوهر راز سفته ای با دگران</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>با من سخن ار نگویی این بس که رسد</p></div>\r\n<div class=\"m2\"><p>در گوش من آنچه گفته ای با دگران</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

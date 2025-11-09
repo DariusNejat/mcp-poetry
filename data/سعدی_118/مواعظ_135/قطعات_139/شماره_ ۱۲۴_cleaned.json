@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2259528,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صانع نقشبند بی مانند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خالق بی‌نظیری که تمام آثارش زیبا و دل‌نشین است."
+        },
+        {
+            "id": 2259529,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که همه نقش او نکو آید",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259530,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رزق طایر نهاده در پر و بال",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خداوند روزی پرنده را در بال و پرش قرار داده تا وقتی به دنبال غذا می‌رود، آن را بیابد."
+        },
+        {
+            "id": 2259531,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا بهر طعمه‌ای فرو آید",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259532,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روزی عنکبوت مسکین را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: روزی عنکبوت بیچاره با پر به ملاقات او می‌آید."
+        },
+        {
+            "id": 2259533,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پر دهد تا به نزد او آید",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143243,
+            "poemId": 28171,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "واید",
+            "plainText": "صانع نقشبند بی مانند\r\nکه همه نقش او نکو آید\r\nرزق طایر نهاده در پر و بال\r\nتا بهر طعمه ای فرو آید\r\nروزی عنکبوت مسکین را\r\nپر دهد تا به نزد او آید",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>صانع نقشبند بی مانند</p></div>\r\n<div class=\"m2\"><p>که همه نقش او نکو آید</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>رزق طایر نهاده در پر و بال</p></div>\r\n<div class=\"m2\"><p>تا بهر طعمه‌ای فرو آید</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>روزی عنکبوت مسکین را</p></div>\r\n<div class=\"m2\"><p>پر دهد تا به نزد او آید</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

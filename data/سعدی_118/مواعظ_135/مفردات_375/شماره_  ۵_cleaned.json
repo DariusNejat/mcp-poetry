@@ -1,0 +1,67 @@
+{
+    "verses": [
+        {
+            "id": 2260165,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دولت جاوید به طاعت درست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خوشبختی پایدار و واقعی در پی اطاعت و انجام کارهای درست به دست می‌آید، مانند مسافری که با داشتن امکانات و منابع کافی، به مقصد می‌رسد."
+        },
+        {
+            "id": 2260172,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سود مسافر به بضاعت درست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146767,
+            "poemId": 31549,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 19,
+            "ganjoorMetre": {
+                "id": 19,
+                "urlSlug": null,
+                "rhythm": "مفتعلن مفتعلن فاعلن (سریع مطوی مکشوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 19766
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اعتدرست",
+            "plainText": "دولت جاوید به طاعت درست\r\nسود مسافر به بضاعت درست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دولت جاوید به طاعت درست</p></div>\r\n<div class=\"m2\"><p>سود مسافر به بضاعت درست</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987573,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شه چون مه چارده شب آمد ز سفر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شاه مانند ماه چهاردهم، پس از بازگشت از سفر، در صبح زود بر فتح هری پیروز شد."
+        },
+        {
+            "id": 2987572,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر فتح هری یافت دم صبح ظفر",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987571,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وین طرفه که سال و ماه این فتح شود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این جالب است که آینده‌ای که قرار است در آن فتحی بزرگ به وقوع بپیوندد، به روشنی می‌رسد. اگر به دقت نگاه کنی، متوجه می‌شوی که این اتفاق از زمانی شروع می‌شود که به ماه صفر اشاره می‌شود."
+        },
+        {
+            "id": 2987570,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روشن چو تأمل کنی از شهر صفر",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351669,
+            "poemId": 79756,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فر",
+            "plainText": "شه چون مه چارده شب آمد ز سفر\r\nبر فتح هری یافت دم صبح ظفر\r\nوین طرفه که سال و ماه این فتح شود\r\nروشن چو تأمل کنی از شهر صفر",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>شه چون مه چارده شب آمد ز سفر</p></div>\r\n<div class=\"m2\"><p>بر فتح هری یافت دم صبح ظفر</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>وین طرفه که سال و ماه این فتح شود</p></div>\r\n<div class=\"m2\"><p>روشن چو تأمل کنی از شهر صفر</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,136 @@
+{
+    "verses": [
+        {
+            "id": 1942250,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر چهرهٔ گُل نسیمِ نوروز خوش است،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نسیم بهاری بر چهره گل‌ها شاداب و دلپذیر است و در باغ، زندگی و زیبایی با شکوفه‌ها دل انسان را شاد می‌کند."
+        },
+        {
+            "id": 1942249,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در صَحنِ چمن رویِ دل‌افروز خوش است،",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942248,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از دی که گذشت هرچه گویی خوش نیست؛",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از زمانی که گذشته هر چه بگویی دلنشین نیست؛ پس خوش باش و به گذشته اشاره نکن، چون امروز روز خوبی است."
+        },
+        {
+            "id": 1942247,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خوش باش و ز دی مگو، که امروز خوش است.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 304,
+            "poemId": 50375,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » دم را دریابیم   [۱۴۳-۱۰۸] » رباعی ۱۲۰",
+            "poemFullUrl": "/khayyam/tarane/tkh8/sh13",
+            "audioTitle": "رباعی ۱۱۹",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "974153bc-c84c-4e14-aec1-bddb2a9c3994",
+            "mp3FileCheckSum": "c0e10af69e298092bbb9b78a9326aa82",
+            "mp3SizeInBytes": 183942,
+            "publishDate": "2016-08-12T00:00:00",
+            "fileLastUpdated": "2016-08-12T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50375.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/304",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 280948,
+            "poemId": 50375,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "روزخوشاست",
+            "plainText": "بر چهره گل نسیم نوروز خوش است\r\nدر صحن چمن روی دل افروز خوش است\r\nاز دی که گذشت هرچه گویی خوش نیست\r\nخوش باش و ز دی مگو که امروز خوش است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بر چهرهٔ گُل نسیمِ نوروز خوش است،</p></div>\r\n<div class=\"m2\"><p>در صَحنِ چمن رویِ دل‌افروز خوش است،</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از دی که گذشت هرچه گویی خوش نیست؛</p></div>\r\n<div class=\"m2\"><p>خوش باش و ز دی مگو، که امروز خوش است.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 310597,
+                    "poemId": 50375,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh19",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۱۹",
+                    "htmlExcerpt": "<p>بر چهرۀ گل نسیم نوروز خوش است</p>\r\n<p>در صحن چمن روی دل‌افروز خوش است</p>\r\n<p>از دی که گذشت هر چه گویی خوش نیست</p>\r\n<p>خوش باش و ز دی مگو که امروز خوش است</p>",
+                    "targetPoemId": 1137,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": true
+}

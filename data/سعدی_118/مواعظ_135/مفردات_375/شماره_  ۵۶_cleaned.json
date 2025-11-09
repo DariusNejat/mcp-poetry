@@ -1,0 +1,100 @@
+{
+    "verses": [
+        {
+            "id": 2260103,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خفتی و به خفتنت پراکنده شدیم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ما در خواب و غفلت بودیم و وقتی تو بیدار شدی، ما هم به زندگی و نشاط برگشتیم."
+        },
+        {
+            "id": 2260122,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "برخاستی و به دیدنت زنده شدیم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146818,
+            "poemId": 31600,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندهشدیم",
+            "plainText": "خفتی و به خفتنت پراکنده شدیم\r\nبرخاستی و به دیدنت زنده شدیم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خفتی و به خفتنت پراکنده شدیم</p></div>\r\n<div class=\"m2\"><p>برخاستی و به دیدنت زنده شدیم</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 7791059,
+                    "poemId": 31600,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 5,
+                    "relationOrder": 1,
+                    "poetName": "مولانا",
+                    "poetImageUrl": "/api/ganjoor/poet/image/moulavi.gif",
+                    "fullUrl": "/moulavi/shams/robaeesh/sh1195",
+                    "fullTitle": "مولانا » دیوان شمس » رباعیات » رباعی شمارهٔ ۱۱۹۵",
+                    "htmlExcerpt": "<p>تا زلف ترا به جان و دل بنده شدیم</p>\r\n<p>چون زلف بس جمع و پراکنده شدیم</p>\r\n<p>ارواح ترا سجده‌کنان میگویند</p>\r\n<p>چون پیش تو مردیم همه زنده شدیم</p>",
+                    "targetPoemId": 30653,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 7791060,
+                    "poemId": 31600,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 7,
+                    "relationOrder": 2,
+                    "poetName": "سعدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saadi.gif",
+                    "fullUrl": "/saadi/divan/molhaghat/sh29",
+                    "fullTitle": "سعدی » دیوان اشعار » ملحقات و مفردات » شمارهٔ ۲۹",
+                    "htmlExcerpt": "<p>خفتی و به خفتنت پراکنده شدیم</p>\r\n<p>برخاستی و به دیدنت زنده شدیم</p>",
+                    "targetPoemId": 125555,
+                    "targetSectionIndex": 12,
+                    "poetMorePoemsLikeThisCount": 1
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

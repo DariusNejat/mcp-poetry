@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3002000,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای خواجه به کوی اهل دل منزل کن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای دوست، در محله‌ی افرادی که دل‌های پاک و صاف دارند زندگی کن و در کنار آنها از دل و احساسات خوب بهره‌مند شو."
+        },
+        {
+            "id": 3001984,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در پهلوی اهل دل دلی حاصل کن",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001985,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهی بینی جمال معشوق ازل",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر می‌خواهی زیبایی معشوق جاودانه را ببینی، باید به دل خود نگاهی بیندازی و درون آن را جستجو کنی."
+        },
+        {
+            "id": 3001986,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آیینه تو دل است رو در دل کن",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352878,
+            "poemId": 80796,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لکن",
+            "plainText": "ای خواجه به کوی اهل دل منزل کن\r\nدر پهلوی اهل دل دلی حاصل کن\r\nخواهی بینی جمال معشوق ازل\r\nآیینه تو دل است رو در دل کن",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای خواجه به کوی اهل دل منزل کن</p></div>\r\n<div class=\"m2\"><p>در پهلوی اهل دل دلی حاصل کن</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>خواهی بینی جمال معشوق ازل</p></div>\r\n<div class=\"m2\"><p>آیینه تو دل است رو در دل کن</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 2304770,
+                    "poemId": 80796,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 30,
+                    "relationOrder": 1,
+                    "poetName": "شیخ بهایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/bahaee.gif",
+                    "fullUrl": "/bahaee/kashkool/d1b3/sh5",
+                    "fullTitle": "شیخ بهایی » کشکول » دفتر اول - قسمت سوم » بخش سوم",
+                    "htmlExcerpt": "<p>ای خواجه به کوی اهل دل منزل کن</p>\r\n<p>وز پهلوی اهل دل دلی حاصل کن</p>\r\n<p>خواهی بینی جمال معشوق ازل</p>\r\n<p>آئینه ی تو دل است، رو در دل کن</p>",
+                    "targetPoemId": 80930,
+                    "targetSectionIndex": 4,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

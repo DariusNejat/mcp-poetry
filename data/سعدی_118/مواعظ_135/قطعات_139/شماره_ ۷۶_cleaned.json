@@ -1,0 +1,139 @@
+{
+    "verses": [
+        {
+            "id": 2258496,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دوستان سخت پیمان را ز دشمن باک نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دوستان به یکدیگر وفادارند و از دشمنان ترسی ندارند. شرط واقعی دوستiness این است که هرگز ارتباط و دوستی‌اش را قطع نکند."
+        },
+        {
+            "id": 2258497,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شرط یار آنست کز پیوند یارش نگسلد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258498,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صد هزاران خَیط یکتو را نباشد قوّتی",
+            "languageId": null,
+            "coupletSummary": "خیط یک‌تو‌: یعنی ریسمان تک.     خیط‌: ریسمان‌.  یک‌تو‌: تک‌‌، یگانه‌، تنها‌."
+        },
+        {
+            "id": 2258499,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون به هم برتافتی اسفندیارش نگسلد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 73104,
+            "authorName": "احمد",
+            "authorUrl": "",
+            "commentDate": "2018-11-03T23:20:02",
+            "htmlComment": "<p>خیط یعنی چی؟؟</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 73105,
+            "authorName": "محسن.۲",
+            "authorUrl": "",
+            "commentDate": "2018-11-04T00:02:44",
+            "htmlComment": "<p>خیط = رشته ی باریک نخ یا ریسمان است<br />خیّاط از همین لغت گرفته شده ، انکه با نخ سروکار دارد و می دوزد</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 73107,
+            "authorName": "محسن.۲",
+            "authorUrl": "",
+            "commentDate": "2018-11-04T00:17:34",
+            "htmlComment": "<p>فارسی خیاط ” درزی یا دوزنده “</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143195,
+            "poemId": 28123,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندیارشنگسلد",
+            "plainText": "دوستان سخت پیمان را ز دشمن باک نیست\r\nشرط یار آنست کز پیوند یارش نگسلد\r\nصد هزاران خیط یکتو را نباشد قوتی\r\nچون به هم برتافتی اسفندیارش نگسلد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دوستان سخت پیمان را ز دشمن باک نیست</p></div>\r\n<div class=\"m2\"><p>شرط یار آنست کز پیوند یارش نگسلد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>صد هزاران خَیط یکتو را نباشد قوّتی</p></div>\r\n<div class=\"m2\"><p>چون به هم برتافتی اسفندیارش نگسلد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985618,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "غلامِ خامهٔ آن کاتبم که شعرِ مرا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من بندهٔ قلم آن نویسنده‌ام که شعر مرا همان‌طور که هست نوشت و هر چیزی که خواست ننوشت."
+        },
+        {
+            "id": 2985617,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چنان که بود رقم زد نه هرچه خواست نوشت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985616,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگرچه شعر فروغ از دروغ می‌گیرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شعر فروغ اگرچه دارای دروغ‌هایی است، اما او واقعیت‌ها را به طور صادقانه بیان می‌کند و هر آنچه در دلش بوده را به زیبایی و صداقت نوشته است."
+        },
+        {
+            "id": 2985627,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دروغ و راست در او هرچه بود راست نوشت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351264,
+            "poemId": 79554,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "استنوشت",
+            "plainText": "غلام خامه آن کاتبم که شعر مرا\r\nچنان که بود رقم زد نه هرچه خواست نوشت\r\nاگرچه شعر فروغ از دروغ می گیرد\r\nدروغ و راست در او هرچه بود راست نوشت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>غلامِ خامهٔ آن کاتبم که شعرِ مرا</p></div>\r\n<div class=\"m2\"><p>چنان که بود رقم زد نه هرچه خواست نوشت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اگرچه شعر فروغ از دروغ می‌گیرد</p></div>\r\n<div class=\"m2\"><p>دروغ و راست در او هرچه بود راست نوشت</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

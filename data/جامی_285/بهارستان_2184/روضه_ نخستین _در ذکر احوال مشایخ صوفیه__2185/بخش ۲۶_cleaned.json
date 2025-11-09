@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3002632,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سمنون المحب - قدس سره - گفته است: بنده را محبت خداوند صافی شود تا زشتی بر همه عالم نیفکند.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سمنون المحب - قدس سره - بیان کرده است که باید عشق به خداوند در دل من خالص شود تا هیچ زشتی بر جهان سایه نیندازد."
+        },
+        {
+            "id": 3002619,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر کند جای به دل عشق جمال ازلت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر دل عاشق زیبایی جاودان عشق شود، دیگر به بهشت و حوریان امید نداشته باش."
+        },
+        {
+            "id": 3002604,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چشم امید به حوران بهشتی ننهی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002603,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کی مسلم شودت عشق جمال ازلی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تا وقتی که عشق به زیبایی ابدی در وجود تو ریشه نکند، نمی‌توانی از زشتی‌های جهان نگریانی داشته باشی."
+        },
+        {
+            "id": 3002602,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا بر آفاق همه تهمت زشتی ننهی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 29831,
+            "poemId": 83698,
+            "poemFullTitle": "جامی » بهارستان » روضهٔ نخستین (در ذکر احوال مشایخ صوفیه) » بخش ۲۶",
+            "poemFullUrl": "/jami/baharestan/rowze1/sh26",
+            "audioTitle": "بخش ۲۶",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "1c2213bc-ecec-4b02-8a45-4ee6f47bfd48",
+            "mp3FileCheckSum": "875f0c3e0d60bcf477b48939cdb815e9",
+            "mp3SizeInBytes": 1119023,
+            "publishDate": "2025-01-01T05:11:50.532",
+            "fileLastUpdated": "2025-01-01T05:11:41.4633346",
+            "mp3Url": "https://i.ganjoor.net/ak/83698-fz-1154789488.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/29831",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 363960,
+            "poemId": 83698,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "شتیننهی",
+            "plainText": "گر کند جای به دل عشق جمال ازلت\r\nچشم امید به حوران بهشتی ننهی\r\nکی مسلم شودت عشق جمال ازلی\r\nتا بر آفاق همه تهمت زشتی ننهی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گر کند جای به دل عشق جمال ازلت</p></div>\r\n<div class=\"m2\"><p>چشم امید به حوران بهشتی ننهی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کی مسلم شودت عشق جمال ازلی</p></div>\r\n<div class=\"m2\"><p>تا بر آفاق همه تهمت زشتی ننهی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

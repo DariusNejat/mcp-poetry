@@ -1,0 +1,158 @@
+{
+    "verses": [
+        {
+            "id": 2259066,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صاحب کمال را چه غم از نقص مال و جاه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: انسان کامل و بافضیلت، چه نگران کمبود ثروت و مقام باشد، زیرا او مانند ماهی است که در چهره‌اش هیچ نشانه‌ای از رنگ‌های ناپسند و عیب دیده نمی‌شود."
+        },
+        {
+            "id": 2259067,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون ماه پیکری که برو سرخ و زرد نیست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259068,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مردی که هیچ جامه ندارد به اتفاق",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مردی که هیچ لباسی ندارد، به همراه دیگران و در جمع بهتر از لباسی است که در آن هیچ مردی وجود ندارد."
+        },
+        {
+            "id": 2259069,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بهتر ز جامه‌ای که درو هیچ مرد نیست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 8783,
+            "authorName": "سیاوش",
+            "authorUrl": "",
+            "commentDate": "2015-06-19T04:42:53",
+            "htmlComment": "<p>مردی که هیچ جامه ندارد به اتفاق<br />بهتر ز جامه‌ای که درو هیچ مرد نیست</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143156,
+            "poemId": 28084,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ردنیست",
+            "plainText": "صاحب کمال را چه غم از نقص مال و جاه\r\nچون ماه پیکری که برو سرخ و زرد نیست\r\nمردی که هیچ جامه ندارد به اتفاق\r\nبهتر ز جامه ای که درو هیچ مرد نیست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>صاحب کمال را چه غم از نقص مال و جاه</p></div>\r\n<div class=\"m2\"><p>چون ماه پیکری که برو سرخ و زرد نیست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>مردی که هیچ جامه ندارد به اتفاق</p></div>\r\n<div class=\"m2\"><p>بهتر ز جامه‌ای که درو هیچ مرد نیست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31510193,
+                    "poemId": 28084,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/divans/ghazal-sanaee/sh60",
+                    "fullTitle": "سنایی » دیوان اشعار » غزلیات » شمارهٔ  ۶۰",
+                    "htmlExcerpt": "<p>چون درد عاشقی به جهان هیچ درد نیست</p>\r\n<p>تا درد عاشقی نچشد مرد مرد نیست</p>\r\n<p>آغاز عشق یک نظرش با حلاوتست</p>\r\n<p>انجام عشق جز غم و جز آه سرد نیست</p>\r\n<p>عشق آتشی ست در دل و آبی ست در دو چشم</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 12164,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31510194,
+                    "poemId": 28084,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 29,
+                    "relationOrder": 2,
+                    "poetName": "محتشم کاشانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/mohtasham.gif",
+                    "fullUrl": "/mohtasham/divan-moh/ghazal-moh/sh108",
+                    "fullTitle": "محتشم کاشانی » دیوان اشعار » غزلیات » غزل شمارهٔ ۱۰۸",
+                    "htmlExcerpt": "<p>هرکس نکرد ترک سر از اهل درد نیست</p>\r\n<p>در پای دوست هر که نشد کشتهٔ مرد نیست</p>\r\n<p>ناصح مور ز مهر و غم درد ما مخور</p>\r\n<p>ما عاشقیم و در خور ما غیر درد نیست</p>\r\n<p>می‌ریزم از دو دیده به یاد تو اشک گرم</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 21851,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31510195,
+                    "poemId": 28084,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 178,
+                    "relationOrder": 3,
+                    "poetName": "جیحون یزدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jeyhoon.gif",
+                    "fullUrl": "/jeyhoon/divan/mosammat/sh23",
+                    "fullTitle": "جیحون یزدی » دیوان اشعار » مسمطات » شمارهٔ ۲۳ - در تهنیت عیدنوروز و منقبت اسدالله الغالب علی بن ابیطالب علیه السلام گوید",
+                    "htmlExcerpt": "<p>ترا درگه نبرد غم از گرم و سرد نیست</p>\r\n<p>ولی با تو چرخ را توان نبرد نیست</p>\r\n<p>ز انبوه لشکرت مراندیشه گرد نیست</p>\r\n<p>جهان جمله دیده ام تنی چون تو مرد نیست</p>",
+                    "targetPoemId": 133631,
+                    "targetSectionIndex": 26,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3002550,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خدای تعالی با رسول خود - صلی الله علیه و سلم - خطاب می کند که «و کلا نقص علیک من انباء الرسل مانثبت به فؤادک » یعنی می خوانیم بر تو قصه های پیغمبران تا دل تو را ثابت گردانیم بر آنچه هستی در آن.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خداوند متعال به پیامبرش می‌گوید که ما داستان‌های پیامبران را برای تو می‌خوانیم تا قلب تو را در مورد آنچه که هستی، آرام و مطمئن کنیم."
+        },
+        {
+            "id": 3002549,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو صورتی به دلت سازی از ارادت راست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر با ارادت و محبت قلبت را زیبا کنی، به واسطه‌ی دم عارفان، زندگی و حیات واقعی را به دست خواهی آورد."
+        },
+        {
+            "id": 3002548,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز نفخ صور دم عارفان حیاتش ده",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002547,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و گر شود متزلزل دلت ز جنبش طبع",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر قلبت به خاطر تغییرات طبیعت دچار تزلزل شود، با روایت داستان افرادی که دلشان محکم است آن را آرام کن و ثابت نگه‌دار."
+        },
+        {
+            "id": 3002546,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به شرح قصه صاحبدلان ثباتش ده",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 29691,
+            "poemId": 83674,
+            "poemFullTitle": "جامی » بهارستان » روضهٔ نخستین (در ذکر احوال مشایخ صوفیه) » بخش ۲",
+            "poemFullUrl": "/jami/baharestan/rowze1/sh2",
+            "audioTitle": "بخش ۲",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "07c71e15-4fb5-4f65-9245-46da977f19c5",
+            "mp3FileCheckSum": "efe7dfaa476118315ac7c011edc84fbc",
+            "mp3SizeInBytes": 937935,
+            "publishDate": "2024-12-11T22:21:54.446248",
+            "fileLastUpdated": "2024-12-11T22:21:37.9182051",
+            "mp3Url": "https://i.ganjoor.net/ak/83674-fz-1090634865.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/29691",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 363926,
+            "poemId": 83674,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اتشده",
+            "plainText": "چو صورتی به دلت سازی از ارادت راست\r\nز نفخ صور دم عارفان حیاتش ده\r\nو گر شود متزلزل دلت ز جنبش طبع\r\nبه شرح قصه صاحبدلان ثباتش ده",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چو صورتی به دلت سازی از ارادت راست</p></div>\r\n<div class=\"m2\"><p>ز نفخ صور دم عارفان حیاتش ده</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>و گر شود متزلزل دلت ز جنبش طبع</p></div>\r\n<div class=\"m2\"><p>به شرح قصه صاحبدلان ثباتش ده</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

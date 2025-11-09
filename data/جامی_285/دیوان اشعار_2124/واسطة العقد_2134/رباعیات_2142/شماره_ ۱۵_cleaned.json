@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3001944,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای کشته مرا به تیغ لاغ و لابه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای کسی که با شمشیر نازک خود مرا به قتل رساندی، دور از تو مانند ماهی روی تابه سرگردانم."
+        },
+        {
+            "id": 3001935,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دور از تو به سان ماهیم بر تابه",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001929,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "من غرقه به خون بی تو و توبا دگران",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من بدون تو در حالی که در درد و رنج غرق شده‌ام زندگی می‌کنم و در کنار دیگران مانند همسایه، هم‌خواب و هم‌دوش در کنار هم هستیم."
+        },
+        {
+            "id": 3001930,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همخانه و همخوابه و هم گرمابه",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352836,
+            "poemId": 80754,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ابه",
+            "plainText": "ای کشته مرا به تیغ لاغ و لابه\r\nدور از تو به سان ماهیم بر تابه\r\nمن غرقه به خون بی تو و توبا دگران\r\nهمخانه و همخوابه و هم گرمابه",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای کشته مرا به تیغ لاغ و لابه</p></div>\r\n<div class=\"m2\"><p>دور از تو به سان ماهیم بر تابه</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>من غرقه به خون بی تو و توبا دگران</p></div>\r\n<div class=\"m2\"><p>همخانه و همخوابه و هم گرمابه</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 494211,
+                    "poemId": 80754,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 117,
+                    "relationOrder": 1,
+                    "poetName": "اوحدالدین کرمانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhad.gif",
+                    "fullUrl": "/ouhad/robaee/bab6/sh149",
+                    "fullTitle": "اوحدالدین کرمانی » دیوان رباعیات » الباب السادس: فی ما هو جامع لشرایط العشق و المشاهَده و الحسن و الموافقه و ما یلیق بهذا الباب » شمارهٔ ۱۴۹",
+                    "htmlExcerpt": "<p>در صحرا شو که عشق در صحرا به</p>\r\n<p>ناپیدا شو که مرد ناپیدا به</p>\r\n<p>در بوتهٔ نیستی رو و پاک بسوز</p>\r\n<p>عاشق کروکور و لنگ و نابینا به</p>",
+                    "targetPoemId": 98326,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

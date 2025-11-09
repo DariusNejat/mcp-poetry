@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987427,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای سرو سهی که کس به پایت ننشست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای سرو بلند و زیبا، هیچ‌کس به پای تو نرسیده و در سایه قد دل‌انگیز تو نیز کسی نشسته نیست."
+        },
+        {
+            "id": 2987426,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در سایه قد دلربایت ننشست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987406,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در باغ خیال دل بسی تازه نهال",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در باغ فکر و خیال دل، بسیاری از جوانه‌ها و ایده‌های تازه کاشته شده‌اند، اما هیچ‌کدام جای تو را نمی‌گیرد و هیچ‌کدام نمی‌توانند جای تو را پر کنند."
+        },
+        {
+            "id": 2987405,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بنشاند ولی یکی به جایت ننشست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351561,
+            "poemId": 79648,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ایتننشست",
+            "plainText": "ای سرو سهی که کس به پایت ننشست\r\nدر سایه قد دلربایت ننشست\r\nدر باغ خیال دل بسی تازه نهال\r\nبنشاند ولی یکی به جایت ننشست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای سرو سهی که کس به پایت ننشست</p></div>\r\n<div class=\"m2\"><p>در سایه قد دلربایت ننشست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در باغ خیال دل بسی تازه نهال</p></div>\r\n<div class=\"m2\"><p>بنشاند ولی یکی به جایت ننشست</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

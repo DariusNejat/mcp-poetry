@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 3001819,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بی کار دلا به کارفرما نرسی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر دست به کار نشوی و تلاش نکنی، هرگز به مقصود و هدف خود نخواهی رسید. پس برای موفقیت باید تلاش و کوشش داشته باشی."
+        },
+        {
+            "id": 3001820,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اینجا نکنی کار بدانجا نرسی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001821,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کار خود از امروز به فردا مفکن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کارهای خود را به فردا موکول نکن، زیرا ممکن است به آن روز نرسی و فرصت را از دست بدهی."
+        },
+        {
+            "id": 3001822,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ترسم که از امروز به فردا نرسی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352846,
+            "poemId": 80764,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انرسی",
+            "plainText": "بی کار دلا به کارفرما نرسی\r\nاینجا نکنی کار بدانجا نرسی\r\nکار خود از امروز به فردا مفکن\r\nترسم که از امروز به فردا نرسی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بی کار دلا به کارفرما نرسی</p></div>\r\n<div class=\"m2\"><p>اینجا نکنی کار بدانجا نرسی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کار خود از امروز به فردا مفکن</p></div>\r\n<div class=\"m2\"><p>ترسم که از امروز به فردا نرسی</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 494259,
+                    "poemId": 80764,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh161",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۱۶۱",
+                    "htmlExcerpt": "<p>ایدل تو به اسرار معما نرسی</p>\r\n<p>در نکته زیرکان دانا نرسی</p>\r\n<p>اینجا به می لعل بهشتی می ساز</p>\r\n<p>کانجا که بهشت است رسی یا نرسی</p>",
+                    "targetPoemId": 1279,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 1
+                },
+                {
+                    "id": 494260,
+                    "poemId": 80764,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 117,
+                    "relationOrder": 2,
+                    "poetName": "اوحدالدین کرمانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhad.gif",
+                    "fullUrl": "/ouhad/robaee/bab2/sh112",
+                    "fullTitle": "اوحدالدین کرمانی » دیوان رباعیات » الباب الثانی: فی الشرعیّات و ما یتعلق بها » شمارهٔ ۱۱۲ - التوبه",
+                    "htmlExcerpt": "<p>گر تو به سر راه خرد وانرسی</p>\r\n<p>در درد بمیری به مداوا نرسی</p>\r\n<p>هر شب گویی که توبه فردا بکنم</p>\r\n<p>توبه که کند گر تو به فردا نَرسی</p>",
+                    "targetPoemId": 97672,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

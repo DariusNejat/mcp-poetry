@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 3001793,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هیچ دانی کف دهنده چرا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تătoید می‌کنی که چرا کسی که می‌دهد، از کسی که می‌گیرد، ارزش بیشتری دارد؟"
+        },
+        {
+            "id": 3001792,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "برتر است از کف ستاننده",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001764,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن غنا را ز پیش راننده ست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آن کس که دارای نعمت و ثروت است، خود را از دیگران جدا می‌کند و این هماهنگی و زیبایی را که دارد، فقط برای خود می‌داند."
+        },
+        {
+            "id": 3001763,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وین غنا را به خویش خواننده",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352811,
+            "poemId": 80729,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اننده",
+            "plainText": "هیچ دانی کف دهنده چرا\r\nبرتر است از کف ستاننده\r\nآن غنا را ز پیش راننده ست\r\nوین غنا را به خویش خواننده",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هیچ دانی کف دهنده چرا</p></div>\r\n<div class=\"m2\"><p>برتر است از کف ستاننده</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>آن غنا را ز پیش راننده ست</p></div>\r\n<div class=\"m2\"><p>وین غنا را به خویش خواننده</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 493927,
+                    "poemId": 80729,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/tariq/sh24#bn8",
+                    "fullTitle": "سنایی » طریق التحقیق » بخش ۲۴ - افحسبتم انما خلقناکم عبثاً",
+                    "htmlExcerpt": "<p> چیست علم‌؟ از هوارهاننده‌!</p>\r\n<p> صاحبش را به حق رساننده‌</p>",
+                    "targetPoemId": 39345,
+                    "targetSectionIndex": 9,
+                    "poetMorePoemsLikeThisCount": 2
+                },
+                {
+                    "id": 493928,
+                    "poemId": 80729,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 162,
+                    "relationOrder": 2,
+                    "poetName": "حمیدالدین بلخی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/hamid.gif",
+                    "fullUrl": "/hamid/safarname/sh3#bn5",
+                    "fullTitle": "حمیدالدین بلخی » سفرنامهٔ منظوم » حکایت دوم",
+                    "htmlExcerpt": "<p>از چه باشی به من تو ماننده</p>\r\n<p>من بخشنده تو ستاننده</p>",
+                    "targetPoemId": 125444,
+                    "targetSectionIndex": 6,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 493929,
+                    "poemId": 80729,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 19,
+                    "relationOrder": 3,
+                    "poetName": "اوحدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhadi.gif",
+                    "fullUrl": "/ouhadi/jaamejam/sh86#bn21",
+                    "fullTitle": "اوحدی » جام جم » بخش ۸۶ - در سر کلمهٔ شهادت",
+                    "htmlExcerpt": "<p>تا به گفت و به کرد داننده</p>\r\n<p>شودش کرد و گفت ماننده</p>",
+                    "targetPoemId": 18233,
+                    "targetSectionIndex": 22,
+                    "poetMorePoemsLikeThisCount": 1
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,152 @@
+{
+    "verses": [
+        {
+            "id": 1941990,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای چرخِ فلک خرابی از کینهٔ توست،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای گردشِ روزگار، ویرانی‌ها ناشی از کینه توست و ظلم‌افروزی شغل همیشگی تو است."
+        },
+        {
+            "id": 1941991,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بیداد گری پیشهٔ دیرینهٔ توست،",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1941992,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وی خاک اگر سینهٔ تو بشکافند،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر سینه‌ات را بشکافند، گوهرهای قیمتی و ارزنده‌ای از تو پیدا می‌شود."
+        },
+        {
+            "id": 1941993,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بس گوهر قیمتی که در سینهٔ توست.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 220,
+            "poemId": 50294,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » گردش دوران  [۵۶-۳۵] » رباعی ۳۹",
+            "poemFullUrl": "/khayyam/tarane/tkh4/sh5",
+            "audioTitle": "رباعی ۳۹",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "2791f103-6de6-4942-bb07-eb546c014f48",
+            "mp3FileCheckSum": "94e19cdbf5c09ef2c6902766713da306",
+            "mp3SizeInBytes": 158364,
+            "publishDate": "2016-08-10T00:00:00",
+            "fileLastUpdated": "2016-08-10T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50294.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/220",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 80959,
+            "authorName": "AFSHIN SAMIMI",
+            "authorUrl": "",
+            "commentDate": "2018-07-18T08:05:29",
+            "htmlComment": "<p>کینه میبایستی. کنیه باشد به معنای أصل و نصب</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "68e50297-3f1f-48e0-65e4-08dc50e59955",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 280867,
+            "poemId": 50294,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ینهٔتوست",
+            "plainText": "ای چرخ فلک خرابی از کینه توست\r\nبیداد گری پیشه دیرینه توست\r\nوی خاک اگر سینه تو بشکافند\r\nبس گوهر قیمتی که در سینه توست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای چرخِ فلک خرابی از کینهٔ توست،</p></div>\r\n<div class=\"m2\"><p>بیداد گری پیشهٔ دیرینهٔ توست،</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>وی خاک اگر سینهٔ تو بشکافند،</p></div>\r\n<div class=\"m2\"><p>بس گوهر قیمتی که در سینهٔ توست.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 309443,
+                    "poemId": 50294,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh12",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۱۲",
+                    "htmlExcerpt": "<p>ای چرخ فلک خرابی از کینهٔ توست</p>\r\n<p>بیدادگری شیوهٔ دیرینهٔ توست</p>\r\n<p>ای خاک اگر سینه تو بشکافند</p>\r\n<p>بس گوهر قیمتی که در سینهٔ توست</p>",
+                    "targetPoemId": 1130,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

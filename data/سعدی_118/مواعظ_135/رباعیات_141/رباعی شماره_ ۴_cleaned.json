@@ -1,0 +1,156 @@
+{
+    "verses": [
+        {
+            "id": 2256523,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر در همه شهر یک سر نیشترست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر در تمام شهر یک نفر هم چاقو به دست داشته باشد، هیچ کس به پای کسی که فقیرتر و ناتوان‌تر است نمی‌رود."
+        },
+        {
+            "id": 2256534,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در پای کسی رود که درویش ترست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256522,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با این همه راستی که میزان دارد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: با وجود این همه درستی و موازنه‌ای که وجود دارد، گرایش کسی به سمتی است که در آن بیشتر است."
+        },
+        {
+            "id": 2256520,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "میلش طرفی بود که آن بیشترست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 7882,
+            "authorName": "حسن",
+            "authorUrl": "",
+            "commentDate": "2015-05-25T05:40:21",
+            "htmlComment": "<p>مصرع پایانی این ونه است میلش طرفی بود که زر بیشترست</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 69944,
+            "authorName": "هورداد",
+            "authorUrl": "",
+            "commentDate": "2017-02-20T09:25:04",
+            "htmlComment": "<p>کاش استاد برای این ابیات هم داستان همراه میکردند...گوهریست</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 63316,
+            "authorName": "پدرام باستانی پور",
+            "authorUrl": "",
+            "commentDate": "2017-10-07T23:30:56",
+            "htmlComment": "<p>در پانویس صفحه 927 در دیوان \"کلیات سعدی\"  بر اساس نسخه \"محمدعلی فروغی\" که صحیح ترین نسخه موجود از \"کلیات سعدی\" است، نوشته شده:<br />\"در نسخ چاپی (میل از طرفی کند که زر بیشتر است) و غلطی است آشکار.<br />دلیل نادرستی بودن آن طور نگارش آنست که شاخص میزان یا ترازو همواره به جانب کفه ای متمایل است که در آن جنس سنگین تری گذاشته شده، خواه زر باشد، خواه هر چیز دیگر. بنابراین واژه \"آن\" که در اینجا بر عملکرد همواره میزان مبتنی است، درست است نه واژه \"زر\".</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 102076,
+            "poemId": 10603,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یشترست",
+            "plainText": "گر در همه شهر یک سر نیشترست\r\nدر پای کسی رود که درویش ترست\r\nبا این همه راستی که میزان دارد\r\nمیلش طرفی بود که آن بیشترست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گر در همه شهر یک سر نیشترست</p></div>\r\n<div class=\"m2\"><p>در پای کسی رود که درویش ترست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>با این همه راستی که میزان دارد</p></div>\r\n<div class=\"m2\"><p>میلش طرفی بود که آن بیشترست</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 42469,
+                    "poemId": 10603,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh84",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۸۴",
+                    "htmlExcerpt": "<p>آلودهٔ دنیا جگرش ریش ترست</p>\r\n<p>آسوده‌ترست هر که درویش ترست</p>\r\n<p>هر خر که برو زنگی و زنجیری هست</p>\r\n<p>چون به نگری بار برو بیش ترست</p>",
+                    "targetPoemId": 20592,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

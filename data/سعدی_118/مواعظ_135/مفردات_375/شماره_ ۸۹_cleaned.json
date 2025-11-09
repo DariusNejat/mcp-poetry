@@ -1,0 +1,84 @@
+{
+    "verses": [
+        {
+            "id": 2260297,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 16,
+            "sectionIndex2": 11,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تبعته العیون حیث تمشی",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: چشمانم پیری می‌کنند که کجا می‌روی و بر همان حال، از چشمی مانند خودم می‌ترسم."
+        },
+        {
+            "id": 2260298,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 16,
+            "sectionIndex2": 11,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و علی مثله من العین یخشی",
+            "languageId": 2,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 563939,
+            "poemId": 125551,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 16,
+            "number": 16,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 30,
+            "ganjoorMetre": {
+                "id": 30,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلن (رمل مسدس مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12118
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "شی",
+            "plainText": "تبعته العیون حیث تمشی\r\nو علی مثله من العین یخشی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تبعته العیون حیث تمشی</p></div>\r\n<div class=\"m2\"><p>و علی مثله من العین یخشی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": "ar",
+            "top6RelatedSections": [
+                {
+                    "id": 55275077,
+                    "poemId": 125551,
+                    "poem": null,
+                    "sectionIndex": 16,
+                    "poetId": 24,
+                    "relationOrder": 1,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/7ourang/7-4/sh6#bn48",
+                    "fullTitle": "جامی » هفت اورنگ » سبحة‌الابرار » بخش ۶ - تخم درود در زمین معذرت کاشتن و خوشه مغفرت درودن و توشه آخرت برداشتن",
+                    "htmlExcerpt": "<p>رفت در قافله فاقه خوشی</p>\r\n<p>صالح از قافله اش ناقه کشی</p>",
+                    "targetPoemId": 65966,
+                    "targetSectionIndex": 49,
+                    "poetMorePoemsLikeThisCount": 2
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

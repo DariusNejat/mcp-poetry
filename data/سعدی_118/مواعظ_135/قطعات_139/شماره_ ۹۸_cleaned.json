@@ -1,0 +1,135 @@
+{
+    "verses": [
+        {
+            "id": 2258710,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دامن‌آلوده، اگر خود همه حکمت گوید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر شخصی با ظاهری ناپاک و کثیف به زیبایی سخن بگوید، سخنانش ارزش و زیبایی نخواهد داشت و دیگران او را نیکو نمی‌شمارند."
+        },
+        {
+            "id": 2258711,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به سخن‌گفتنِ زیباش، بَدان، بِه نشوند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258712,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وآن‌که پاکیزه رَوَد، گَر بنشیند خاموش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آن کسی که با پاکی و نیکی رفتار کند، حتی اگر در جمعی بی‌صدا بنشیند، دیگران از زیبایی‌های درونش پند و نصیحت می‌گیرند."
+        },
+        {
+            "id": 2258713,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همه، از سیرتِ زیباش، نصیحت شنوند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 28033,
+            "poemId": 28145,
+            "poemFullTitle": "سعدی » مواعظ » قطعات » شمارهٔ ۹۸",
+            "poemFullUrl": "/saadi/mavaez/ghete2/sh98",
+            "audioTitle": "شمارهٔ ۹۸",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "74492df2-6003-477c-bc55-da17fb830fd9",
+            "mp3FileCheckSum": "0d1f5d57ee8585146c8858ca2879eab6",
+            "mp3SizeInBytes": 525765,
+            "publishDate": "2024-07-04T11:18:43.3324056",
+            "fileLastUpdated": "2024-07-04T11:18:05.7644416",
+            "mp3Url": "https://i.ganjoor.net/ai/28145-fz-2071606164.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/28033",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 40546,
+            "authorName": "ناشناس",
+            "authorUrl": "",
+            "commentDate": "2013-07-22T10:37:06",
+            "htmlComment": "<p>دامن آلوده اگر خود همه حکمت گوید به سخن گفت زیباش بدان به نشوند<br />وانکه پاکیزه رود گر بنشیند خاموش همه از سیرت زیباش نصیحت شنوند</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143217,
+            "poemId": 28145,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وند",
+            "plainText": "دامن آلوده اگر خود همه حکمت گوید\r\nبه سخن گفتن زیباش بدان به نشوند\r\nوآن که پاکیزه رود گر بنشیند خاموش\r\nهمه از سیرت زیباش نصیحت شنوند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دامن‌آلوده، اگر خود همه حکمت گوید</p></div>\r\n<div class=\"m2\"><p>به سخن‌گفتنِ زیباش، بَدان، بِه نشوند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>وآن‌که پاکیزه رَوَد، گَر بنشیند خاموش</p></div>\r\n<div class=\"m2\"><p>همه، از سیرتِ زیباش، نصیحت شنوند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

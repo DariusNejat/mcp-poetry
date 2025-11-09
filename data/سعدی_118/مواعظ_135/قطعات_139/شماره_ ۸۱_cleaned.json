@@ -1,0 +1,152 @@
+{
+    "verses": [
+        {
+            "id": 2258478,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نه سام و نریمان و افراسیاب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نه نام سام و نریمان و افراسیاب باقی مانده و نه کسری و دارا و جمشید."
+        },
+        {
+            "id": 2258479,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نه کسری و دارا و جمشید ماند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258480,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تو هم دل مبند ای خداوند ملک",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای خداوند ملک، دل خود را به کسی نبند، زیرا نمی‌دانی چه کسی در این دنیا همیشه باقی می‌ماند."
+        },
+        {
+            "id": 2258481,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو کس را ندانی که جاوید ماند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258482,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو دور جوانی خلل می‌کند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی جوانی به پایان می‌رسد و آسیب‌هایی به آن وارد می‌شود، در اواخر زندگی چه امیدی باقی می‌ماند؟"
+        },
+        {
+            "id": 2258483,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به پایان پیری چه امید ماند؟",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143200,
+            "poemId": 28128,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 23,
+            "ganjoorMetre": {
+                "id": 23,
+                "urlSlug": null,
+                "rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)",
+                "name": null,
+                "description": null,
+                "verseCount": 175420
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یدماند",
+            "plainText": "نه سام و نریمان و افراسیاب\r\nنه کسری و دارا و جمشید ماند\r\nتو هم دل مبند ای خداوند ملک\r\nچو کس را ندانی که جاوید ماند\r\nچو دور جوانی خلل می کند\r\nبه پایان پیری چه امید ماند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نه سام و نریمان و افراسیاب</p></div>\r\n<div class=\"m2\"><p>نه کسری و دارا و جمشید ماند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>تو هم دل مبند ای خداوند ملک</p></div>\r\n<div class=\"m2\"><p>چو کس را ندانی که جاوید ماند</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>چو دور جوانی خلل می‌کند</p></div>\r\n<div class=\"m2\"><p>به پایان پیری چه امید ماند؟</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31516767,
+                    "poemId": 28128,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 7,
+                    "relationOrder": 1,
+                    "poetName": "سعدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saadi.gif",
+                    "fullUrl": "/saadi/boostan/bab1/sh10#bn13",
+                    "fullTitle": "سعدی » بوستان » باب اول در عدل و تدبیر و رای » بخش ۱۰ - حکایت ملک روم با دانشمند",
+                    "htmlExcerpt": "<p>که را جاودان ماندن امید ماند</p>\r\n<p>چو کس را نبینی که جاوید ماند؟</p>",
+                    "targetPoemId": 10224,
+                    "targetSectionIndex": 14,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31516768,
+                    "poemId": 28128,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 184,
+                    "relationOrder": 2,
+                    "poetName": "طغرای مشهدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/toghra.gif",
+                    "fullUrl": "/toghra/gozide/saghiname/sh10",
+                    "fullTitle": "طغرای مشهدی » گزیدهٔ اشعار » ساقی‌نامه » بخش ۱۰ - در مقام سجده و رکوع، تار نفس به سرایندگی مناجات گذاشتن و به آهنگ خضوع و خشوع، از سازنده کارها توقع اجابت داشتن",
+                    "htmlExcerpt": "<p>به سوزی که در جان خورشید ماند</p>\r\n<p>به ذوقی که در طبع ناهید ماند</p>",
+                    "targetPoemId": 137340,
+                    "targetSectionIndex": 19,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

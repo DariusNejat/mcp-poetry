@@ -1,0 +1,21 @@
+{
+    "id": 3,
+    "name": "خیام نیشابوری",
+    "description": "حکیم ابوالفتح عمربن ابراهیم الخیامی مشهور به «خیام» فیلسوف و ریاضیدان و منجم و شاعر ایرانی در سال ۴۳۹ هجری قمری در نیشابور زاده شد. وی در ترتیب رصد ملکشاهی و اصلاح تقویم جلالی همکاری داشت. وی اشعاری به زبان پارسی و تازی و کتابهایی نیز به هر دو زبان دارد. از آثار او در ریاضی و جبر و مقابله رساله فی شرح ما اشکل من مصادرات کتاب اقلیدس، رساله فی الاحتیال لمعرفه مقداری الذهب و الفضه فی جسم مرکب منهما، و لوازم الامکنه را می‌توان نام برد. وی به سال ۵۲۶ هجری قمری درگذشت. رباعیات او شهرت جهانی دارد.",
+    "fullUrl": "/khayyam",
+    "rootCatId": 30,
+    "nickname": "خیام",
+    "published": true,
+    "imageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+    "birthYearInLHijri": 439,
+    "validBirthDate": true,
+    "deathYearInLHijri": 526,
+    "validDeathDate": true,
+    "pinOrder": 5,
+    "birthPlace": "نیشابور",
+    "birthPlaceLatitude": 36.2141,
+    "birthPlaceLongitude": 58.7961,
+    "deathPlace": "نیشابور",
+    "deathPlaceLatitude": 36.2141,
+    "deathPlaceLongitude": 58.7961
+}

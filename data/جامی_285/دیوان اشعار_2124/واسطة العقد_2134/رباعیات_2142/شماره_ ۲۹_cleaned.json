@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001854,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یک نیمه ز عمر در بطالت بگذشت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نیمی از عمرم بیهوده و بی‌هدف سپری شد و نیمی دیگر هم در نگرانی و شرمندگی گذشت."
+        },
+        {
+            "id": 3001873,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یک نیمه به تشویر و خجالت بگذشت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001874,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عمری که دمی ازو جهانی ارزد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که یک لحظه از عمر انسان به اندازه یک دنیا ارزش دارد، بنگر که چگونه و در چه وضعیتی این عمر سپری شده است."
+        },
+        {
+            "id": 3001875,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بنگر به چه حیلت و چه حالت بگذشت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352850,
+            "poemId": 80768,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "التبگذشت",
+            "plainText": "یک نیمه ز عمر در بطالت بگذشت\r\nیک نیمه به تشویر و خجالت بگذشت\r\nعمری که دمی ازو جهانی ارزد\r\nبنگر به چه حیلت و چه حالت بگذشت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یک نیمه ز عمر در بطالت بگذشت</p></div>\r\n<div class=\"m2\"><p>یک نیمه به تشویر و خجالت بگذشت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>عمری که دمی ازو جهانی ارزد</p></div>\r\n<div class=\"m2\"><p>بنگر به چه حیلت و چه حالت بگذشت</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

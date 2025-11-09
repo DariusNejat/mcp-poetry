@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002259,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رفتی سوی گشت و نامدی چونست این",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: رفتی به مسافرت و هنوز برنگشتی، حالا که یک هفته از رفتنت گذشته، چرا هنوز خبری از تو نیست؟"
+        },
+        {
+            "id": 3002258,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یک هفته گذشت و نامدی چونست این",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002257,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفتی که چو هفته ای شود باز آیم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گفتی که پس از یک هفته بازخواهم گشت، اما اکنون که هفت روز گذشته، تو هشت شده‌ای و هنوز نیامده‌ای. این یعنی چه؟"
+        },
+        {
+            "id": 3002256,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شد هفت تو هشت و نامدی چونست این",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352921,
+            "poemId": 80839,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "شتونامدیچونستاین",
+            "plainText": "رفتی سوی گشت و نامدی چونست این\r\nیک هفته گذشت و نامدی چونست این\r\nگفتی که چو هفته ای شود باز آیم\r\nشد هفت تو هشت و نامدی چونست این",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>رفتی سوی گشت و نامدی چونست این</p></div>\r\n<div class=\"m2\"><p>یک هفته گذشت و نامدی چونست این</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گفتی که چو هفته ای شود باز آیم</p></div>\r\n<div class=\"m2\"><p>شد هفت تو هشت و نامدی چونست این</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

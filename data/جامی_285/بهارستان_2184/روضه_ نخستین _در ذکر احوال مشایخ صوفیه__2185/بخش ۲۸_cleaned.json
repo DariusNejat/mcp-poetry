@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3002596,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ابراهیم خواص - قدس سره - گفته است: رنج مکش در طلب آنچه در قسمت ازلی برای تو کفایت کرده اند و آن روزیست، و ضایع مگردان آنچه از تو طلب کفایت آن کرده اند و آن انقیاد احکام الهیست از اوامر و نواهی.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ابراهیم خواص بیان کرده است که نباید در تلاش برای به دست آوردن چیزهایی که از قبل برای تو مقدر شده، دچار رنج و زحمت شوی. همچنین، مهم است که آنچه که برای تو مقرر شده را از دست ندهی، و این شامل تبعیت از دستورات الهی و پرهیز از کارهایی است که نهی شده‌اند."
+        },
+        {
+            "id": 3002595,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قسمت رزقت ز ازل کرده اند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: قسمت و روزی تو از ابتدا تعیین شده است و برای به دست آوردن آن باید تلاش کنی و در مسیر خود پیش رویی."
+        },
+        {
+            "id": 3002594,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چند پی رزق پراکندگی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002593,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فایده زندگیت بندگیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: فایده زندگی تو در بندگی و خدمت به خداوند است، پس از اصول و قوانین بندگی خارج نشو."
+        },
+        {
+            "id": 3002592,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سر مکش از قاعده بندگی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 29919,
+            "poemId": 83700,
+            "poemFullTitle": "جامی » بهارستان » روضهٔ نخستین (در ذکر احوال مشایخ صوفیه) » بخش ۲۸",
+            "poemFullUrl": "/jami/baharestan/rowze1/sh28",
+            "audioTitle": "بخش ۲۸",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "f480d5e9-1d6f-4439-ae4c-2283f0803f93",
+            "mp3FileCheckSum": "0efc829d572b6370ec6046da657230c5",
+            "mp3SizeInBytes": 1144367,
+            "publishDate": "2025-01-09T01:39:31.3584669",
+            "fileLastUpdated": "2025-01-09T01:34:04.6270776",
+            "mp3Url": "https://i.ganjoor.net/ak/83700-fz-2060885708.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/29919",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 363962,
+            "poemId": 83700,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 30,
+            "ganjoorMetre": {
+                "id": 30,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلن (رمل مسدس مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12118
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندگی",
+            "plainText": "قسمت رزقت ز ازل کرده اند\r\nچند پی رزق پراکندگی\r\nفایده زندگیت بندگیست\r\nسر مکش از قاعده بندگی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>قسمت رزقت ز ازل کرده اند</p></div>\r\n<div class=\"m2\"><p>چند پی رزق پراکندگی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>فایده زندگیت بندگیست</p></div>\r\n<div class=\"m2\"><p>سر مکش از قاعده بندگی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

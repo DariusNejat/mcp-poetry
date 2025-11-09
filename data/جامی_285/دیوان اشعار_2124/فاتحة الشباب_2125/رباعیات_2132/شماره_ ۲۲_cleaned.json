@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987416,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "باز آ که عظیم دردناکم ز غمت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بازگرد، چرا که بسیار از غم تو رنج می‌برم. لباس صبرم را از شدت غم تو پاره کرده‌ام."
+        },
+        {
+            "id": 2987415,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پیراهن صبر کرده چاکم ز غمت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987414,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "افتاده میان خون و خاکم ز غمت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من در خاک و خون افتاده‌ام و به خاطر غم تو به شدت آسیب دیده‌ام."
+        },
+        {
+            "id": 2987413,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "القصه بطولها هلاکم ز غمت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351554,
+            "poemId": 79641,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اکمزغمت",
+            "plainText": "باز آ که عظیم دردناکم ز غمت\r\nپیراهن صبر کرده چاکم ز غمت\r\nافتاده میان خون و خاکم ز غمت\r\nالقصه بطولها هلاکم ز غمت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>باز آ که عظیم دردناکم ز غمت</p></div>\r\n<div class=\"m2\"><p>پیراهن صبر کرده چاکم ز غمت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>افتاده میان خون و خاکم ز غمت</p></div>\r\n<div class=\"m2\"><p>القصه بطولها هلاکم ز غمت</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 487251,
+                    "poemId": 79641,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 103,
+                    "relationOrder": 1,
+                    "poetName": "امیر شاهی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/shahi.gif",
+                    "fullUrl": "/shahi/divan/robaee/sh4",
+                    "fullTitle": "امیر شاهی » دیوان اشعار » رباعیات » شمارهٔ ۴",
+                    "htmlExcerpt": "<p>بازآ که عظیم دردناکم ز غمت</p>\r\n<p>پیراهن صبر کرده چاکم ز غمت</p>\r\n<p>افتاده میان خون و خاکم ز غمت</p>\r\n<p>القصه بطولها هلاکم ز غمت</p>",
+                    "targetPoemId": 92119,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

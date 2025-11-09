@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3003558,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شاعری پیش صاحب عباد قصیده ای آورد، هر بیت از دیوانی و هر معنی زاده طبع سخندانی. صاحب گفت: از برای ما عجب قطار شتر آورده ای که اگر کسی مهارشان بگشاید هر یک به گله دیگر گراید!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شاعر یک قصیده به صاحب عباد ارائه کرد که هر بیت آن از دیوانی و هر معنی آن نتیجه ذوق شاعرانه بود. صاحب عباد گفت: تو واقعاً شگفت‌انگیز یک کاروان شتر برای ما آورده‌ای که اگر کسی افسارشان را loos کند، هر یک به سمت گله‌ای دیگر خواهد رفت!"
+        },
+        {
+            "id": 3003559,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همی گفتی به دعوی دی که باشد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تو همیشه می‌گفتی که دیروز در برابر شعر شیرین من، هیچ چیزی وجود ندارد."
+        },
+        {
+            "id": 3003560,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به پیش شعر عذبم انگبین هیچ",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003584,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز هر جا جمع کردی چند بیتی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از هر جا که حرف و شعرهایی را جمع کرده‌ای، نمی‌توانم غیر از این یک مورد را در دیوانت ببینم."
+        },
+        {
+            "id": 3003585,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به دیوانت نبینم غیر ازین هیچ",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003586,
+            "vOrder": 6,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگر هریک به جای خود رود باز",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر هر چیز به جای خود برگردد، بر روی زمین چیزی جز کاغذ باقی نخواهد ماند."
+        },
+        {
+            "id": 3003587,
+            "vOrder": 7,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بجز کاغذ نماند بر زمین هیچ",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364179,
+            "poemId": 83819,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ینهیچ",
+            "plainText": "همی گفتی به دعوی دی که باشد\r\nبه پیش شعر عذبم انگبین هیچ\r\nز هر جا جمع کردی چند بیتی\r\nبه دیوانت نبینم غیر ازین هیچ\r\nاگر هریک به جای خود رود باز\r\nبجز کاغذ نماند بر زمین هیچ",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>همی گفتی به دعوی دی که باشد</p></div>\r\n<div class=\"m2\"><p>به پیش شعر عذبم انگبین هیچ</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ز هر جا جمع کردی چند بیتی</p></div>\r\n<div class=\"m2\"><p>به دیوانت نبینم غیر ازین هیچ</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>اگر هریک به جای خود رود باز</p></div>\r\n<div class=\"m2\"><p>بجز کاغذ نماند بر زمین هیچ</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

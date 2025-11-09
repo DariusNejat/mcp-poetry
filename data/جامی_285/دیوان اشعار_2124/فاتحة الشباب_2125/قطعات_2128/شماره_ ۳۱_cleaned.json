@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985725,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ایا نور دیده که بینم تو را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آیا ای عزیز، آیا تو را می‌بینم که شدت شوق نسبت به تو، دلم را آرام نکرده و درد و رنجی را که در چشمانم دارم کم نکرده است؟"
+        },
+        {
+            "id": 2985724,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شده نقد راحت کم از درد چشم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985723,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز درد تو نالم که چشم منی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از درد تو می‌نالم چون تو خود چشمی و می‌خواهی بگویی که من از درد چشم تو رنج می‌برم."
+        },
+        {
+            "id": 2985722,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بنالد بلی مردم از درد چشم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351287,
+            "poemId": 79577,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 23,
+            "ganjoorMetre": {
+                "id": 23,
+                "urlSlug": null,
+                "rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)",
+                "name": null,
+                "description": null,
+                "verseCount": 175420
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مازدردچشم",
+            "plainText": "ایا نور دیده که بینم تو را\r\nشده نقد راحت کم از درد چشم\r\nز درد تو نالم که چشم منی\r\nبنالد بلی مردم از درد چشم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ایا نور دیده که بینم تو را</p></div>\r\n<div class=\"m2\"><p>شده نقد راحت کم از درد چشم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ز درد تو نالم که چشم منی</p></div>\r\n<div class=\"m2\"><p>بنالد بلی مردم از درد چشم</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

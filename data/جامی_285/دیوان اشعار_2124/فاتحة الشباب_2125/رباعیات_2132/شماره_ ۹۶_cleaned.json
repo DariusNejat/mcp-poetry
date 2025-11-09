@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987621,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جانا ز تو تا به چند اندوه کشم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: عزیزم، تا کی باید از طرف تو غم و اندوه بکشم؟ این بار غم که بر دوشم است، سنگین‌تر از کوه است."
+        },
+        {
+            "id": 2987620,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وین بار غم گران تر از کوه کشم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987619,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دلدار اگر تویی و دلداده منم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر تو معشوق من هستی و من عاشق تو، پس من از تو غمگین می‌شوم و به خاطر حضور تو دلتنگی‌هایم افزایش می‌یابد."
+        },
+        {
+            "id": 2987664,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اندوه کشم از تو و انبوه کشم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351628,
+            "poemId": 79715,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وهکشم",
+            "plainText": "جانا ز تو تا به چند اندوه کشم\r\nوین بار غم گران تر از کوه کشم\r\nدلدار اگر تویی و دلداده منم\r\nاندوه کشم از تو و انبوه کشم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>جانا ز تو تا به چند اندوه کشم</p></div>\r\n<div class=\"m2\"><p>وین بار غم گران تر از کوه کشم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دلدار اگر تویی و دلداده منم</p></div>\r\n<div class=\"m2\"><p>اندوه کشم از تو و انبوه کشم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

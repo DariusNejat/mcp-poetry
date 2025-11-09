@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987456,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رفتی که دلم ز بار غم رنجه کنی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: رفتی تا دل من از غم راحت شود و یادم از یاد ستم‌ها و رنج‌ها پاک شود."
+        },
+        {
+            "id": 2987455,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا خاطرم از بار ستم رنجه کنی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987454,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مشکل که زیم بی تو چو آیی روزی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی که با تو نیستم، روزی می‌آید که ای کاش به خاطر من، روی خاکم قدم بگذاری."
+        },
+        {
+            "id": 2987453,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زنهار به خاک من قدم رنجه کنی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351660,
+            "poemId": 79747,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مرنجهکنی",
+            "plainText": "رفتی که دلم ز بار غم رنجه کنی\r\nتا خاطرم از بار ستم رنجه کنی\r\nمشکل که زیم بی تو چو آیی روزی\r\nزنهار به خاک من قدم رنجه کنی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>رفتی که دلم ز بار غم رنجه کنی</p></div>\r\n<div class=\"m2\"><p>تا خاطرم از بار ستم رنجه کنی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>مشکل که زیم بی تو چو آیی روزی</p></div>\r\n<div class=\"m2\"><p>زنهار به خاک من قدم رنجه کنی</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987229,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "امروز چنین کز آسمان ریزد برف",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: امروز هوای سردی است و برف می‌بارد. نگرانم که برف به قدری بیفتد که همه جا را بپوشاند."
+        },
+        {
+            "id": 2987228,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ترسم که بپرای جهان ریزد برف",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987227,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ساید ز بلور مهره ژاله سپهر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از آسمان مانند دانه‌های بلورین که شبیه به مروارید هستند، برف می‌بارد و زمین را در بر می‌گیرد."
+        },
+        {
+            "id": 2987226,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون سودگی بلور ازان ریزد برف",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351601,
+            "poemId": 79688,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انریزدبرف",
+            "plainText": "امروز چنین کز آسمان ریزد برف\r\nترسم که بپرای جهان ریزد برف\r\nساید ز بلور مهره ژاله سپهر\r\nچون سودگی بلور ازان ریزد برف",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>امروز چنین کز آسمان ریزد برف</p></div>\r\n<div class=\"m2\"><p>ترسم که بپرای جهان ریزد برف</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ساید ز بلور مهره ژاله سپهر</p></div>\r\n<div class=\"m2\"><p>چون سودگی بلور ازان ریزد برف</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

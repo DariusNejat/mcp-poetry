@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2996397,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پشت و پهلویی رساند از خوان شه دهدار و گفت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در این بیت، شخصی از موقعیت دشواری صحبت می‌کند که با مشکلاتی درگیری دارد. او به شکلی کنایه‌آمیز به دشمنی اشاره می‌کند که حتی اگر به او آسیب برساند یا او را به چالش بکشد، او از آن نخواهد ترسید و می‌گوید که چه خوب و چه بد، به استقبال روزگار می‌رود و از آنچه پیش می‌آید، هراسی ندارند."
+        },
+        {
+            "id": 2996398,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خصم گو دندان مزن گر نیک یا بد می خورم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996399,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اجره حمالی پشت است این پهلو مرا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این جمله به این معناست که کار سخت و زحمتی که شخص می‌کشد، به نوعی در زندگی او تاثیرگذار است. او احساس می‌کند که اگر لقمه‌ای به دست می‌آورد، باید از خود و زحمتی که کشیده، هزینه آن را بدهد. در واقع، او نتیجه تلاش‌های خود را از بدنی که زحمت کشیده و آسیب دیده، به دست می‌آورد."
+        },
+        {
+            "id": 2996429,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لقمه ای گر می خورم از پهلوی خود می خورم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352329,
+            "poemId": 80354,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "دمیخورم",
+            "plainText": "پشت و پهلویی رساند از خوان شه دهدار و گفت\r\nخصم گو دندان مزن گر نیک یا بد می خورم\r\nاجره حمالی پشت است این پهلو مرا\r\nلقمه ای گر می خورم از پهلوی خود می خورم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>پشت و پهلویی رساند از خوان شه دهدار و گفت</p></div>\r\n<div class=\"m2\"><p>خصم گو دندان مزن گر نیک یا بد می خورم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اجره حمالی پشت است این پهلو مرا</p></div>\r\n<div class=\"m2\"><p>لقمه ای گر می خورم از پهلوی خود می خورم</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,152 @@
+{
+    "verses": [
+        {
+            "id": 2996498,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جامی سخن بر آینه دل بود چو زنگ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سخنان جامی مانند تصویری روشن در دل انسان است؛ اگر قرار باشد زنگار قلب را پاک کنیم، بهتر است به آن زیبایی و روشنی ببخشیم."
+        },
+        {
+            "id": 2996431,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زین زنگ به که آینه خود دهی صفا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996328,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اعراض کن ز شعر که شغلیست بس عریض",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از شعر دوری کن، چون این کار گسترش زیادی دارد و در این مدت کوتاه عمر چه وفا و ارزشی می‌تواند داشته باشد؟"
+        },
+        {
+            "id": 2996327,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "این چند روزه عمر به آن کی کند وفا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996326,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز زانکه نیست طاقت اعراض ازان تو را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از آنجا که تو توانایی دوری از آن را نداری، برای خداوند متعال شکرگزاری کن و صفاتی نیک از پیامبر (ص) را بیان نما."
+        },
+        {
+            "id": 2996325,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حمد خدای پیشه کن و نعت مصطفی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352284,
+            "poemId": 80309,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فا",
+            "plainText": "جامی سخن بر آینه دل بود چو زنگ\r\nزین زنگ به که آینه خود دهی صفا\r\nاعراض کن ز شعر که شغلیست بس عریض\r\nاین چند روزه عمر به آن کی کند وفا\r\nوز زانکه نیست طاقت اعراض ازان تو را\r\nحمد خدای پیشه کن و نعت مصطفی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>جامی سخن بر آینه دل بود چو زنگ</p></div>\r\n<div class=\"m2\"><p>زین زنگ به که آینه خود دهی صفا</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اعراض کن ز شعر که شغلیست بس عریض</p></div>\r\n<div class=\"m2\"><p>این چند روزه عمر به آن کی کند وفا</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>وز زانکه نیست طاقت اعراض ازان تو را</p></div>\r\n<div class=\"m2\"><p>حمد خدای پیشه کن و نعت مصطفی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31486770,
+                    "poemId": 80309,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 7,
+                    "relationOrder": 1,
+                    "poetName": "سعدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saadi.gif",
+                    "fullUrl": "/saadi/mavaez/ghete2/sh2",
+                    "fullTitle": "سعدی » مواعظ » قطعات » شمارهٔ ۲",
+                    "htmlExcerpt": "<p>مظلوم دست بستهٔ مغلوب را بگوی</p>\r\n<p>تا چشم بر قضا کند و صبر بر جفا</p>\r\n<p>کاین دست بسته را بگشایند عاقبت</p>\r\n<p>وان گشاده باز ببندند بر قفا</p>",
+                    "targetPoemId": 28049,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31486771,
+                    "poemId": 80309,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 74,
+                    "relationOrder": 2,
+                    "poetName": "صامت بروجردی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/samet.gif",
+                    "fullUrl": "/samet/tazmin-val-masaeb/sh16#bn7",
+                    "fullTitle": "صامت بروجردی » کتاب التضمین و المصائب » شمارهٔ ۱۶ - و برای او همچنین",
+                    "htmlExcerpt": "<p>شد صرف در هوا و هوس روزگار ما</p>\r\n<p>غافل ز پیک مرگ که می‌آید از قفا</p>\r\n<p>ناگه برید دست ز دامان مدعا</p>\r\n<p>چرخ زمانه چون نکند با کسی وفا</p>",
+                    "targetPoemId": 76875,
+                    "targetSectionIndex": 3,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

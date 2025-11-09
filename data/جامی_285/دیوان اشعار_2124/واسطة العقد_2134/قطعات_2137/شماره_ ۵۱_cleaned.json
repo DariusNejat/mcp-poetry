@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2996410,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جامیا زان چه حاصل ار به مثل",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بنوشید و بهره‌مند شوید از آنچه دارید، زیرا اگر بخواهید مانند دیگران باشید، هیچگاه به صد و بیست نخواهید رسید."
+        },
+        {
+            "id": 2996409,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بگذری از صد و دویست شوی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996408,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اخر کار نیست خواهی شد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در پایان کار، تو به هیچ تبدیل خواهی شد، قبل از آنکه به هیچ تبدیل شوی، خودت را از این حالت درآور."
+        },
+        {
+            "id": 2996407,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نیست شو پیش ازانکه نیست شوی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352334,
+            "poemId": 80359,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یستشوی",
+            "plainText": "جامیا زان چه حاصل ار به مثل\r\nبگذری از صد و دویست شوی\r\nاخر کار نیست خواهی شد\r\nنیست شو پیش ازانکه نیست شوی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>جامیا زان چه حاصل ار به مثل</p></div>\r\n<div class=\"m2\"><p>بگذری از صد و دویست شوی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اخر کار نیست خواهی شد</p></div>\r\n<div class=\"m2\"><p>نیست شو پیش ازانکه نیست شوی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

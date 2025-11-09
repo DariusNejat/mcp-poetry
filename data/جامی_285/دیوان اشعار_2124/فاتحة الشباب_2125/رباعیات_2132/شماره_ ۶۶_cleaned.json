@@ -1,0 +1,109 @@
+{
+    "verses": [
+        {
+            "id": 2987280,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن را که نه عاشق است از یار چه حظ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که عاشق نیست، از دوستش چه بهره‌ای می‌برد؟ و کسی که به دیدن محبوبش تمایلی ندارد، از دیدار او چه سودی خواهد برد؟"
+        },
+        {
+            "id": 2987278,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وان را که نه مشتاق ز دیدار چه حظ",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987277,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نابینا را چو چشم عالم بین نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر شخصی نابینا باشد و نتواند زیبایی‌ها و رنگ‌های جهان را ببیند، از دیدن رنگ‌ها و نورها چه بهره‌ای می‌تواند ببرد؟"
+        },
+        {
+            "id": 2987276,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز الوان چه تمتع و ز انوار چه حظ",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 113831,
+            "authorName": "MOSTAFA Nikroozi",
+            "authorUrl": null,
+            "commentDate": "2023-12-03T14:47:06.7280255",
+            "htmlComment": "<p>بسیار زیبا و قابل تامل&nbsp;</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "e4d61d2a-5c03-4f40-84f6-08db4c1eebde",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 351598,
+            "poemId": 79685,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ارچهحظ",
+            "plainText": "آن را که نه عاشق است از یار چه حظ\r\nوان را که نه مشتاق ز دیدار چه حظ\r\nنابینا را چو چشم عالم بین نیست\r\nز الوان چه تمتع و ز انوار چه حظ",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>آن را که نه عاشق است از یار چه حظ</p></div>\r\n<div class=\"m2\"><p>وان را که نه مشتاق ز دیدار چه حظ</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نابینا را چو چشم عالم بین نیست</p></div>\r\n<div class=\"m2\"><p>ز الوان چه تمتع و ز انوار چه حظ</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

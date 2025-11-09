@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987552,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای باد اگر سوی بدخشان گذری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای باد، اگر به سمت بدخشان می‌روی، خواهش می‌کنم بر آن ماه درخشان بگذار تا بر او بگذری."
+        },
+        {
+            "id": 2987551,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زنهار بر آن ماه درخشان گذری",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987550,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گویی چه شود گر چو خور آسان آسان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به نظر می‌رسد که اگر به راحتی و بدون مشکل، یک بار دیگر به سوی خراسان سفر کنم، چه اتفاقی خواهد افتاد؟"
+        },
+        {
+            "id": 2987549,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یک بار دگر سوی خراسان گذری",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351684,
+            "poemId": 79771,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انگذری",
+            "plainText": "ای باد اگر سوی بدخشان گذری\r\nزنهار بر آن ماه درخشان گذری\r\nگویی چه شود گر چو خور آسان آسان\r\nیک بار دگر سوی خراسان گذری",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای باد اگر سوی بدخشان گذری</p></div>\r\n<div class=\"m2\"><p>زنهار بر آن ماه درخشان گذری</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گویی چه شود گر چو خور آسان آسان</p></div>\r\n<div class=\"m2\"><p>یک بار دگر سوی خراسان گذری</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488324,
+                    "poemId": 79771,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 122,
+                    "relationOrder": 1,
+                    "poetName": "اهلی شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ahli.gif",
+                    "fullUrl": "/ahli/divan/robaee/sh576",
+                    "fullTitle": "اهلی شیرازی » دیوان اشعار » رباعیات » شمارهٔ ۵۷۶",
+                    "htmlExcerpt": "<p>گر از همه کس بلطف و احسان گذری</p>\r\n<p>آسوده کی از حسود نادان گذری</p>\r\n<p>چون خار رهت گیرد و چون سگ بگزد</p>\r\n<p>هر چند ازو کشیده دامان گذری</p>",
+                    "targetPoemId": 105382,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

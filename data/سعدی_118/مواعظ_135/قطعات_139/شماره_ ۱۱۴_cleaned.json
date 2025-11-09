@@ -1,0 +1,136 @@
+{
+    "verses": [
+        {
+            "id": 2258638,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روزِ قالی‌فِشاندَنَست امروز",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: امروز روزی است که باید دلخوشی‌ها و خوبی‌ها را به نمایش بگذاریم تا هرگونه مشکل و غبار از میان ما برطرف شود."
+        },
+        {
+            "id": 2258640,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا غبار از میانِ ما برود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258659,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون مگس در سرای گِرد آمد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی مگسی به خانه‌ای وارد می‌شود، نباید سفره‌ای بچینیم تا آن مگس برود."
+        },
+        {
+            "id": 2258660,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خوان نباید نهاد، تا برود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258661,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هرکه ناخوانده آید از دَرِ قوم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر کسی که بدون دعوت به خانه‌ی دیگران بیاید، بهتر است که زودتر از آنجا برود و ناشتا بماند."
+        },
+        {
+            "id": 2258681,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نیک باشد که ناشتا برود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143233,
+            "poemId": 28161,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ابرود",
+            "plainText": "روز قالی فشاندنست امروز\r\nتا غبار از میان ما برود\r\nچون مگس در سرای گرد آمد\r\nخوان نباید نهاد تا برود\r\nهرکه ناخوانده آید از در قوم\r\nنیک باشد که ناشتا برود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>روزِ قالی‌فِشاندَنَست امروز</p></div>\r\n<div class=\"m2\"><p>تا غبار از میانِ ما برود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چون مگس در سرای گِرد آمد</p></div>\r\n<div class=\"m2\"><p>خوان نباید نهاد، تا برود</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>هرکه ناخوانده آید از دَرِ قوم</p></div>\r\n<div class=\"m2\"><p>نیک باشد که ناشتا برود</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31526725,
+                    "poemId": 28161,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 91,
+                    "relationOrder": 1,
+                    "poetName": "سلطان ولد",
+                    "poetImageUrl": "/api/ganjoor/poet/image/valad.gif",
+                    "fullUrl": "/valad/valadname/sh5#bn48",
+                    "fullTitle": "سلطان ولد » ولدنامه » بخش ۵ - در بیان آنکه حق تعالی خلق را از ظلمت آفرید و مراد از ظلمت آب و گل است که حیوانیست و بخواب وخور میزید نور خود را بر آن ظلمت نثار کرد که ان اللّه تعالی خلق الخلق فی ظلمة ثم رش علیهم من نوره و در تقریر آنکه حق تعالی چون آدمی را آفرید قابلیت آنش دادکه او را بشناسد پس از هر صفت بی پایان خود اندک اندک در او تعبیه کرد تا از این اندک آن بسیار و بینهایت را تواند فهم کردن چنانکه از مشتی گندم انباری را و از کوزۀ آب جوئی را اندکی بینائی داد شود که همه بینائی چه چیز است و همچنین شنوائی و دانائی و قدرت الی ما نهایه همچون عطاری که از انبارهای بسیار اندک در طبله‌ها کند و بدکان آورد همچون حنا و عود و شکر  و غیر آن تا آن طبله‌ها انموذج انبارها باشد از این روی میفرماید که و مااوتیتم من العلم الا قلیلا مقصودش علم تنها نیست یعنی آنچنانکه از علم اندکی دادم از هر صفتی نیز اندک دادم تا ازاین اندک آن بی نهایت معلوم شود پس طبله‌های عطار صورت انبارهاش باشد که خلق آدم علی صورته",
+                    "htmlExcerpt": "<p>مرغ آبی بسوی آب رود</p>\r\n<p>مرغ خاکی سوی تراب رود</p>",
+                    "targetPoemId": 87137,
+                    "targetSectionIndex": 49,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2996432,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دی به کف دیوان خود گفتی که از صاحبدلان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دیوانی در دست داشت که به او گفت: از بین صاحبدلان، چه کسی لایق است که بخواهند او را دور از چشم خود قرار دهند؟"
+        },
+        {
+            "id": 2996414,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کی بود لایق که از پیش نظر دورش نهند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996395,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شد دلت رنجه چو گفتم بر سر گور توباد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی دلت ناراحت شد و گفتم بر سر گور تو بیندیش، باید وصیتی بگویی تا وقتی که می‌روی، در کنار تو در گور بگذارند."
+        },
+        {
+            "id": 2996394,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کن وصیت تا چو میری با تو در گورش نهند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352322,
+            "poemId": 80347,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ورشنهند",
+            "plainText": "دی به کف دیوان خود گفتی که از صاحبدلان\r\nکی بود لایق که از پیش نظر دورش نهند\r\nشد دلت رنجه چو گفتم بر سر گور توباد\r\nکن وصیت تا چو میری با تو در گورش نهند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دی به کف دیوان خود گفتی که از صاحبدلان</p></div>\r\n<div class=\"m2\"><p>کی بود لایق که از پیش نظر دورش نهند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>شد دلت رنجه چو گفتم بر سر گور توباد</p></div>\r\n<div class=\"m2\"><p>کن وصیت تا چو میری با تو در گورش نهند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

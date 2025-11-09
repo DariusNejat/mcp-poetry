@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2987381,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای با رخت انوار مه و خور همه هیچ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای آنکه زیبایی‌ات همچون نور ماه و خورشید درخشان است، زیبایی تو به قدری بی نظیر است که تمام نعمت ها و خوشی‌های دنیا در برابر آن هیچ‌ اند."
+        },
+        {
+            "id": 2987380,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با لعل تو سلسبیل و کوثر همه هیچ",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987379,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بودم همه بین چو تیزبین شد چشمم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در زمانی که با دقت و تیزبینی به جهان نگاه کردم، متوجه شدم که تنها تو هستی و بقیه چیزها هیچ و بی‌ارزشند."
+        },
+        {
+            "id": 2987378,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دیدم که همه تویی و دیگر همه هیچ",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351563,
+            "poemId": 79650,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رهمههیچ",
+            "plainText": "ای با رخت انوار مه و خور همه هیچ\r\nبا لعل تو سلسبیل و کوثر همه هیچ\r\nبودم همه بین چو تیزبین شد چشمم\r\nدیدم که همه تویی و دیگر همه هیچ",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای با رخت انوار مه و خور همه هیچ</p></div>\r\n<div class=\"m2\"><p>با لعل تو سلسبیل و کوثر همه هیچ</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بودم همه بین چو تیزبین شد چشمم</p></div>\r\n<div class=\"m2\"><p>دیدم که همه تویی و دیگر همه هیچ</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 487303,
+                    "poemId": 79650,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh181",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۱۸۱",
+                    "htmlExcerpt": "<p>ای با رخت انوار مه و خور همه هیچ</p>\r\n<p>با لعل تو سلسبیل و کوثر همه هیچ</p>\r\n<p>بودم همه بین، چو تیزبین شد چشمم</p>\r\n<p>دیدم که همه تویی و دیگر همه هیچ</p>",
+                    "targetPoemId": 20689,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

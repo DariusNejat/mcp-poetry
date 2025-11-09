@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 4772388,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حَزْم مرد آن بُوَد که در همه وقت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مرد باهوش کسی است که همیشه در مورد مردم بدگمان باشد."
+        },
+        {
+            "id": 4772389,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در حقِّ خَلقْ بد گمان باشد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772390,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در همه کار احتیاط کند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در تمام کارها احتیاط لازم را انجام دهد تا از هر نوع فریب و نیرنگ در امان بماند."
+        },
+        {
+            "id": 4772391,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا ز هر کید در امان باشد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558981,
+            "poemId": 125483,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مانباشد",
+            "plainText": "حزْم مرد آن بود که در همه وقت\r\nدر حق خلقْ بد گمان باشد\r\nدر همه کار احتیاط کند\r\nتا ز هر کید در امان باشد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>حَزْم مرد آن بُوَد که در همه وقت</p></div>\r\n<div class=\"m2\"><p>در حقِّ خَلقْ بد گمان باشد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در همه کار احتیاط کند</p></div>\r\n<div class=\"m2\"><p>تا ز هر کید در امان باشد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 694850,
+                    "poemId": 125483,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/hadighe/hdgh10/sh22#bn3",
+                    "fullTitle": "سنایی » حدیقة الحقیقه و شریعة الطریقه » الباب العاشر فی سبب تصنیف الکتاب و بیان کتابة هذا الکتاب رعایة لذوی الالباب » بخش ۲۲ - اندر بد دلی خویش گوید",
+                    "htmlExcerpt": "<p>دلم از نیک و بد رمان باشد</p>\r\n<p>زانکه هشیار بدگمان باشد</p>",
+                    "targetPoemId": 49778,
+                    "targetSectionIndex": 4,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 694851,
+                    "poemId": 125483,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 19,
+                    "relationOrder": 2,
+                    "poetName": "اوحدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhadi.gif",
+                    "fullUrl": "/ouhadi/jaamejam/sh59#bn23",
+                    "fullTitle": "اوحدی » جام جم » بخش ۵۹ - در صفت فتوت و مردی",
+                    "htmlExcerpt": "<p>ذات او زبدهٔ زمان باشد</p>\r\n<p>هر که با اوست در امان باشد</p>",
+                    "targetPoemId": 18206,
+                    "targetSectionIndex": 24,
+                    "poetMorePoemsLikeThisCount": 1
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

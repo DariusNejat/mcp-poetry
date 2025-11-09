@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2985628,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "معنی جمعیت ار خواهی دلا لازم شمار",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر می‌خواهی معنی جمعیت را بفهمی، باید با دوستان و آشنایانت در کنار هم باشید. زیرا جمعیت واقعی در همان اول تجمع و هم‌نشینی مردم شکل می‌گیرد."
+        },
+        {
+            "id": 2985629,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سلک صحبت را که جمعیت به جمع اولی بود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985630,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نظم پر معنی چو در تقطیع گردد مفترق",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هنگامی که نظم و ترتیب معانی یک جمله به هم بریزد و قطعه قطعه شود، هر بخش به تنهایی بی‌معنی خواهد بود."
+        },
+        {
+            "id": 2985710,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جمله اجزایش ز هم هر جزو بی معنی بود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351277,
+            "poemId": 79567,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یبود",
+            "plainText": "معنی جمعیت ار خواهی دلا لازم شمار\r\nسلک صحبت را که جمعیت به جمع اولی بود\r\nنظم پر معنی چو در تقطیع گردد مفترق\r\nجمله اجزایش ز هم هر جزو بی معنی بود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>معنی جمعیت ار خواهی دلا لازم شمار</p></div>\r\n<div class=\"m2\"><p>سلک صحبت را که جمعیت به جمع اولی بود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نظم پر معنی چو در تقطیع گردد مفترق</p></div>\r\n<div class=\"m2\"><p>جمله اجزایش ز هم هر جزو بی معنی بود</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 72112004,
+                    "poemId": 79567,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 122,
+                    "relationOrder": 1,
+                    "poetName": "اهلی شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ahli.gif",
+                    "fullUrl": "/ahli/divan/ghazal/sh569",
+                    "fullTitle": "اهلی شیرازی » دیوان اشعار » غزلیات » شمارهٔ ۵۶۹",
+                    "htmlExcerpt": "<p>چشم مجنون هرچه بیند صورت لیلی بود</p>\r\n<p>خوش بود صورت پرستی گر بدین معنی بود</p>\r\n<p>من ز آب و رنگ حسن ساقی خود یافتم</p>\r\n<p>آنچه فیض آب خضر و آتش موسی بود</p>\r\n<p>گو بمیر افسرده دل کاین نکته با من شمع گفت</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 103731,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

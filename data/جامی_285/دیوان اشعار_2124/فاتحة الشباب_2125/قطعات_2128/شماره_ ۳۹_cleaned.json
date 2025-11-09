@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985657,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر که دل بر عشوه گیتی نهاد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر کسی که در عشق و زیبایی‌های دنیا غرق شود، باید مراقب باشد از احساسات کاذب و نادانی‌اش."
+        },
+        {
+            "id": 2985670,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر حذر باش از غرور و جهل او",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985658,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دامن آن گیر کز همت فشاند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به کسی التماس کن که او با بلند همتی که دارد، دنیای مادی و مردمانش را نادیده می‌گیرد و به دنبال معنای بالاتر و ارزش‌های واقعی زندگی است."
+        },
+        {
+            "id": 2985682,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آستین بر دنیی و بر اهل او",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351295,
+            "poemId": 79585,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 6,
+            "ganjoorMetre": {
+                "id": 6,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+                "name": null,
+                "description": null,
+                "verseCount": 139484
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "هلاو",
+            "plainText": "هر که دل بر عشوه گیتی نهاد\r\nبر حذر باش از غرور و جهل او\r\nدامن آن گیر کز همت فشاند\r\nآستین بر دنیی و بر اهل او",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر که دل بر عشوه گیتی نهاد</p></div>\r\n<div class=\"m2\"><p>بر حذر باش از غرور و جهل او</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دامن آن گیر کز همت فشاند</p></div>\r\n<div class=\"m2\"><p>آستین بر دنیی و بر اهل او</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,135 @@
+{
+    "verses": [
+        {
+            "id": 2259995,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حدیث پادشاهان عجم را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: حکایت‌ها و داستان‌های پادشاهان غیر عرب، شامل روایت‌هایی درباره ضحاک و جمشید است."
+        },
+        {
+            "id": 2259997,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حکایت‌نامهٔ ضحاک و جم را",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2260021,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بخوانَد هوشمند نیک‌فرجام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بهتر است که انسان خردمند و خوشبخت، زمان‌های بیهوده و گذرا را هدر ندهد."
+        },
+        {
+            "id": 2260043,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نشاید کرد ضایع خیره ایام",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2260022,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مگر کز خوی نیکان پند گیرند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مگر اینکه انسان‌ها از رفتار نیکوکاران عبرت بگیرند و از سرنوشت بدکاران درس بآموزند."
+        },
+        {
+            "id": 2260046,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز انجام بدان عبرت پذیرند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 123917,
+            "authorName": "فرهود",
+            "authorUrl": null,
+            "commentDate": "2024-08-11T20:52:20.2335126",
+            "htmlComment": "<p>با توجه به بیت قبل به نظر می&zwnj;رسد که این بیت به این شکل درست&zwnj;تر باشد&zwnj;:</p>\n<p>مگر که&zwnj;ز خوی نیکان پند گیرد</p>\n<p>وز انجام بدان عبرت پذیرد</p>\n<p>مگر آنکه بگوییم هوشمند نیک&zwnj;فرجام&zwnj;، حکایت&zwnj;نامه را برای دیگران بخواند، آنوقت &laquo;پند گیرند&zwnj;&raquo; و &laquo;عبرت پذیرند&zwnj;&raquo; درست است.</p>\n<p>&nbsp;</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "fcf293f5-38c7-428e-d366-08dbb04ae3a8",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": 2,
+            "coupletSummary": "مگر کز خوی نیکان پند گیرند وز ...",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143459,
+            "poemId": 28306,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "",
+            "plainText": "حدیث پادشاهان عجم را\r\nحکایت نامه ضحاک و جم را\r\nبخواند هوشمند نیک فرجام\r\nنشاید کرد ضایع خیره ایام\r\nمگر کز خوی نیکان پند گیرند\r\nوز انجام بدان عبرت پذیرند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>حدیث پادشاهان عجم را</p></div>\r\n<div class=\"m2\"><p>حکایت‌نامهٔ ضحاک و جم را</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بخوانَد هوشمند نیک‌فرجام</p></div>\r\n<div class=\"m2\"><p>نشاید کرد ضایع خیره ایام</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>مگر کز خوی نیکان پند گیرند</p></div>\r\n<div class=\"m2\"><p>وز انجام بدان عبرت پذیرند</p></div></div>",
+            "poemFormat": 3,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

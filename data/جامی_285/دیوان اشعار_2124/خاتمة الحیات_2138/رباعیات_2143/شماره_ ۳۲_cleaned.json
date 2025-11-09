@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002281,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر حرف هنر خطی ز عیب اندرکش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بر روی کلام هنر، یک خط از عیب را به طور واضح نشان بده و از روی یقین، هر گونه شک و تردید را از بین ببر."
+        },
+        {
+            "id": 3002280,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز روی یقین نقاب ریب اندرکش",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002279,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پا در دامان و سر به جیب اندرکش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: با قدمی در دل خاک و سر را در جیب خود پنهان کن، دل و جانت را در خفا و دور از چشم دیگران نگه‌دار."
+        },
+        {
+            "id": 3002278,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سر دل و جان به ستر غیب اندرکش",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352927,
+            "poemId": 80845,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یباندرکش",
+            "plainText": "بر حرف هنر خطی ز عیب اندرکش\r\nوز روی یقین نقاب ریب اندرکش\r\nپا در دامان و سر به جیب اندرکش\r\nسر دل و جان به ستر غیب اندرکش",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بر حرف هنر خطی ز عیب اندرکش</p></div>\r\n<div class=\"m2\"><p>وز روی یقین نقاب ریب اندرکش</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>پا در دامان و سر به جیب اندرکش</p></div>\r\n<div class=\"m2\"><p>سر دل و جان به ستر غیب اندرکش</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

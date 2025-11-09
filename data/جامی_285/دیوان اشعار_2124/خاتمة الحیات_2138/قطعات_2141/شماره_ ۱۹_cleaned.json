@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 3001779,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جامیا در پناه فقر گریز",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای نوشیدنی‌ام، در سایه‌ی فقر، از خواسته‌های طلا و جواهر دوری کن و به آن‌ها بی‌توجه باش."
+        },
+        {
+            "id": 3001778,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هوس سیم و حرص زر بگذار",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001777,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خرمزاجان حرص و شهوت را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: افراد طمع‌کار و شهوت‌ران را تحت تأثیر وسوسه‌ها و خواب‌های خود رها کن و به آنها اهمیت نده."
+        },
+        {
+            "id": 3001776,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مست خواب و اسیر خور بگذار",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001775,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رو به عزلت سرای عیسی نه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به جایی دور و خلوت برو و اجازه بده این افراد ناراحت کننده که همدیگر را اذیت می‌کنند، به حال خودشان بمانند."
+        },
+        {
+            "id": 3001774,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وین خران را به یکدگر بگذار",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352802,
+            "poemId": 80720,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ربگذار",
+            "plainText": "جامیا در پناه فقر گریز\r\nهوس سیم و حرص زر بگذار\r\nخرمزاجان حرص و شهوت را\r\nمست خواب و اسیر خور بگذار\r\nرو به عزلت سرای عیسی نه\r\nوین خران را به یکدگر بگذار",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>جامیا در پناه فقر گریز</p></div>\r\n<div class=\"m2\"><p>هوس سیم و حرص زر بگذار</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>خرمزاجان حرص و شهوت را</p></div>\r\n<div class=\"m2\"><p>مست خواب و اسیر خور بگذار</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>رو به عزلت سرای عیسی نه</p></div>\r\n<div class=\"m2\"><p>وین خران را به یکدگر بگذار</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

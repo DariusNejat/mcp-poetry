@@ -1,0 +1,158 @@
+{
+    "verses": [
+        {
+            "id": 2258599,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خر به سعی آدمی نخواهد شد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگرچه فردی تلاش کند و در جایگاه بلندی قرار گیرد، اما با این حال نمی‌تواند به مقام انسانیت برسد."
+        },
+        {
+            "id": 2258546,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گرچه در پای منبری باشد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258611,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و آدمی را که تربیت نکنند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر انسان را تربیت نکنند، حتی اگر به سن زیاد هم برسد، مانند یک حیوان بی‌فایده خواهد ماند."
+        },
+        {
+            "id": 2258545,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا به صد سالگی خری باشد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 8766,
+            "authorName": "سیاوش",
+            "authorUrl": "",
+            "commentDate": "2015-06-19T05:05:11",
+            "htmlComment": "<p>خر به سعی آدمی نخواهد شد<br />گرچه در پای منبری باشد<br />و آدمی را که تربیت نکنند<br />تا به صد سالگی خری باشد<br />تا ابد خرتر از خری  باشد</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143192,
+            "poemId": 28120,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ریباشد",
+            "plainText": "خر به سعی آدمی نخواهد شد\r\nگرچه در پای منبری باشد\r\nو آدمی را که تربیت نکنند\r\nتا به صد سالگی خری باشد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خر به سعی آدمی نخواهد شد</p></div>\r\n<div class=\"m2\"><p>گرچه در پای منبری باشد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>و آدمی را که تربیت نکنند</p></div>\r\n<div class=\"m2\"><p>تا به صد سالگی خری باشد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 51456152,
+                    "poemId": 28120,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/hadighe/hdgh05/sh8#bn22",
+                    "fullTitle": "سنایی » حدیقة الحقیقه و شریعة الطریقه » الباب الخامس فی فضیلة العلم، ذکر العلم اربح لانّ فضله ارجح » بخش ۸ - فصل فی ذکرالعشق و فضیلته و صفة‌العشق والعاشق والمعشوق ذکرُالعشق یُریح القلوب و یُزیل الکروب",
+                    "htmlExcerpt": "<p>عشق و مقصود کافری باشد</p>\r\n<p>عاشق از کام خود بری باشد</p>",
+                    "targetPoemId": 49508,
+                    "targetSectionIndex": 23,
+                    "poetMorePoemsLikeThisCount": 1
+                },
+                {
+                    "id": 51456153,
+                    "poemId": 28120,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 93,
+                    "relationOrder": 2,
+                    "poetName": "رضاقلی خان هدایت",
+                    "poetImageUrl": "/api/ganjoor/poet/image/rhedayat.gif",
+                    "fullUrl": "/rhedayat/riazolarefin/rowze2/sh45#bn445",
+                    "fullTitle": "رضاقلی خان هدایت » تذکرهٔ ریاض العارفین » روضهٔ دوم در ذکر فضلا و محقّقین حکما » بخش ۴۵ - سنائی غزنوی قُدِّسَ سِرُّه",
+                    "htmlExcerpt": "<p>عشق و مقصود کافری باشد</p>\r\n<p>عاشق از کام خود بری باشد</p>",
+                    "targetPoemId": 88328,
+                    "targetSectionIndex": 443,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 51456154,
+                    "poemId": 28120,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 27,
+                    "relationOrder": 3,
+                    "poetName": "ملک‌الشعرا بهار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/bahar.gif",
+                    "fullUrl": "/bahar/manzoomebk/karnamez/sh56#bn3",
+                    "fullTitle": "ملک‌الشعرا بهار » منظومه‌ها » کارنامهٔ زندان » بخش ۵۶ - گفتار هفتم در سیاست و شرط ریاست",
+                    "htmlExcerpt": "<p>آن که را قصد مهتری باشد</p>\r\n<p>در سرش باد سروری باشد</p>",
+                    "targetPoemId": 51858,
+                    "targetSectionIndex": 4,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,167 @@
+{
+    "verses": [
+        {
+            "id": 1942069,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "* هر ذره که بر روی زمینی بوده‌است،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر قسمتی از زمین که وجود داشته، نشانی از زیبایی و نور خورشید یا زهره در آن بوده است."
+        },
+        {
+            "id": 1942068,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خورشید‌رُخی، زُهره‌جَبینی بوده‌است،",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942067,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گَرْد از رخِ آستین به آزَرْم فشان،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر گرد و غبار از آستین تو به روی من بپاشد، من از آن شرم نمی‌کنم، زیرا که آن هم خود چهره‌ی زیبای نازنینی بوده است."
+        },
+        {
+            "id": 1942066,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کان هم رخِ خوب نازنینی بوده‌است.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 239,
+            "poemId": 50313,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » ذرات گردنده   [۷۳-۵۷] » رباعی ۵۸",
+            "poemFullUrl": "/khayyam/tarane/tkh5/sh2",
+            "audioTitle": "رباعی ۵۸",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "4338e82f-fd21-4569-b73c-b60bd27b8e91",
+            "mp3FileCheckSum": "c3dd462f1c95fba5106702e3271039ac",
+            "mp3SizeInBytes": 169992,
+            "publishDate": "2016-08-10T00:00:00",
+            "fileLastUpdated": "2016-08-10T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50313.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/239",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 75032,
+            "authorName": "اسدالله احمد",
+            "authorUrl": "http://",
+            "commentDate": "2018-10-10T05:35:15",
+            "htmlComment": "<p>با عرض ادب و احترام،بیت دوم این رباعی را  من در جایی چنین خوانده ام<br />گرد از رخ نازنین به آزرم فشان.  که آن هم رخ خوب نازنین بوده است</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 106004,
+            "authorName": "صدیقه عمادی",
+            "authorUrl": null,
+            "commentDate": "2023-01-17T22:23:24.3449762",
+            "htmlComment": "<p>این شعر&nbsp; بسیار بامفهوم وزیباست</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "4054ec6d-b43e-477c-2471-08daeedc3b1a",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 280886,
+            "poemId": 50313,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ینیبودهاست",
+            "plainText": "هر ذره که بر روی زمینی بوده است\r\nخورشید رخی زهره جبینی بوده است\r\nگرْد از رخ آستین به آزرْم فشان\r\nکان هم رخ خوب نازنینی بوده است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>* هر ذره که بر روی زمینی بوده‌است،</p></div>\r\n<div class=\"m2\"><p>خورشید‌رُخی، زُهره‌جَبینی بوده‌است،</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گَرْد از رخِ آستین به آزَرْم فشان،</p></div>\r\n<div class=\"m2\"><p>کان هم رخِ خوب نازنینی بوده‌است.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 309753,
+                    "poemId": 50313,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh50",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۵۰",
+                    "htmlExcerpt": "<p>هر ذره که در خاک زمینی بوده‌ست</p>\r\n<p>پیش از من و تو تاج و نگینی بوده‌ست</p>\r\n<p>گرد از رخ نازنین به آزرم فشان</p>\r\n<p>کآن هم رخ خوب نازنینی بوده‌ست</p>",
+                    "targetPoemId": 1168,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

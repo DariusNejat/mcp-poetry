@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2985663,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بیشه فقر جای شیران است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در جنگل فقر، جایی برای شیرها نیست. باید مانند شیر در این جنگل حضور داشته باشی تا قدرتمند و با عزت باقی بمانی."
+        },
+        {
+            "id": 2985662,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شیر این بیشه باش تا باشی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985661,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پیشه مرد چیست نفی وجود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شغل و حرفه مرد چیست؟ نفی کردن وجود خودش، همین شغل را پیش بگیرد تا همیشه وجود داشته باشد."
+        },
+        {
+            "id": 2985660,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مرد این پیشه باش تا باشی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985659,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با دو اندیشه جمع نتوان بود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دو نوع فکر را نمی‌توان در کنار هم نگه داشت، پس با یک فکر مشغول باش تا به حقیقت برسیدی."
+        },
+        {
+            "id": 2985519,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با یک اندیشه باش تا باشی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351300,
+            "poemId": 79590,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یشهباشتاباشی",
+            "plainText": "بیشه فقر جای شیران است\r\nشیر این بیشه باش تا باشی\r\nپیشه مرد چیست نفی وجود\r\nمرد این پیشه باش تا باشی\r\nبا دو اندیشه جمع نتوان بود\r\nبا یک اندیشه باش تا باشی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بیشه فقر جای شیران است</p></div>\r\n<div class=\"m2\"><p>شیر این بیشه باش تا باشی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>پیشه مرد چیست نفی وجود</p></div>\r\n<div class=\"m2\"><p>مرد این پیشه باش تا باشی</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>با دو اندیشه جمع نتوان بود</p></div>\r\n<div class=\"m2\"><p>با یک اندیشه باش تا باشی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,168 @@
+{
+    "verses": [
+        {
+            "id": 1942328,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا کی غمِ آن خورم که دارم یا نه؛",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تا کی باید نگران این باشم که آیا آنچه می‌خواهم دارم یا نه؟ آیا باید این عمر را با خوشحالی سپری کنم یا نه؟"
+        },
+        {
+            "id": 1942327,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وین عمر به خوشدلی گذارم یا نه،",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942333,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پر کن قدح باده، که معلومم نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: باده را در جام بریز، چون نمی‌دانم این لحظه که می‌نوشم، آیا دوباره فرصتی برای نوشیدن خواهم داشت یا نه."
+        },
+        {
+            "id": 1942326,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کاین دم که فرو برم بر آرم یا نه.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 321,
+            "poemId": 50392,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » دم را دریابیم   [۱۴۳-۱۰۸] » رباعی ۱۳۷",
+            "poemFullUrl": "/khayyam/tarane/tkh8/sh30",
+            "audioTitle": "رباعی ۱۳۶",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "f6f23f87-1614-4498-a357-5b70230c06d0",
+            "mp3FileCheckSum": "e47c1bb49199dc8eeace8459f1b6202d",
+            "mp3SizeInBytes": 192701,
+            "publishDate": "2016-08-12T00:00:00",
+            "fileLastUpdated": "2016-08-12T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50392.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/321",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 25674,
+            "authorName": "زامیا",
+            "authorUrl": "",
+            "commentDate": "2013-01-25T02:15:51",
+            "htmlComment": "<p>با درود<br />در مصرع سوم حرف  میمِ \"معلومم\" افتاده است.<br />با سپاس.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 280965,
+            "poemId": 50392,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ارمیانه",
+            "plainText": "تا کی غم آن خورم که دارم یا نه\r\nوین عمر به خوشدلی گذارم یا نه\r\nپر کن قدح باده که معلومم نیست\r\nکاین دم که فرو برم بر آرم یا نه",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا کی غمِ آن خورم که دارم یا نه؛</p></div>\r\n<div class=\"m2\"><p>وین عمر به خوشدلی گذارم یا نه،</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>پر کن قدح باده، که معلومم نیست</p></div>\r\n<div class=\"m2\"><p>کاین دم که فرو برم بر آرم یا نه.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 5221211,
+                    "poemId": 50392,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh155",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۱۵۵",
+                    "htmlExcerpt": "<p>تا کی غم آن خورم که دارم یا نه</p>\r\n<p>وین عمر به خوشدلی گذارم یا نه</p>\r\n<p>پرکن قدح باده که معلومم نیست</p>\r\n<p>کاین دم که فرو برم برآرم یا نه</p>",
+                    "targetPoemId": 1273,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 5221213,
+                    "poemId": 50392,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 93,
+                    "relationOrder": 2,
+                    "poetName": "رضاقلی خان هدایت",
+                    "poetImageUrl": "/api/ganjoor/poet/image/rhedayat.gif",
+                    "fullUrl": "/rhedayat/riazolarefin/rowze2/sh31#bn28",
+                    "fullTitle": "رضاقلی خان هدایت » تذکرهٔ ریاض العارفین » روضهٔ دوم در ذکر فضلا و محقّقین حکما » بخش ۳۱ - خیام نیشابوری",
+                    "htmlExcerpt": "<p>تا کی غم این خورم که دارم یا نه</p>\r\n<p>وین عمر به خوش دلی گذارم یا نه</p>\r\n<p>در ده قدح باده که معلومم نیست</p>\r\n<p>کاین دم که فرو برم بر آرم یا نه</p>",
+                    "targetPoemId": 88314,
+                    "targetSectionIndex": 49,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

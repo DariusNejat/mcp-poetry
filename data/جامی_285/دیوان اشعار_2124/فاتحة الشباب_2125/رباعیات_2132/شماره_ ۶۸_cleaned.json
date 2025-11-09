@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987252,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خورشید تو زنگ خورده تیغ است دریغ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خورشید تو مانند شمشیری زنگ‌زده است که افسوس، در غباری پوشیده شده و دیده نمی‌شود."
+        },
+        {
+            "id": 2987251,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پنهان شده در نیام میغ است دریغ",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987250,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مرآت جمال آفرینش همه اوست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تمام زیبایی‌های آفرینش تنها از آنِ اوست و این جای تأسف دارد که اینچنین درخشندگی‌ای بدون تفاخر به نمایش گذاشته شده است."
+        },
+        {
+            "id": 2987231,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ناداده جلا چنین دریغ است دریغ",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351600,
+            "poemId": 79687,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یغاستدریغ",
+            "plainText": "خورشید تو زنگ خورده تیغ است دریغ\r\nپنهان شده در نیام میغ است دریغ\r\nمرآت جمال آفرینش همه اوست\r\nناداده جلا چنین دریغ است دریغ",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خورشید تو زنگ خورده تیغ است دریغ</p></div>\r\n<div class=\"m2\"><p>پنهان شده در نیام میغ است دریغ</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>مرآت جمال آفرینش همه اوست</p></div>\r\n<div class=\"m2\"><p>ناداده جلا چنین دریغ است دریغ</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

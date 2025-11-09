@@ -1,0 +1,136 @@
+{
+    "verses": [
+        {
+            "id": 2256652,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تنها ز همه خلق و نهان می‌گریم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من تنها از میان تمام مردم به خاطر غم دل خودم اشک می‌ریزم و نگاهی به آسمان می‌کنم."
+        },
+        {
+            "id": 2256651,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چشم از غم دل به آسمان می‌گریم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256650,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "طفل از پی مرغ رفته چون گریه کند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که کودک به دنبال پرنده‌ای می‌دود و با گریه کردن حسرت گذشته را نشان می‌دهد، من نیز در زندگی‌ام به یاد گذشته‌ها می‌گریم."
+        },
+        {
+            "id": 2256621,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر عمر گذشته همچنان می‌گریم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 27063,
+            "poemId": 10641,
+            "poemFullTitle": "سعدی » مواعظ » رباعیات » رباعی شمارهٔ ۴۲",
+            "poemFullUrl": "/saadi/mavaez/robaees2/sh42",
+            "audioTitle": "رباعی شمارهٔ ۴۲",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "1cf9fdfc-b43c-46ce-af50-59b4ccd634dd",
+            "mp3FileCheckSum": "54381398681b9648644d80f88badc757",
+            "mp3SizeInBytes": 509118,
+            "publishDate": "2024-05-09T21:02:52.4419399",
+            "fileLastUpdated": "2024-05-09T21:02:44.3975967",
+            "mp3Url": "https://i.ganjoor.net/ah/10641-fz-1466909078.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/27063",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 102114,
+            "poemId": 10641,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انمیگریم",
+            "plainText": "تنها ز همه خلق و نهان می گریم\r\nچشم از غم دل به آسمان می گریم\r\nطفل از پی مرغ رفته چون گریه کند\r\nبر عمر گذشته همچنان می گریم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تنها ز همه خلق و نهان می‌گریم</p></div>\r\n<div class=\"m2\"><p>چشم از غم دل به آسمان می‌گریم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>طفل از پی مرغ رفته چون گریه کند</p></div>\r\n<div class=\"m2\"><p>بر عمر گذشته همچنان می‌گریم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 43032,
+                    "poemId": 10641,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 54,
+                    "relationOrder": 1,
+                    "poetName": "مهستی گنجوی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/mahsati.gif",
+                    "fullUrl": "/mahsati/robmah/sh133",
+                    "fullTitle": "مهستی گنجوی » رباعیات » رباعی شمارۀ ۱۳۳",
+                    "htmlExcerpt": "<p>تا ظن نبری کز پی جان می‌گریم</p>\r\n<p>زین سان که پیداو نهان می‌گریم</p>\r\n<p>از آب لطیف‌تر نمودی خود را</p>\r\n<p>در چشم مت آمدی از آن می‌گریم</p>",
+                    "targetPoemId": 50193,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

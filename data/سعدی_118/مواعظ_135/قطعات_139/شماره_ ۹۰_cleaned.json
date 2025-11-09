@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2258544,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زِ دُورِ چرخ، چه نالی؟ زِ فعلِ خویش بِنال",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از دور چرخ زمان چرا ناله می‌کنی؟ به جای آن، از اعمال خود ناله کن؛ زیرا مردم هنوز از آسیب‌هایی که به آن‌ها زده‌ای، در حال گله و شکایت هستند."
+        },
+        {
+            "id": 2258622,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که از گزندِ تو، مردم، هنوز می‌نالند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258698,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نگفتمت که: چو زنبور، زشت‌خوی مباش؟",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به تو نگفتم که مانند زنبور، بدخلق نباشی؟ چرا که اگر پر نداشته باشی، دیگران بر سرت پا می‌گذارند."
+        },
+        {
+            "id": 2258623,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که چون پَرَت نَبُوَد، پای در سَرَت مالند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143209,
+            "poemId": 28137,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "الند",
+            "plainText": "ز دور چرخ چه نالی ز فعل خویش بنال\r\nکه از گزند تو مردم هنوز می نالند\r\nنگفتمت که چو زنبور زشت خوی مباش\r\nکه چون پرت نبود پای در سرت مالند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>زِ دُورِ چرخ، چه نالی؟ زِ فعلِ خویش بِنال</p></div>\r\n<div class=\"m2\"><p>که از گزندِ تو، مردم، هنوز می‌نالند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نگفتمت که: چو زنبور، زشت‌خوی مباش؟</p></div>\r\n<div class=\"m2\"><p>که چون پَرَت نَبُوَد، پای در سَرَت مالند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

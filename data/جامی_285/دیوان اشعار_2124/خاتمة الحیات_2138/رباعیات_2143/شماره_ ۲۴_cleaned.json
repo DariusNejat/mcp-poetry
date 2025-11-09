@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002267,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "این نقش بدیع حیرت افزاینده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این تصویر زیبا و تازه‌ای که به نمایش گذاشته شده، باعث حیرت و شگفتی می‌شود و جلوه‌ای از صدها چیز نادر و عجیب را نشان می‌دهد."
+        },
+        {
+            "id": 3002266,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صد نادره غریب بنماینده",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002265,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بادا منشور دولت پاینده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: باشد که گستره‌ی دولت همیشه برقرار و پایدار باشد و بر همه کارها نظارت و هدایت کند."
+        },
+        {
+            "id": 3002264,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر کار گذارنده و فرماینده",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352919,
+            "poemId": 80837,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ماینده",
+            "plainText": "این نقش بدیع حیرت افزاینده\r\nصد نادره غریب بنماینده\r\nبادا منشور دولت پاینده\r\nبر کار گذارنده و فرماینده",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>این نقش بدیع حیرت افزاینده</p></div>\r\n<div class=\"m2\"><p>صد نادره غریب بنماینده</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بادا منشور دولت پاینده</p></div>\r\n<div class=\"m2\"><p>بر کار گذارنده و فرماینده</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

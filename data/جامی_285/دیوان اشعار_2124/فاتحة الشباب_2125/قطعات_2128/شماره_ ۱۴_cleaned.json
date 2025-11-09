@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2985530,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مطرب خوش لهجه را حسن ادا باید نخست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای اینکه یک هنرمند خوب بتواند دل‌ها را شاد کند و غم‌ها را برطرف کند، ابتدا باید کلام و شیوه بیانش زیبا و دلنشین باشد تا بتواند جان‌ها را نوازش کرده و غم‌ها را از بین ببرد."
+        },
+        {
+            "id": 2985529,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا دمش از رشته جان عقده غم بگسلد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985528,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نی چنان کز کثرت تحریر و تکرار نغم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نی به قدری در اثر تکرار و نوشتن مکرر نغمه‌ها، در میان دو کلمه‌اش به گونه‌ای می‌شود که غزل از هم جدا شود."
+        },
+        {
+            "id": 2985527,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در میان هر دو لفظش از غزل دم بگسلد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985526,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر چه بربندد به هم ناظم به صد خون جگر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هرچه ناظم تلاش کند تا بی‌نظمی‌ها را سامان بخشد، باز هم صدای الحان ناهنجار او را از هم می‌پاشد و باعث رنجش خاطر او می‌شود."
+        },
+        {
+            "id": 2985525,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "او ز ناهنجاری الحانش از هم بگسلد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351270,
+            "poemId": 79560,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 15,
+            "ganjoorMetre": {
+                "id": 15,
+                "urlSlug": null,
+                "rhythm": "مفتعلن فاعلن مفتعلن فاعلن (منسرح مطوی مکشوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12351
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مبگسلد",
+            "plainText": "مطرب خوش لهجه را حسن ادا باید نخست\r\nتا دمش از رشته جان عقده غم بگسلد\r\nنی چنان کز کثرت تحریر و تکرار نغم\r\nدر میان هر دو لفظش از غزل دم بگسلد\r\nهر چه بربندد به هم ناظم به صد خون جگر\r\nاو ز ناهنجاری الحانش از هم بگسلد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>مطرب خوش لهجه را حسن ادا باید نخست</p></div>\r\n<div class=\"m2\"><p>تا دمش از رشته جان عقده غم بگسلد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نی چنان کز کثرت تحریر و تکرار نغم</p></div>\r\n<div class=\"m2\"><p>در میان هر دو لفظش از غزل دم بگسلد</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>هر چه بربندد به هم ناظم به صد خون جگر</p></div>\r\n<div class=\"m2\"><p>او ز ناهنجاری الحانش از هم بگسلد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

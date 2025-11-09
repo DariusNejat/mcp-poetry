@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987611,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر جا گذرم نوای عشقت شنوم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر جا که می‌روم، صدای عشق تو را می‌شنوم و در هر موقعیتی که قرار می‌گیرم، ندا و پیام عشق تو به گوشم می‌رسد."
+        },
+        {
+            "id": 2987610,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر خوان بلا صلای عشقت شنوم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987609,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در دشت روم نفیر درد تو کشم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در دشت روم صدای درد تو را بلند فریاد می‌زنم و به کوه می‌روم تا صدای عشق تو را بشنوم."
+        },
+        {
+            "id": 2987608,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با کوه آیم صدای عشقت شنوم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351621,
+            "poemId": 79708,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ایعشقتشنوم",
+            "plainText": "هر جا گذرم نوای عشقت شنوم\r\nبر خوان بلا صلای عشقت شنوم\r\nدر دشت روم نفیر درد تو کشم\r\nبا کوه آیم صدای عشقت شنوم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر جا گذرم نوای عشقت شنوم</p></div>\r\n<div class=\"m2\"><p>بر خوان بلا صلای عشقت شنوم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در دشت روم نفیر درد تو کشم</p></div>\r\n<div class=\"m2\"><p>با کوه آیم صدای عشقت شنوم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

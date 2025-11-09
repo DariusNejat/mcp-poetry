@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3004376,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سرخ زنبوری بر مگس عسل زور آورد تا وی را طعمه خود سازد، به زاری در آمد که با وجود این همه شهد و عسل مرا چه قدر و محل که آن را بگذاری و به من رغبت آری؟ زنبور گفت: اگر آن شهد است تو شهد را کانی و اگر آن عسل، تو سرچشمه آنی.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: یک زنبور سرخ بر مگس عسل فشار آورد تا او را شکار کند. مگس با ناراحتی گفت: با وجود این همه شهد و عسل، من چه ارزشی دارم که تو آن را رها کرده و به من توجه کنی؟ زنبور پاسخ داد: اگر آن شهد است، تو منبع آن هستی و اگر آن عسل است، تو خود منبع آن شهد هستی."
+        },
+        {
+            "id": 3004375,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای خوش آن مرد حقیقت که ز پیغام و سلام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مردی که به حقیقت و معانی عمیق توجه دارد، از پیام‌ها و سلام‌ها می‌گذرد و به سمت شهد شیرین وصال می‌رود."
+        },
+        {
+            "id": 3004374,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رو بتابد به سوی مایده وصل رود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3004373,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اصل چون روی نماید ز پس پرده فرع",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی واقعیت اصلی نمایان شود، جزئیات و فرعیات به خودی خود اهمیتشان را از دست می‌دهند و به اصل توجه می‌شود."
+        },
+        {
+            "id": 3004372,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فرع را باز گذارد به سر اصل رود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364333,
+            "poemId": 83869,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "صلرود",
+            "plainText": "ای خوش آن مرد حقیقت که ز پیغام و سلام\r\nرو بتابد به سوی مایده وصل رود\r\nاصل چون روی نماید ز پس پرده فرع\r\nفرع را باز گذارد به سر اصل رود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای خوش آن مرد حقیقت که ز پیغام و سلام</p></div>\r\n<div class=\"m2\"><p>رو بتابد به سوی مایده وصل رود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اصل چون روی نماید ز پس پرده فرع</p></div>\r\n<div class=\"m2\"><p>فرع را باز گذارد به سر اصل رود</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

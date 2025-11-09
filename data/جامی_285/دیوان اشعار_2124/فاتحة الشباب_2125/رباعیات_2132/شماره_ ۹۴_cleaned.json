@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987629,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر دم غم آن ماه چگل می گویم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر لحظه از اندوه آن چهره زیبا سخن می‌گویم و از بی‌مهری آن خورشید دل‌شکن یاد می‌کنم."
+        },
+        {
+            "id": 2987628,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بی مهری آن مهر گسل می گویم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987627,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون محرم رازی به جهان یافت نشد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچ کس را که بتوانم راز دل را با او در میان بگذارم، نیافتم. به همین دلیل، با کاغذ و قلم احساسات و مشکلات خود را بیان می‌کنم."
+        },
+        {
+            "id": 2987626,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با کاغذ و خامه درد دل می گویم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351626,
+            "poemId": 79713,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لمیگویم",
+            "plainText": "هر دم غم آن ماه چگل می گویم\r\nبی مهری آن مهر گسل می گویم\r\nچون محرم رازی به جهان یافت نشد\r\nبا کاغذ و خامه درد دل می گویم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر دم غم آن ماه چگل می گویم</p></div>\r\n<div class=\"m2\"><p>بی مهری آن مهر گسل می گویم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چون محرم رازی به جهان یافت نشد</p></div>\r\n<div class=\"m2\"><p>با کاغذ و خامه درد دل می گویم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

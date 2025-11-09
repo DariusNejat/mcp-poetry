@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2996490,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یکی خمسه ارسال کردم که خامه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من پنج نامه فرستادم، که قلم به اندازه پای خود برای نوشتن آنها به هم بافته شده است."
+        },
+        {
+            "id": 2996489,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو پا بهر تسوید او سوده تارک",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996488,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پی بهره گیری ز خوان کرامت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای بهره‌برداری از خوان نعمت الهی، این پنج چیز مبارک را در دست داشته باش."
+        },
+        {
+            "id": 2996487,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به کف بادت این خمسه خمس المبارک",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352318,
+            "poemId": 80343,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 22,
+            "ganjoorMetre": {
+                "id": 22,
+                "urlSlug": null,
+                "rhythm": "فعولن فعولن فعولن فعولن (متقارب مثمن سالم)",
+                "name": null,
+                "description": null,
+                "verseCount": 12367
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ارک",
+            "plainText": "یکی خمسه ارسال کردم که خامه\r\nچو پا بهر تسوید او سوده تارک\r\nپی بهره گیری ز خوان کرامت\r\nبه کف بادت این خمسه خمس المبارک",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یکی خمسه ارسال کردم که خامه</p></div>\r\n<div class=\"m2\"><p>چو پا بهر تسوید او سوده تارک</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>پی بهره گیری ز خوان کرامت</p></div>\r\n<div class=\"m2\"><p>به کف بادت این خمسه خمس المبارک</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

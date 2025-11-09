@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001960,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای خوانده به عزم رفتن افسون همه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای کسی که به خیال رفتن دو دستت را به افسون گرفته‌اند، غمت در دل و برون از دل تو را احاطه کرده است."
+        },
+        {
+            "id": 3001961,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بگرفته غمت درون و بیرون همه",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001946,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ما زنده به آنیم که بازآیی زود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ما منتظر بازگشت تو هستیم و اگر دیر بیایی، عذاب آن بر دوش تو خواهد بود."
+        },
+        {
+            "id": 3001945,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر دیر آیی به گردنت خون همه",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352835,
+            "poemId": 80753,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ونهمه",
+            "plainText": "ای خوانده به عزم رفتن افسون همه\r\nبگرفته غمت درون و بیرون همه\r\nما زنده به آنیم که بازآیی زود\r\nگر دیر آیی به گردنت خون همه",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای خوانده به عزم رفتن افسون همه</p></div>\r\n<div class=\"m2\"><p>بگرفته غمت درون و بیرون همه</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ما زنده به آنیم که بازآیی زود</p></div>\r\n<div class=\"m2\"><p>گر دیر آیی به گردنت خون همه</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

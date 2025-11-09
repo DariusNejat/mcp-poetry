@@ -1,0 +1,136 @@
+{
+    "verses": [
+        {
+            "id": 2258562,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مر تو را چون دو کار پیش آید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی که دو کار بر تو پیش می‌آید و نمی‌دانی کدام یک را باید انتخاب کنی، در واقع در وضعیت دشواری قرار داری."
+        },
+        {
+            "id": 2258547,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که ندانی کدام باید کرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258548,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر چه در وی مظنهٔ خطرست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر چیزی که ممکن است برای تو خطر ایجاد کند، باید از آن دوری کنی و خود را از آن محروم کنی."
+        },
+        {
+            "id": 2258549,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آنت بر خود حرام باید کرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258550,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وانکه بی‌خوف و بی‌خطر باشد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که بدون ترس و خطر احساس آرامش کند، باید در همان حالت به اقدام و عمل بپردازد."
+        },
+        {
+            "id": 2258551,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به همانت قیام باید کرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143182,
+            "poemId": 28110,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "امبایدکرد",
+            "plainText": "مر تو را چون دو کار پیش آید\r\nکه ندانی کدام باید کرد\r\nهر چه در وی مظنه خطرست\r\nآنت بر خود حرام باید کرد\r\nوانکه بی خوف و بی خطر باشد\r\nبه همانت قیام باید کرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>مر تو را چون دو کار پیش آید</p></div>\r\n<div class=\"m2\"><p>که ندانی کدام باید کرد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هر چه در وی مظنهٔ خطرست</p></div>\r\n<div class=\"m2\"><p>آنت بر خود حرام باید کرد</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>وانکه بی‌خوف و بی‌خطر باشد</p></div>\r\n<div class=\"m2\"><p>به همانت قیام باید کرد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31514457,
+                    "poemId": 28110,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 67,
+                    "relationOrder": 1,
+                    "poetName": "کمال‌الدین اسماعیل",
+                    "poetImageUrl": "/api/ganjoor/poet/image/kamal.gif",
+                    "fullUrl": "/kamal/ghetek/sh108",
+                    "fullTitle": "کمال‌الدین اسماعیل » قطعات » شمارهٔ ۱۰۷ - ایضا له",
+                    "htmlExcerpt": "<p>چون محرّم رسید و عاشورا</p>\r\n<p>خنده بر لب حرام باید کرد</p>\r\n<p>وز پی ماتم حسین علی</p>\r\n<p>گریه از ابر وام باید کرد</p>\r\n<p>لعنت دشمنانش باید گفت</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 72903,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

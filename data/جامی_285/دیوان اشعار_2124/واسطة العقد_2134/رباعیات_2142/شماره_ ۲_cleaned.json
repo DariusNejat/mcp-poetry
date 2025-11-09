@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3001912,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از ساحت دل گرد ریا رفتن به",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل را از آلودگی‌های ناپسند دور کردن و سپس به ستایش و شکرگزاری خداوند پرداخته و ارزش‌های والا را در دل جای دادن."
+        },
+        {
+            "id": 3001913,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وانگه گهر حمد و ثنا سفتن به",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001914,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لیکن چو زبان علم ازان کوتاه است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اما وقتی که زبان علم به اندازه کافی توانمند نیست، باید بگوییم: «پاکی تو برتر است و ما هیچ علمی نداریم»."
+        },
+        {
+            "id": 3001915,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "«سبحانک لا علم لنا» گفتن به",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352823,
+            "poemId": 80741,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فتنبه",
+            "plainText": "از ساحت دل گرد ریا رفتن به\r\nوانگه گهر حمد و ثنا سفتن به\r\nلیکن چو زبان علم ازان کوتاه است\r\nسبحانک لا علم لنا گفتن به",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از ساحت دل گرد ریا رفتن به</p></div>\r\n<div class=\"m2\"><p>وانگه گهر حمد و ثنا سفتن به</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>لیکن چو زبان علم ازان کوتاه است</p></div>\r\n<div class=\"m2\"><p>«سبحانک لا علم لنا» گفتن به</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 494081,
+                    "poemId": 80741,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 106,
+                    "relationOrder": 1,
+                    "poetName": "ابن یمین",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ebneyamin.gif",
+                    "fullUrl": "/ebneyamin/divan/robaee/sh596",
+                    "fullTitle": "ابن یمین » دیوان اشعار » رباعیات » شمارهٔ ۵۹۶",
+                    "htmlExcerpt": "<p>دائم سخن از صدق و صفا گفتن به</p>\r\n<p>وز دامن دل گرد هوا رفتن به</p>\r\n<p>از هر چه خردمند گزیند بجهان</p>\r\n<p>کم خوردن و کم خفتن و کم گفتن به</p>",
+                    "targetPoemId": 94362,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

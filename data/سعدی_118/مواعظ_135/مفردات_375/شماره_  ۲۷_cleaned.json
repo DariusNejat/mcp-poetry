@@ -1,0 +1,67 @@
+{
+    "verses": [
+        {
+            "id": 2260208,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بشنو که من نصیحت پیران شنیده‌ام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به حرف‌های من گوش کن، چرا که من توصیه‌های بزرگ‌ترها را شنیده‌ام. قبل از تو انسان‌هایی بوده‌اند و بعد از تو هم همچنان خواهند بود."
+        },
+        {
+            "id": 2260193,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پیش از تو خلق بوده و بعد از تو بوده‌اند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146789,
+            "poemId": 31571,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "پیشازتوخلقبودهوبعدازتوبودهاند",
+            "plainText": "بشنو که من نصیحت پیران شنیده ام\r\nپیش از تو خلق بوده و بعد از تو بوده اند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بشنو که من نصیحت پیران شنیده‌ام</p></div>\r\n<div class=\"m2\"><p>پیش از تو خلق بوده و بعد از تو بوده‌اند</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2258580,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "من هرگز آب چاه ندیدم چنین مداد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من هرگز چنین خطی را ندیده‌ام که با یک قلم بر روی صفحه‌ای کشیده شده باشد و به طوری زیبا و با کیفیت باشد که به عنوان یک اثر هنری قابل توجه باشد."
+        },
+        {
+            "id": 2258565,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر یک ورق نویس که بر هفت بگذرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258581,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نی نی ورق چه باشد و کیمخت گوسفند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در این متن به تفاوت‌ها و ناهماهنگی‌ها اشاره شده است. چیزهایی که به یکدیگر مربوط نیستند یا در یک سطح قرار ندارند، نمی‌توانند یکدیگر را درک کنند یا با هم رقابت کنند. به طور کلی، این بیان نشان‌دهنده این است که هر چیزی در جایگاه و متناسب با خود قرار دارد و نمی‌توان انتظار داشت که چیزهای نامتناسب یکدیگر را در زمینه‌ای مشترک قرار دهند."
+        },
+        {
+            "id": 2258564,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از چرم گاو از سپر جفت بگذرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143181,
+            "poemId": 28109,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فتبگذرد",
+            "plainText": "من هرگز آب چاه ندیدم چنین مداد\r\nبر یک ورق نویس که بر هفت بگذرد\r\nنی نی ورق چه باشد و کیمخت گوسفند\r\nاز چرم گاو از سپر جفت بگذرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>من هرگز آب چاه ندیدم چنین مداد</p></div>\r\n<div class=\"m2\"><p>بر یک ورق نویس که بر هفت بگذرد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نی نی ورق چه باشد و کیمخت گوسفند</p></div>\r\n<div class=\"m2\"><p>از چرم گاو از سپر جفت بگذرد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

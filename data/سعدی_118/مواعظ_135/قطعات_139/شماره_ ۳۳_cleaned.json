@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2259012,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواست تا عیبم کند پروردهٔ بیگانگان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: او می‌خواست عیب و نقصم را بیان کند، اما خود تنومند شده است در حالی که من از فقر و نداری لاغر و ضعیف شدم."
+        },
+        {
+            "id": 2259013,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لاغری بر من گرفت آن کز گدایی فربهست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259014,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گرچه درویشم بحمدالله مخنث نیستم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: با وجود اینکه من بی‌پول و درویش هستم، ولی خوشحالم که مرد هستم. حتی اگر شیر ضعیف و ناتوان شود، باز هم از یک سگ بهتر است."
+        },
+        {
+            "id": 2259015,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شیر اگر مفلوج باشد همچنان از سگ بهست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143152,
+            "poemId": 28080,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "بهست",
+            "plainText": "خواست تا عیبم کند پرورده بیگانگان\r\nلاغری بر من گرفت آن کز گدایی فربهست\r\nگرچه درویشم بحمدالله مخنث نیستم\r\nشیر اگر مفلوج باشد همچنان از سگ بهست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خواست تا عیبم کند پروردهٔ بیگانگان</p></div>\r\n<div class=\"m2\"><p>لاغری بر من گرفت آن کز گدایی فربهست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گرچه درویشم بحمدالله مخنث نیستم</p></div>\r\n<div class=\"m2\"><p>شیر اگر مفلوج باشد همچنان از سگ بهست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

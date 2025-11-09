@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002112,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا ما ره تسبیح و ثنا می پوییم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ما در راه ستایش و ذکر نام تو قدم برمی‌داریم و با تمام وجود می‌گوییم: «پاکی برای توست، ما هیچ دانشی نداریم»."
+        },
+        {
+            "id": 3002093,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "«سبحانک لاعلم لنا» می گوییم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001910,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لوح طلب از حرف دعا می شوییم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ما درخواستی که داریم را با کلمات دعا پاک می‌کنیم، زیرا آنچه بیان می‌کنیم، متناسب با خواسته‌های ماست."
+        },
+        {
+            "id": 3001911,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون درخور ماست آنچه ما می گوییم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352822,
+            "poemId": 80740,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "امیگوییم",
+            "plainText": "تا ما ره تسبیح و ثنا می پوییم\r\nسبحانک لاعلم لنا می گوییم\r\nلوح طلب از حرف دعا می شوییم\r\nچون درخور ماست آنچه ما می گوییم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا ما ره تسبیح و ثنا می پوییم</p></div>\r\n<div class=\"m2\"><p>«سبحانک لاعلم لنا» می گوییم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>لوح طلب از حرف دعا می شوییم</p></div>\r\n<div class=\"m2\"><p>چون درخور ماست آنچه ما می گوییم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

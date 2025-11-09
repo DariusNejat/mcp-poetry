@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002170,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یارب برهان ز قید اسباب مرا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: پروردگارا، مرا از بند و زنجیر دنیا و وابستگی به قدرت‌ها آزاد کن."
+        },
+        {
+            "id": 3002169,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز ربقه بندگی ارباب مرا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002177,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر دولت یافت را نیم شایسته",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر کسی به نعمتی دست یافت، نگذار او را از درد و رنجی که نمی‌توان یافت محروم کنی."
+        },
+        {
+            "id": 3002168,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "محروم مکن ز درد نایاب مرا",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352898,
+            "poemId": 80816,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ابمرا",
+            "plainText": "یارب برهان ز قید اسباب مرا\r\nوز ربقه بندگی ارباب مرا\r\nگر دولت یافت را نیم شایسته\r\nمحروم مکن ز درد نایاب مرا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یارب برهان ز قید اسباب مرا</p></div>\r\n<div class=\"m2\"><p>وز ربقه بندگی ارباب مرا</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر دولت یافت را نیم شایسته</p></div>\r\n<div class=\"m2\"><p>محروم مکن ز درد نایاب مرا</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

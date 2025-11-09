@@ -1,0 +1,86 @@
+{
+    "verses": [
+        {
+            "id": 2259592,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یا اسعد الناس جدا ما سعی قدم",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: این بیت به این معناست که افراد خوشبخت تنها کسانی هستند که تلاش و اقدامشان به سوی تو، تنها با اراده خداوند برای خوشبختی آن‌ها همراه است. به عبارتی، سعادت و خوشبختی انسان‌ها در دست خداوند است و فقط اوست که می‌تواند موجب موفقیت و پیشرفت آن‌ها شود."
+        },
+        {
+            "id": 2259593,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "الیک الا اراد الله اسعاده",
+            "languageId": 2,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259594,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لا یطلب الخیر الا من معادنه",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: خیر و نیکی تنها از افرادی با قابلیت‌ها و ویژگی‌های مناسب به دست می‌آید و تو که صاحب خوبی هستی، باید بر این ویژگی‌ها پافشاری کنی."
+        },
+        {
+            "id": 2259595,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و انت صاحب خیر الزم العاده",
+            "languageId": 2,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143289,
+            "poemId": 28218,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": null,
+            "ganjoorMetre": null,
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "عاده",
+            "plainText": "یا اسعد الناس جدا ما سعی قدم\r\nالیک الا اراد الله اسعاده\r\nلا یطلب الخیر الا من معادنه\r\nو انت صاحب خیر الزم العاده",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یا اسعد الناس جدا ما سعی قدم</p></div>\r\n<div class=\"m2\"><p>الیک الا اراد الله اسعاده</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>لا یطلب الخیر الا من معادنه</p></div>\r\n<div class=\"m2\"><p>و انت صاحب خیر الزم العاده</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": "ar",
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

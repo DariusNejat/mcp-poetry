@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2996259,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جامیا تا به کی غم مهمان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای دل، تا چه زمانی برای غم مهمانان خود ناراحت و غمگین هستی؟ بهتر است به فکر غم‌های خودت باشی و به آنها رسیدگی کنی."
+        },
+        {
+            "id": 2996258,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "می خوری غم برای خود می خور",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996257,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر کسی گو مواید نعمت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر فردی باید از نعمت‌هایی که خداوند برایش فراهم کرده، بهره‌برداری کند."
+        },
+        {
+            "id": 2996256,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از سماط خدای خود می خور",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996255,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نخورد گر به خانه ات روزی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر روزی به خانه‌ات نرسد، برو و در خانه خودت از آن بهره ببر."
+        },
+        {
+            "id": 2996254,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گو رو و در سرای خود می خور",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352299,
+            "poemId": 80324,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ایخودمیخور",
+            "plainText": "جامیا تا به کی غم مهمان\r\nمی خوری غم برای خود می خور\r\nهر کسی گو مواید نعمت\r\nاز سماط خدای خود می خور\r\nنخورد گر به خانه ات روزی\r\nگو رو و در سرای خود می خور",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>جامیا تا به کی غم مهمان</p></div>\r\n<div class=\"m2\"><p>می خوری غم برای خود می خور</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هر کسی گو مواید نعمت</p></div>\r\n<div class=\"m2\"><p>از سماط خدای خود می خور</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>نخورد گر به خانه ات روزی</p></div>\r\n<div class=\"m2\"><p>گو رو و در سرای خود می خور</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

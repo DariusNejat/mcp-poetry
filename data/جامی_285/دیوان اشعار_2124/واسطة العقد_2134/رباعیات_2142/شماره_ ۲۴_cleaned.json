@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001834,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روزی بینی مرا به خاک افتاده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: یک روز مرا خواهی دید که به زمین افتاده‌ام و از زخم مرگ، سینه‌ام در هم شکسته است."
+        },
+        {
+            "id": 3001833,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز تیغ اجل به سینه چاک افتاده",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001824,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جان روی به عالم بقا آورده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: روح به دنیای جاودانگی روی آورده، در حالی که جسم بر بستر مرگ افتاده است."
+        },
+        {
+            "id": 3001818,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تن بر سر بستر هلاک افتاده",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352845,
+            "poemId": 80763,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اکافتاده",
+            "plainText": "روزی بینی مرا به خاک افتاده\r\nوز تیغ اجل به سینه چاک افتاده\r\nجان روی به عالم بقا آورده\r\nتن بر سر بستر هلاک افتاده",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>روزی بینی مرا به خاک افتاده</p></div>\r\n<div class=\"m2\"><p>وز تیغ اجل به سینه چاک افتاده</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>جان روی به عالم بقا آورده</p></div>\r\n<div class=\"m2\"><p>تن بر سر بستر هلاک افتاده</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

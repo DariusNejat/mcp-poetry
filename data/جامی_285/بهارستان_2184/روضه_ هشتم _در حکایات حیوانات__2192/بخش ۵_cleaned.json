@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3004302,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روباه را گفتند: هیچ توانی که صد دینار بستانی و پیغامی به سگان ده رسانی؟ گفت: والله مزدی فراوان است اما در این معامله خطر جان است.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: روباه را پرسیدند که آیا می‌تواند صد دینار بگیرد و پیغامی را به سگان برساند؟ او پاسخ داد: به خدا، مبلغ زیادی است، اما در این کار خطر جانم وجود دارد."
+        },
+        {
+            "id": 3004301,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از سفله نیل مکرمت امید داشتن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: انتظار داشتن از انسان‌های پست و بی‌مقدار، مانند این است که بخواهیم یک کشتی را در میان امواج طوفانی به باد بسپریم."
+        },
+        {
+            "id": 3004300,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کشتی به موج لجه حرمان فکندن است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3004299,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پیش عدو زبون شدن از میل مال و جاه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: پیش دشمن به ذلت افتادن به خاطر تمایل به مال و مقام، خود را در معرض خطر جان قرار دادن است."
+        },
+        {
+            "id": 3004298,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خود را به ورطه خطر جان فکندن است",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364316,
+            "poemId": 83860,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انفکندناست",
+            "plainText": "از سفله نیل مکرمت امید داشتن\r\nکشتی به موج لجه حرمان فکندن است\r\nپیش عدو زبون شدن از میل مال و جاه\r\nخود را به ورطه خطر جان فکندن است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از سفله نیل مکرمت امید داشتن</p></div>\r\n<div class=\"m2\"><p>کشتی به موج لجه حرمان فکندن است</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>پیش عدو زبون شدن از میل مال و جاه</p></div>\r\n<div class=\"m2\"><p>خود را به ورطه خطر جان فکندن است</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

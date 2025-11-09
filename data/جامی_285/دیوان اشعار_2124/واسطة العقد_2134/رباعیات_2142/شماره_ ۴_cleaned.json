@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001920,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روشن گهری که جان پاکان سفته ست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: روشنایی و حقیقتی که افراد پاک و با اصل به دنبال آن هستند، از غفلت و خواب آلودگی کسانی که در خواب هستند، دور شده است."
+        },
+        {
+            "id": 3001921,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گرد غفلت ز خوابناکان رفته ست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001922,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کان الله ولا شی ء معه گفت یکی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خداوند بود و هیچ چیزی همراه او نبود، یکی می‌گوید و دیگری می‌گوید، اکنون هم همان‌طور است که در گذشته گفته شده است."
+        },
+        {
+            "id": 3001923,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وان دیگری الان کما کان گفته ست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352825,
+            "poemId": 80743,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فتهست",
+            "plainText": "روشن گهری که جان پاکان سفته ست\r\nگرد غفلت ز خوابناکان رفته ست\r\nکان الله ولا شی ء معه گفت یکی\r\nوان دیگری الان کما کان گفته ست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>روشن گهری که جان پاکان سفته ست</p></div>\r\n<div class=\"m2\"><p>گرد غفلت ز خوابناکان رفته ست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کان الله ولا شی ء معه گفت یکی</p></div>\r\n<div class=\"m2\"><p>وان دیگری الان کما کان گفته ست</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2987584,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صد تیغ جفا زدی و راندی ز درم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تو با بی‌رحمی و سختی بسیار مرا راندی و از درم بیرون کردی، حالا چرا از دست رفتن خودت گله‌مندی می‌کنی؟"
+        },
+        {
+            "id": 2987583,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وانگه گله می کنی که رفتی ز برم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987582,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با این همه خاک باد بر فرق سرم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: با وجود تمام دشواری‌ها و مشکلاتی که دارم، با این حال اگر وفای تو را فراموش نکنم و به آن پایبند بمانم، هیچ چیز نمی‌تواند بر من تاثیر بگذارد."
+        },
+        {
+            "id": 2987581,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر عهد و وفای تو به پایان نبرم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351676,
+            "poemId": 79763,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "برم",
+            "plainText": "صد تیغ جفا زدی و راندی ز درم\r\nوانگه گله می کنی که رفتی ز برم\r\nبا این همه خاک باد بر فرق سرم\r\nگر عهد و وفای تو به پایان نبرم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>صد تیغ جفا زدی و راندی ز درم</p></div>\r\n<div class=\"m2\"><p>وانگه گله می کنی که رفتی ز برم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>با این همه خاک باد بر فرق سرم</p></div>\r\n<div class=\"m2\"><p>گر عهد و وفای تو به پایان نبرم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488291,
+                    "poemId": 79763,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 144,
+                    "relationOrder": 1,
+                    "poetName": "سید حسن غزنوی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/hasan.gif",
+                    "fullUrl": "/hasan/divan/robaee/sh127",
+                    "fullTitle": "سید حسن غزنوی » دیوان اشعار » رباعیات » شمارهٔ ۱۲۷",
+                    "htmlExcerpt": "<p>نی یاد کند یار ز رنج سفرم</p>\r\n<p>نی نامه نویسد و نه پرسد خبرم</p>\r\n<p>گر دارد ازین هزار باره بترم</p>\r\n<p>هرگز گله دوست به دشمن نبرم</p>",
+                    "targetPoemId": 116581,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 488292,
+                    "poemId": 79763,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 117,
+                    "relationOrder": 2,
+                    "poetName": "اوحدالدین کرمانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhad.gif",
+                    "fullUrl": "/ouhad/robaee/bab4/sh19",
+                    "fullTitle": "اوحدالدین کرمانی » دیوان رباعیات » الباب الرابع: فی الطهارة و تهذیب النفس و معارفها و ما یلیق بها عن ترک الشهوات » شمارهٔ ۱۹",
+                    "htmlExcerpt": "<p>چون یک نفس از وجود خود برگذرم</p>\r\n<p>خود را به دمی هزار منزل بُبَرم</p>\r\n<p>پس باز به یک نظر که با خود نگرم</p>\r\n<p>یک ساعته راه را به سالی سپَرم</p>",
+                    "targetPoemId": 98018,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 488293,
+                    "poemId": 79763,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 5,
+                    "relationOrder": 3,
+                    "poetName": "مولانا",
+                    "poetImageUrl": "/api/ganjoor/poet/image/moulavi.gif",
+                    "fullUrl": "/moulavi/shams/robaeesh/sh1144",
+                    "fullTitle": "مولانا » دیوان شمس » رباعیات » رباعی شمارهٔ ۱۱۴۴",
+                    "htmlExcerpt": "<p>امروز همه روز به پیش نظرم</p>\r\n<p>او بود از آن خراب و زیر و زبرم</p>\r\n<p>از غایت حاضری چنین مهجورم</p>\r\n<p>وز قوت آن بیخبری بیخبرم</p>",
+                    "targetPoemId": 30602,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

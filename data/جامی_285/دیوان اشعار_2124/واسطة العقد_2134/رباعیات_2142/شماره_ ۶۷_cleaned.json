@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3002023,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "این نسخه کزو عهد کهن شد تازه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این نسخه که از زمان‌های قدیم به جا مانده، اکنون تازه و نو شده و هر جا که برود، سر و صدا و شهرتش به گوش می‌رسد."
+        },
+        {
+            "id": 3002024,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وافتاد به هر مقام ازو آوازه",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002025,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جلدش باد از ادیم فیروزه چرخ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این بیت به توصیف زیبایی و شکوه یک موجود یا شیء می‌پردازد که پوششی زیبا و باارزش دارد. پوشش آن به رنگ فیروزه‌ای است و به نحوی خوش ساخت و متقارن به نظر می‌رسد. همچنین در این توصیف به جذابیت هایی اشاره شده که به مانند رشته‌های تابیده شده نور خورشید، در هم تنیده و جالب توجه هستند."
+        },
+        {
+            "id": 3002026,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز تافته رشته های خور شیرازه",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352888,
+            "poemId": 80806,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ازه",
+            "plainText": "این نسخه کزو عهد کهن شد تازه\r\nوافتاد به هر مقام ازو آوازه\r\nجلدش باد از ادیم فیروزه چرخ\r\nوز تافته رشته های خور شیرازه",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>این نسخه کزو عهد کهن شد تازه</p></div>\r\n<div class=\"m2\"><p>وافتاد به هر مقام ازو آوازه</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>جلدش باد از ادیم فیروزه چرخ</p></div>\r\n<div class=\"m2\"><p>وز تافته رشته های خور شیرازه</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 494796,
+                    "poemId": 80806,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 97,
+                    "relationOrder": 1,
+                    "poetName": "اسیری لاهیجی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/asiri.gif",
+                    "fullUrl": "/asiri/divan/robaee/sh67",
+                    "fullTitle": "اسیری لاهیجی » دیوان اشعار » رباعیات » شمارهٔ ۶۷",
+                    "htmlExcerpt": "<p>ذاتست و صفات بیحد و اندازه</p>\r\n<p>از وصف تو عالمی پر از آوازه</p>\r\n<p>هر ذره ز تو بوصف خاصی مخصوص</p>\r\n<p>برحسن تو خاص گلرخان تازه</p>",
+                    "targetPoemId": 91393,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

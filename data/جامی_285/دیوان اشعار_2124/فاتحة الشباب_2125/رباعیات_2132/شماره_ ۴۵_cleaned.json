@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2987209,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دلخسته و سینه چاک می باید شد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: باید دل شکسته و آماده تحمل درد شد و از وجود خود کاسته و برطرف کرد."
+        },
+        {
+            "id": 2987208,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز هستی خویش پاک می باید شد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987207,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن به که به خود خاک شویم اول کار",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بهتر است که در آغاز کار به خضوع و humildity روی بیاوریم، چرا که در پایان کار همه ما به خاک برخواهیم گشت."
+        },
+        {
+            "id": 2987206,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون آخر کار خاک می باید شد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351577,
+            "poemId": 79664,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اکمیبایدشد",
+            "plainText": "دلخسته و سینه چاک می باید شد\r\nوز هستی خویش پاک می باید شد\r\nآن به که به خود خاک شویم اول کار\r\nچون آخر کار خاک می باید شد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دلخسته و سینه چاک می باید شد</p></div>\r\n<div class=\"m2\"><p>وز هستی خویش پاک می باید شد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>آن به که به خود خاک شویم اول کار</p></div>\r\n<div class=\"m2\"><p>چون آخر کار خاک می باید شد</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 487511,
+                    "poemId": 79664,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 26,
+                    "relationOrder": 1,
+                    "poetName": "ابوسعید ابوالخیر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/abusaeed.gif",
+                    "fullUrl": "/abusaeed/robaee-aa/sh223",
+                    "fullTitle": "ابوسعید ابوالخیر » رباعیات نقل شده از ابوسعید از دیگر شاعران » رباعی شمارهٔ ۲۲۳",
+                    "htmlExcerpt": "<p>دلخسته و سینه چاک می‌باید شد</p>\r\n<p>وز هستی خویش پاک می‌باید شد</p>\r\n<p>آن به که به خود پاک شویم اول کار</p>\r\n<p>چون آخر کار خاک می‌باید شد</p>",
+                    "targetPoemId": 20731,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 487512,
+                    "poemId": 79664,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 67,
+                    "relationOrder": 2,
+                    "poetName": "کمال‌الدین اسماعیل",
+                    "poetImageUrl": "/api/ganjoor/poet/image/kamal.gif",
+                    "fullUrl": "/kamal/robaeek-kamal/sh307",
+                    "fullTitle": "کمال‌الدین اسماعیل » رباعیات » شمارهٔ ۳۰۷",
+                    "htmlExcerpt": "<p>آلوده مشو که پاک می باید شد</p>\r\n<p>ماسای که دردناک می باید شد</p>\r\n<p>از باد چو آتش ار بری سر فلک</p>\r\n<p>چون آب بزیر خاک می باید شد</p>",
+                    "targetPoemId": 72044,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,67 @@
+{
+    "verses": [
+        {
+            "id": 2260079,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای پیک نامه بر که خبر می‌بری به دوست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای پیام‌آور نامه که خبری به دوست می‌بری، ای کاش اگر من جای تو بودم، فرستاده می‌شدم."
+        },
+        {
+            "id": 2260080,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یا لیت اگر به جای تو من بودمی رسول",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146815,
+            "poemId": 31597,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یالیتاگربهجایتومنبودمیرسول",
+            "plainText": "ای پیک نامه بر که خبر می بری به دوست\r\nیا لیت اگر به جای تو من بودمی رسول",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای پیک نامه بر که خبر می‌بری به دوست</p></div>\r\n<div class=\"m2\"><p>یا لیت اگر به جای تو من بودمی رسول</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

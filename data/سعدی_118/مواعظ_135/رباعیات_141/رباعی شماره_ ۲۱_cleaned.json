@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2256455,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عنقا بشد و فر هماییش بماند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: عنقای mythical و افسانه‌ای پرنده‌ای است که به دنبال آن رفاه و شکوه پادشاهی باقی می‌ماند. این به این معناست که اگرچه چیزهای بزرگ و زیبا از دست می‌روند، اما نشانه‌های قدرت و بزرگی هنوز باقی می‌ماند."
+        },
+        {
+            "id": 2256454,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زیبندهٔ تخت پادشاییش بماند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256465,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر مه بگرفت صبح صادق بدمید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر ماه غروب کند، صبح روشن باز هم خواهد دمید و حتی اگر شمعی خاموش شود، نورش همچنان باقی خواهد ماند."
+        },
+        {
+            "id": 2256480,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ور شمع برفت روشناییش بماند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 102093,
+            "poemId": 10620,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اییشبماند",
+            "plainText": "عنقا بشد و فر هماییش بماند\r\nزیبنده تخت پادشاییش بماند\r\nگر مه بگرفت صبح صادق بدمید\r\nور شمع برفت روشناییش بماند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>عنقا بشد و فر هماییش بماند</p></div>\r\n<div class=\"m2\"><p>زیبندهٔ تخت پادشاییش بماند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر مه بگرفت صبح صادق بدمید</p></div>\r\n<div class=\"m2\"><p>ور شمع برفت روشناییش بماند</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

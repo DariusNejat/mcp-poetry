@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985626,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بود شاها رعیت آن خزینه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شاه، رعیت را مانند خزینه‌ای می‌بیند که در آن گنج‌های پنهان و ارزشمند وجود دارد."
+        },
+        {
+            "id": 2985625,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که در وی گنج های زر دفینه است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985624,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عوان چون مالشان دزدیده گیرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی دارایی و مال مردم به سرقت می‌رود، ببر به دزدی که این کار را کرده، دستش را بگیر."
+        },
+        {
+            "id": 2985623,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ببر دستش که دزد آن خزینه است",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351262,
+            "poemId": 79552,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 14,
+            "ganjoorMetre": {
+                "id": 14,
+                "urlSlug": null,
+                "rhythm": "مفتعلن فاعلات مفتعلن فع (منسرح مثمن مطوی منحور)",
+                "name": null,
+                "description": null,
+                "verseCount": 11485
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ینهاست",
+            "plainText": "بود شاها رعیت آن خزینه\r\nکه در وی گنج های زر دفینه است\r\nعوان چون مالشان دزدیده گیرد\r\nببر دستش که دزد آن خزینه است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بود شاها رعیت آن خزینه</p></div>\r\n<div class=\"m2\"><p>که در وی گنج های زر دفینه است</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>عوان چون مالشان دزدیده گیرد</p></div>\r\n<div class=\"m2\"><p>ببر دستش که دزد آن خزینه است</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

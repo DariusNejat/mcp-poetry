@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002083,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در دایره وفا نیی یک ساعت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در دایره وفا، حتی یک لحظه هم از رفتار وفادارانه خارج نمی‌شوی و همچنین حتی یک لحظه هم از رفتار بی‌رحمانه دور نمی‌مانی."
+        },
+        {
+            "id": 3002084,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بی داعیه جفا نیی یک ساعت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002085,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر از نظرم جدا شدی باکی نیست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر از نظر من دور شوی، مهم نیست؛ چون تو از دل من یک لحظه هم دور نشده‌ای."
+        },
+        {
+            "id": 3002086,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون از دل من جدا نیی یک ساعت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352875,
+            "poemId": 80793,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انیییکساعت",
+            "plainText": "در دایره وفا نیی یک ساعت\r\nبی داعیه جفا نیی یک ساعت\r\nگر از نظرم جدا شدی باکی نیست\r\nچون از دل من جدا نیی یک ساعت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>در دایره وفا نیی یک ساعت</p></div>\r\n<div class=\"m2\"><p>بی داعیه جفا نیی یک ساعت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر از نظرم جدا شدی باکی نیست</p></div>\r\n<div class=\"m2\"><p>چون از دل من جدا نیی یک ساعت</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

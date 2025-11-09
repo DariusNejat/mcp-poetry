@@ -1,0 +1,135 @@
+{
+    "verses": [
+        {
+            "id": 2260044,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دوام دولت اندر حق شناسی‌ست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: پایداری و بقای حکومت به شکرگزاری و حق‌شناسی بستگی دارد، در حالی که از دست دادن نعمت‌ها به خاطر ناسپاسی و بی‌توجهی به آن‌ها اتفاق می‌افتد."
+        },
+        {
+            "id": 2260042,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زوال نعمت اندر ناسپاسی است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2260023,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگر فضل خدا بر خود بدانی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر نعمت‌های خداوند را در زندگی‌ات شکرگزاری کنی، آن نعمت‌ها همیشه و همیشگی در کنارت خواهند ماند."
+        },
+        {
+            "id": 2260024,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بماند بر تو نعمت جاودانی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2260025,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چه ماند از لطف و احسان و نکویی؟",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر از خوبی‌ها و مهربانی‌های دیگران چیزی باقی نمانده، پس بی‌شرمی است که از آنها قدردانی نکنی و شکرشان را به جا نیاوری."
+        },
+        {
+            "id": 2260026,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حرامت باد اگر شکرش نگویی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 19717,
+            "authorName": "علی عسکری",
+            "authorUrl": "",
+            "commentDate": "2016-04-11T10:13:47",
+            "htmlComment": "<p>به نام خدا<br />سعدی در این مثنوی، مخاطبانش به ویژه حاکمان و دولتمردان را به حق شناسی و شکرگزاری از الطاف و نعمت های الهی توصیه میکند تا دولتشان برقرار و مستدام بماند چنان که خداوند در قرآن کریم نیز فرموده است: لئن شکرتم لازیدنّکم و لئن کفرتم انّ عذابی لشدید.(ابراهیم/7)</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143474,
+            "poemId": 28310,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "",
+            "plainText": "دوام دولت اندر حق شناسی ست\r\nزوال نعمت اندر ناسپاسی است\r\nاگر فضل خدا بر خود بدانی\r\nبماند بر تو نعمت جاودانی\r\nچه ماند از لطف و احسان و نکویی\r\nحرامت باد اگر شکرش نگویی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دوام دولت اندر حق شناسی‌ست</p></div>\r\n<div class=\"m2\"><p>زوال نعمت اندر ناسپاسی است</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اگر فضل خدا بر خود بدانی</p></div>\r\n<div class=\"m2\"><p>بماند بر تو نعمت جاودانی</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>چه ماند از لطف و احسان و نکویی؟</p></div>\r\n<div class=\"m2\"><p>حرامت باد اگر شکرش نگویی</p></div></div>",
+            "poemFormat": 3,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

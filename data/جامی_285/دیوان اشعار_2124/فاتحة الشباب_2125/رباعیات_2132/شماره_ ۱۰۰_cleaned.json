@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2987721,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یارب همه خلق را به من بدخو کن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خداوندا، همه افراد را به من بدعنق و بدخلق کن و از میان تمام مردم، فقط مرا در کنار خود قرار بده."
+        },
+        {
+            "id": 2987720,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز جمله جهانیان مرا یکسو کن",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987719,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روی دل من صرف کن از هر جهتی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل من را به هر طریقی به عشق خود مشغول کن، اما خودت را در این عشق فقط به یک سمت و یک جهت متمایل کن."
+        },
+        {
+            "id": 2987718,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در عشق خودم یک جهت و یک رو کن",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351632,
+            "poemId": 79719,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وکن",
+            "plainText": "یارب همه خلق را به من بدخو کن\r\nوز جمله جهانیان مرا یکسو کن\r\nروی دل من صرف کن از هر جهتی\r\nدر عشق خودم یک جهت و یک رو کن",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یارب همه خلق را به من بدخو کن</p></div>\r\n<div class=\"m2\"><p>وز جمله جهانیان مرا یکسو کن</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>روی دل من صرف کن از هر جهتی</p></div>\r\n<div class=\"m2\"><p>در عشق خودم یک جهت و یک رو کن</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 488068,
+                    "poemId": 79719,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 117,
+                    "relationOrder": 1,
+                    "poetName": "اوحدالدین کرمانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhad.gif",
+                    "fullUrl": "/ouhad/robaee/bab5/sh41",
+                    "fullTitle": "اوحدالدین کرمانی » دیوان رباعیات » الباب الخامس: فی حسن العمل و ما یتضمّنه من المعانی ممّا اطلق علیه اسم الحسن » شمارهٔ ۴۱",
+                    "htmlExcerpt": "<p>او را خواهی دل به غمش یکتو کن</p>\r\n<p>از بد ببُر و هر چه کنی نیکو کن</p>\r\n<p>خواهی که طریق نیکخویان ورزی</p>\r\n<p>با خوی بد رفیق بدخو خو کن</p>",
+                    "targetPoemId": 98169,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 488069,
+                    "poemId": 79719,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 39,
+                    "relationOrder": 2,
+                    "poetName": "فیض کاشانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/feyz.gif",
+                    "fullUrl": "/feyz/divanz/robaeez/sh44",
+                    "fullTitle": "فیض کاشانی » دیوان اشعار » رباعیات » رباعی شمارهٔ ۴۴",
+                    "htmlExcerpt": "<p>ای فیض بیا بجانب حق رو کن</p>\r\n<p>این روی و ریای خلق را یکسو کن</p>\r\n<p>کاری که بمیزان خدا ناید راست</p>\r\n<p>بر هم زن و با جهانیان بکرو کن</p>",
+                    "targetPoemId": 38368,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

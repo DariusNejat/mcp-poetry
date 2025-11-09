@@ -1,0 +1,136 @@
+{
+    "verses": [
+        {
+            "id": 2259700,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خداوندی‌ست تدبیرِ جهان را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خداوندی وجود دارد که جهان را مدیریت می‌کند و هیچ‌گونه شباهت، نمونه، جنس یا همتایی ندارد."
+        },
+        {
+            "id": 2259661,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بَری از شِبه و مثل و جنس و هم‌تا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258874,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگر روزی، مُرادَت بَر نیارَد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر روزی خواسته‌ات به نتیجه نرسید، ناراحت نشو و بی‌تابی نکن؛ صبر کن تا..."
+        },
+        {
+            "id": 2258875,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جَزَع، سودی ندارد؛ صبر کن، تا",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 27203,
+            "poemId": 28048,
+            "poemFullTitle": "سعدی » مواعظ » قطعات » شمارهٔ ۱ - در پند و اخلاق و غیر آن",
+            "poemFullUrl": "/saadi/mavaez/ghete2/sh1",
+            "audioTitle": "شمارهٔ ۱ - در پند و اخلاق و غیر آن",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "2e4f224c-b8df-409a-a257-a17037b1bdfe",
+            "mp3FileCheckSum": "c1bbbeac90be13b3097c6dea34c3261d",
+            "mp3SizeInBytes": 420881,
+            "publishDate": "2024-05-21T00:42:26.9861342",
+            "fileLastUpdated": "2024-05-21T00:42:18.4781878",
+            "mp3Url": "https://i.ganjoor.net/ah/28048-fz-259413724.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/27203",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143120,
+            "poemId": 28048,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "تا",
+            "plainText": "خداوندی ست تدبیر جهان را\r\nبری از شبه و مثل و جنس و هم تا\r\nاگر روزی مرادت بر نیارد\r\nجزع سودی ندارد صبر کن تا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خداوندی‌ست تدبیرِ جهان را</p></div>\r\n<div class=\"m2\"><p>بَری از شِبه و مثل و جنس و هم‌تا</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>اگر روزی، مُرادَت بَر نیارَد</p></div>\r\n<div class=\"m2\"><p>جَزَع، سودی ندارد؛ صبر کن، تا</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31486767,
+                    "poemId": 28048,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 9,
+                    "relationOrder": 1,
+                    "poetName": "عطار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/attar.gif",
+                    "fullUrl": "/attar/bolbolname/sh36#bn20",
+                    "fullTitle": "عطار » بلبل نامه » بخش ۳۶ - جواب دادن هدهد بلبل را و اجازت دادن بلبل را",
+                    "htmlExcerpt": "<p>بیا بنشین ز اول بازگو تا</p>\r\n<p>چرا ایزد ندارد مثل و همتا</p>",
+                    "targetPoemId": 33697,
+                    "targetSectionIndex": 21,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

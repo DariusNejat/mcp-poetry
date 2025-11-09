@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2985574,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با قضا جامی رضا ده گرچه حکم او تو را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: حتی اگر به تو جام خوشنودی داده شود، اما سرنوشت می‌تواند تو را از راه خوب به سمت بد و از بد به سمت بدتر پیش ببرد."
+        },
+        {
+            "id": 2985573,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از نکو سوی بد از بد سوی بدتر می‌برد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985572,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از برای حکمتی روح القدس از تشت زر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به‌خاطر یک حکمت و منظور خاص، روح‌القدس دست موسی را از یک ظرف طلایی به سمت ظرفی از آتش می‌برد."
+        },
+        {
+            "id": 2985558,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دست موسی را به سوی تشت آذر می‌برد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351267,
+            "poemId": 79557,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رمیبرد",
+            "plainText": "با قضا جامی رضا ده گرچه حکم او تو را\r\nاز نکو سوی بد از بد سوی بدتر می برد\r\nاز برای حکمتی روح القدس از تشت زر\r\nدست موسی را به سوی تشت آذر می برد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>با قضا جامی رضا ده گرچه حکم او تو را</p></div>\r\n<div class=\"m2\"><p>از نکو سوی بد از بد سوی بدتر می‌برد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از برای حکمتی روح القدس از تشت زر</p></div>\r\n<div class=\"m2\"><p>دست موسی را به سوی تشت آذر می‌برد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 48550930,
+                    "poemId": 79557,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 22,
+                    "relationOrder": 1,
+                    "poetName": "صائب تبریزی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saeb.gif",
+                    "fullUrl": "/saeb/divan-saeb/ghazalkasa/sh2328",
+                    "fullTitle": "صائب تبریزی » دیوان اشعار » غزلیات » غزل شمارهٔ ۲۳۲۸",
+                    "htmlExcerpt": "<p>زلف مشکین را چرا آن نازپرور می برد؟</p>\r\n<p>بی خطا افتاده خود را چرا سر می برد؟</p>\r\n<p>هر نفس غم پاره ای از جسم لاغر می برد</p>\r\n<p>همچو خاکستر که از پهلوی اخگر می برد</p>\r\n<p>ما به چشم مور گندم دیده قانع گشته ایم</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 54526,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

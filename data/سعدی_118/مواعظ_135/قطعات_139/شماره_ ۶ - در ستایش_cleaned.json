@@ -1,0 +1,135 @@
+{
+    "verses": [
+        {
+            "id": 2258870,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر که در بند تو شد بستهٔ جاوید بماند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که به محبت تو وابسته شود، همیشه در این بند باقی خواهد ماند و راهی برای رهایی از آن وجود ندارد."
+        },
+        {
+            "id": 2258855,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پای رفتن به حقیقت نبود بندی را",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258856,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بندگان شکر خداوند بگویند ولیک",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بندگان باید نعمت‌های خداوند را سپاس بگویند، اما واقعاً نمی‌توان در مورد بخشش‌های فراوان او چیزی گفت."
+        },
+        {
+            "id": 2258857,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چه توان گفت کرمهای خداوندی را",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 29641,
+            "poemId": 28053,
+            "poemFullTitle": "سعدی » مواعظ » قطعات » شمارهٔ ۶ - در ستایش",
+            "poemFullUrl": "/saadi/mavaez/ghete2/sh6",
+            "audioTitle": "شمارهٔ ۶ - در ستایش",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "51ba60f0-d902-4c34-b2d4-aad19f71f729",
+            "mp3FileCheckSum": "7273f240ee0b257b38538b010a11854e",
+            "mp3SizeInBytes": 555052,
+            "publishDate": "2024-12-09T09:22:38.6633342",
+            "fileLastUpdated": "2024-12-09T09:22:25.2182674",
+            "mp3Url": "https://i.ganjoor.net/ak/28053-fz-11448757.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/29641",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 20960,
+            "authorName": "سیروس رنجبر",
+            "authorUrl": "",
+            "commentDate": "2012-07-06T11:21:43",
+            "htmlComment": "<p>در بیت اول راه جاودانگی یافتن را رسیدن به حق تعالی و سرچشمه ی معرفت دانسته و بر این نکته تاکید دارد که کسانی که در بند مادیات اسیر گشته اند به حقیقت نخواهند رسید.<br />سپاس ما از حق هیچ گاه شایسته ی لطف و کرمش نخواهد  و الطاف الهی بی حد و کران است.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143125,
+            "poemId": 28053,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندیرا",
+            "plainText": "هر که در بند تو شد بسته جاوید بماند\r\nپای رفتن به حقیقت نبود بندی را\r\nبندگان شکر خداوند بگویند ولیک\r\nچه توان گفت کرمهای خداوندی را",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر که در بند تو شد بستهٔ جاوید بماند</p></div>\r\n<div class=\"m2\"><p>پای رفتن به حقیقت نبود بندی را</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بندگان شکر خداوند بگویند ولیک</p></div>\r\n<div class=\"m2\"><p>چه توان گفت کرمهای خداوندی را</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

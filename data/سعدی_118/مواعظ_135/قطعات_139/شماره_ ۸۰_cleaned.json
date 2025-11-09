@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2258474,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وفا با هیچکس کردست گیتی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچکس در این دنیا به وفا و پایبندی کامل نیست، پس چطور می‌توان انتظار داشت که دنیا با ما در وفاداری خود باقی بماند؟"
+        },
+        {
+            "id": 2258475,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که با ما بر قرار خود بماند؟",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258476,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو می‌دانی که جاویدان نمانی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی می‌دانی که زندگی‌ات ماندگار نیست، چرا اجازه می‌دهی نامی بد از خود به جا بگذاری؟"
+        },
+        {
+            "id": 2258477,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روا داری که نام بد بماند؟",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143199,
+            "poemId": 28127,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "دبماند",
+            "plainText": "وفا با هیچکس کردست گیتی\r\nکه با ما بر قرار خود بماند\r\nچو می دانی که جاویدان نمانی\r\nروا داری که نام بد بماند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>وفا با هیچکس کردست گیتی</p></div>\r\n<div class=\"m2\"><p>که با ما بر قرار خود بماند؟</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چو می‌دانی که جاویدان نمانی</p></div>\r\n<div class=\"m2\"><p>روا داری که نام بد بماند؟</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002270,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای در صف مردانگی از سست رگان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای کسی که در میان مردانگی قرار داری و از افراد ضعیف فاصله گرفتی، تو با اراده و همت بلند خود از افراد بی‌همت و سست‌اراده دوری کرده‌ای."
+        },
+        {
+            "id": 3002291,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وی در ره دون همتی از تیزتگان",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002271,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جز گرد عوانان نبود گشتن تو",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تنها دور و بر رفقا و دوستان می‌چرخید، تو همچون سگی که در اطراف مگس‌ها می‌دود به نظر می‌آیی. بله، رفقا مشابه به سگ‌ها هستند."
+        },
+        {
+            "id": 3002290,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تو سگ مگسی بلی عوانان چو سگان",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352924,
+            "poemId": 80842,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "گان",
+            "plainText": "ای در صف مردانگی از سست رگان\r\nوی در ره دون همتی از تیزتگان\r\nجز گرد عوانان نبود گشتن تو\r\nتو سگ مگسی بلی عوانان چو سگان",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای در صف مردانگی از سست رگان</p></div>\r\n<div class=\"m2\"><p>وی در ره دون همتی از تیزتگان</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>جز گرد عوانان نبود گشتن تو</p></div>\r\n<div class=\"m2\"><p>تو سگ مگسی بلی عوانان چو سگان</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

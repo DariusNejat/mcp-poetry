@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2985721,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پست است قدر سفله اگر خود کلاه جاه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ارزش انسان‌های پست و بی‌مقدار هرگز تغییر نمی‌کند، حتی اگر آن‌ها به ظاهر و به خاطر جریانات زمانه، خود را در مقام و موقعیت‌های بالا و مهم نشان دهند."
+        },
+        {
+            "id": 2985720,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر اوج سلطنت زند از گردش زمان",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985719,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سفلی ست خاک اگر چه نه بر مقتضای طبع",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمین هرچند پایین است و خاکی، اما قدرتی در خود دارد که می‌تواند در جریان طوفان به آسمان برزید و قد علم کند."
+        },
+        {
+            "id": 2985718,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همراه گردباد کشد سر بر آسمان",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351288,
+            "poemId": 79578,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مان",
+            "plainText": "پست است قدر سفله اگر خود کلاه جاه\r\nبر اوج سلطنت زند از گردش زمان\r\nسفلی ست خاک اگر چه نه بر مقتضای طبع\r\nهمراه گردباد کشد سر بر آسمان",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>پست است قدر سفله اگر خود کلاه جاه</p></div>\r\n<div class=\"m2\"><p>بر اوج سلطنت زند از گردش زمان</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>سفلی ست خاک اگر چه نه بر مقتضای طبع</p></div>\r\n<div class=\"m2\"><p>همراه گردباد کشد سر بر آسمان</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 9975659,
+                    "poemId": 79578,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 148,
+                    "relationOrder": 1,
+                    "poetName": "آذر بیگدلی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/azar.gif",
+                    "fullUrl": "/azar/divan/tarkib/sh2#bn59",
+                    "fullTitle": "آذر بیگدلی » دیوان اشعار » ترکیبات » شمارهٔ ۲ - در مرثیهٔ برادر خود میگوید",
+                    "htmlExcerpt": "<p>نعش تو را بدوش چو بردند همدمان</p>\r\n<p>این بود با تو حرف من از پی زمان زمان</p>",
+                    "targetPoemId": 118920,
+                    "targetSectionIndex": 13,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

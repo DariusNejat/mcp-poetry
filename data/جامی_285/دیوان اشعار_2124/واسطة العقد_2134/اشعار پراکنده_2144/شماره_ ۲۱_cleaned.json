@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002324,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از آتش سودای تو دم زد دل من",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل من به خاطر آرزوی تو مانند آتش شعله‌ور شده و در آسمان سر بلندی دارد."
+        },
+        {
+            "id": 3002323,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر طارم افلاک علم زد دل من",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002322,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دامان امید را ز مقصد پر یافت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل من با پیروی از تو به جستجوی هدفش ادامه داد و امید را به دست آورد."
+        },
+        {
+            "id": 3002293,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در پیروی تو تا قدم زد دل من",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352961,
+            "poemId": 80879,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مزددلمن",
+            "plainText": "از آتش سودای تو دم زد دل من\r\nبر طارم افلاک علم زد دل من\r\nدامان امید را ز مقصد پر یافت\r\nدر پیروی تو تا قدم زد دل من",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از آتش سودای تو دم زد دل من</p></div>\r\n<div class=\"m2\"><p>بر طارم افلاک علم زد دل من</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دامان امید را ز مقصد پر یافت</p></div>\r\n<div class=\"m2\"><p>در پیروی تو تا قدم زد دل من</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

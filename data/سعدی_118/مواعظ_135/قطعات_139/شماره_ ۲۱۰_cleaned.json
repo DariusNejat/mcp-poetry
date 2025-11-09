@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2259362,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن مکن در عمل که در عزلت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کاری انجام نده که باعث شود در تنهایی و دوری از جمع، مورد سرزنش و بی‌احترامی قرار بگیری."
+        },
+        {
+            "id": 2259363,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خوار و مذموم و متهم باشی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259364,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در همه حال نیک محضر باش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در هر شرایطی با ادب و احترام رفتار کن تا همیشه مورد احترام باشی."
+        },
+        {
+            "id": 2259365,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا همه وقت محترم باشی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143328,
+            "poemId": 28257,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مباشی",
+            "plainText": "آن مکن در عمل که در عزلت\r\nخوار و مذموم و متهم باشی\r\nدر همه حال نیک محضر باش\r\nتا همه وقت محترم باشی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>آن مکن در عمل که در عزلت</p></div>\r\n<div class=\"m2\"><p>خوار و مذموم و متهم باشی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در همه حال نیک محضر باش</p></div>\r\n<div class=\"m2\"><p>تا همه وقت محترم باشی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

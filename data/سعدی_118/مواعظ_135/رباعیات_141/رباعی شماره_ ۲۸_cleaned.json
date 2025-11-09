@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2256483,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "داد طرب از عمر بده تا برود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بگذار خوشی و لذت عمرت را به دست بیاوری تا زمانی که ماه در آسمان نمایان شود و ستاره‌ها درخشش خود را از دست بدهند."
+        },
+        {
+            "id": 2256482,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا ماه برآید و ثریا برود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2256507,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ور خواب گران شود بخسبیم به صبح",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر خواب سنگین شود، بیایید تا صبح بخوابیم، البته تا زمانی که نماز صبح از ما فوت نشود."
+        },
+        {
+            "id": 2256563,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چندانکه نماز چاشت از ما برود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 102100,
+            "poemId": 10627,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ابرود",
+            "plainText": "داد طرب از عمر بده تا برود\r\nتا ماه برآید و ثریا برود\r\nور خواب گران شود بخسبیم به صبح\r\nچندانکه نماز چاشت از ما برود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>داد طرب از عمر بده تا برود</p></div>\r\n<div class=\"m2\"><p>تا ماه برآید و ثریا برود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ور خواب گران شود بخسبیم به صبح</p></div>\r\n<div class=\"m2\"><p>چندانکه نماز چاشت از ما برود</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 42826,
+                    "poemId": 10627,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 7,
+                    "relationOrder": 1,
+                    "poetName": "سعدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saadi.gif",
+                    "fullUrl": "/saadi/divan/robaees/sh69",
+                    "fullTitle": "سعدی » دیوان اشعار » رباعیات » رباعی شمارهٔ ۶۹",
+                    "htmlExcerpt": "<p>داد طرب از عمر بده تا برود</p>\r\n<p>تا ماه برآید و ثریا برود</p>\r\n<p>ور خواب گران شود بخسبیم به صبح</p>\r\n<p>چندانکه نماز چاشت از ما برود</p>",
+                    "targetPoemId": 10130,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 42827,
+                    "poemId": 10627,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 157,
+                    "relationOrder": 2,
+                    "poetName": "نظیری نیشابوری",
+                    "poetImageUrl": "/api/ganjoor/poet/image/naziri.gif",
+                    "fullUrl": "/naziri/divan/robaee/sh64",
+                    "fullTitle": "نظیری نیشابوری » دیوان اشعار » رباعیات » شمارهٔ ۶۴",
+                    "htmlExcerpt": "<p>گر دل به فریب نفست از پا برود</p>\r\n<p>مگذار که نیم گام از جا برود</p>\r\n<p>با مسکنت تو گر نمی سازد نفس</p>\r\n<p>پیش قدمش کفش بنه تا برود</p>",
+                    "targetPoemId": 123630,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 42828,
+                    "poemId": 10627,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 134,
+                    "relationOrder": 3,
+                    "poetName": "فرخی یزدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/yazdi.gif",
+                    "fullUrl": "/yazdi/divan/robaee/sh212",
+                    "fullTitle": "فرخی یزدی » دیوان اشعار » رباعیات » شمارهٔ ۲۱۲",
+                    "htmlExcerpt": "<p>هر جا سخن از سیم و زر ناب رود</p>\r\n<p>کی لرد طلا پرست در خواب رود</p>\r\n<p>ایکاش که این جزیره آتش خیز</p>\r\n<p>خاکش ز نزول باد در آب رود</p>",
+                    "targetPoemId": 111759,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

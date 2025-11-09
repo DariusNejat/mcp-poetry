@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3003379,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شخصی بزرگ بینی زنی را خواستگاری می کرد و در تعریف خود می گفت که من مردی ام از خفت و سبکساری دور و بر احتمال مکاره صبور. زن گفت: اگر تو بر احتمال مکاره صبور نبودی این بینی را چهل سال نتوانستی کشیدن!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مردی که بینی بزرگی داشت، از زنی خواستگاری می‌کرد و در توضیح خود می‌گفت که من مردی از خفت و سبکساری دور هستم و می‌توانم بر مشکلات صبر کنم. زن در پاسخ گفت: اگر تو واقعاً می‌توانستی بر مشکلات صبر کنی، این بینی را در این چهل سال نمی‌توانستی تحمل کنی!"
+        },
+        {
+            "id": 3003371,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از بینی بزرگ تو باریست بر همه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از بزرگ بینی تو بار سنگینی بر دوش همه است. تا کی می‌خواهی خود را به سمت این و آن بکشانی و از کارهای بیهوده دست نکشی؟"
+        },
+        {
+            "id": 3003372,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا کی به هرزه روی سوی آن و این نهی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003373,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هرلحظه سجده تو نه از بهر طاعت است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر لحظه که پیشانی خود را به زمین می‌سایید، تنها به خاطر اطاعت از خدا نیست، بلکه سنگینی وجود و ناتوانی خود را به زمین می‌گذارید."
+        },
+        {
+            "id": 3003374,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بار گران بینی خود بر زمین نهی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364134,
+            "poemId": 83791,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 15,
+            "ganjoorMetre": {
+                "id": 15,
+                "urlSlug": null,
+                "rhythm": "مفتعلن فاعلن مفتعلن فاعلن (منسرح مطوی مکشوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12351
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یننهی",
+            "plainText": "از بینی بزرگ تو باریست بر همه\r\nتا کی به هرزه روی سوی آن و این نهی\r\nهرلحظه سجده تو نه از بهر طاعت است\r\nبار گران بینی خود بر زمین نهی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از بینی بزرگ تو باریست بر همه</p></div>\r\n<div class=\"m2\"><p>تا کی به هرزه روی سوی آن و این نهی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هرلحظه سجده تو نه از بهر طاعت است</p></div>\r\n<div class=\"m2\"><p>بار گران بینی خود بر زمین نهی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

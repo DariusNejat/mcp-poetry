@@ -1,0 +1,116 @@
+{
+    "verses": [
+        {
+            "id": 2260317,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 15,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از روی نکو صبر نمی‌شاید کرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از فرد نیکو صبر و شکیبایی نمی‌توان انتظار داشت، اما باید به‌طور ناگزیر این صبر را پذیرفت."
+        },
+        {
+            "id": 2260303,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 15,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لیکن نه به اختیار می‌باید کرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 563955,
+            "poemId": 125543,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 15,
+            "number": 15,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ایدکرد",
+            "plainText": "از روی نکو صبر نمی شاید کرد\r\nلیکن نه به اختیار می باید کرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از روی نکو صبر نمی‌شاید کرد</p></div>\r\n<div class=\"m2\"><p>لیکن نه به اختیار می‌باید کرد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 7840683,
+                    "poemId": 125543,
+                    "poem": null,
+                    "sectionIndex": 15,
+                    "poetId": 117,
+                    "relationOrder": 1,
+                    "poetName": "اوحدالدین کرمانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhad.gif",
+                    "fullUrl": "/ouhad/robaee/bab7/sh40",
+                    "fullTitle": "اوحدالدین کرمانی » دیوان رباعیات » الباب السابع: فی خصال الحمیده عن العقل و العلم و ما یحذو جذو هذا النمط » شمارهٔ ۴۰",
+                    "htmlExcerpt": "<p>زین گونه که نعمت تو فرماید کرد</p>\r\n<p>هر لحظه هزار شکر می باید کرد</p>\r\n<p>بر هر مویی هزار نعمت دارم</p>\r\n<p>آن شکر بدین زمان کجا شاید کرد</p>",
+                    "targetPoemId": 98511,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 7840684,
+                    "poemId": 125543,
+                    "poem": null,
+                    "sectionIndex": 15,
+                    "poetId": 7,
+                    "relationOrder": 2,
+                    "poetName": "سعدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saadi.gif",
+                    "fullUrl": "/saadi/divan/molhaghat/sh28",
+                    "fullTitle": "سعدی » دیوان اشعار » ملحقات و مفردات » شمارهٔ ۲۸",
+                    "htmlExcerpt": "<p>از روی نکو صبر نمی‌شاید کرد</p>\r\n<p>لیکن نه به اختیار می‌باید کرد</p>",
+                    "targetPoemId": 125554,
+                    "targetSectionIndex": 7,
+                    "poetMorePoemsLikeThisCount": 2
+                },
+                {
+                    "id": 7840685,
+                    "poemId": 125543,
+                    "poem": null,
+                    "sectionIndex": 15,
+                    "poetId": 31,
+                    "relationOrder": 3,
+                    "poetName": "سیف فرغانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/seyf.gif",
+                    "fullUrl": "/seyf/divan-seyf/robaee-seyf/sh8",
+                    "fullTitle": "سیف فرغانی » دیوان اشعار » رباعیات » شمارهٔ ۸",
+                    "htmlExcerpt": "<p>کردم همه عمر آنچه نمی باید کرد</p>\r\n<p>از کرده او حذر نمی شاید کرد</p>\r\n<p>امروز چنینم و ندانم فردا</p>\r\n<p>تا با من بیچاره چه فرماید کرد</p>",
+                    "targetPoemId": 64562,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

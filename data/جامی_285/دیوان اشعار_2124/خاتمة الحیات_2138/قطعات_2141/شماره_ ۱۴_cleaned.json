@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001651,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دی گفت عارفی که مضیق خم سپهر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دی روزی عارفی گفت که محدودیت‌ها و مشکلات زندگی به قدری در تنگنای آسمان مانند یک خانه کوچک احساس می‌شود، که واقعاً برای مردم عادی عذاب‌آور است."
+        },
+        {
+            "id": 3001650,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از محنت عوام عجب تنگ خانه ایست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001649,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفتم ز تنگ خانه یکی نقطه محو کن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به او گفتم که از این خانه‌ی تنگ و ناراحت، فقط یک نقطه‌ای کمرنگ بساز تا از لطف و رحمت تو، به این خانه‌ی ننگین نیفتم."
+        },
+        {
+            "id": 3001648,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کز منت لیام عجب ننگ خانه ایست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352797,
+            "poemId": 80715,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نگخانهایست",
+            "plainText": "دی گفت عارفی که مضیق خم سپهر\r\nاز محنت عوام عجب تنگ خانه ایست\r\nگفتم ز تنگ خانه یکی نقطه محو کن\r\nکز منت لیام عجب ننگ خانه ایست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دی گفت عارفی که مضیق خم سپهر</p></div>\r\n<div class=\"m2\"><p>از محنت عوام عجب تنگ خانه ایست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گفتم ز تنگ خانه یکی نقطه محو کن</p></div>\r\n<div class=\"m2\"><p>کز منت لیام عجب ننگ خانه ایست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

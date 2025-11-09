@@ -1,0 +1,152 @@
+{
+    "verses": [
+        {
+            "id": 1942113,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "* در پای اجل چو من سرافکنده شوم،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که در برابر مرگ به زمین بیفتم و از ریشه‌های امید به زندگی جدا شوم،"
+        },
+        {
+            "id": 1942114,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز بیخ امید عمر بر کنده شوم،",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942115,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زینهار، گِلَم به جز صراحی نکنید،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: لطفا مرا با هیچ چیز غیر از جام شراب آلوده نکنید؛ شاید بوی خوش می باعث احیا و زنده شدن من شود."
+        },
+        {
+            "id": 1942116,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "باشد که ز بوی می دمی زنده شوم.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 264,
+            "poemId": 50337,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » هرچه باداباد  [۱۰۰-۷۴] » رباعی ۸۲",
+            "poemFullUrl": "/khayyam/tarane/tkh6/sh9",
+            "audioTitle": "رباعی ۸۲",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "ca2f60dc-fe01-45e8-a923-a4b03c7a1998",
+            "mp3FileCheckSum": "36d94f8c95f749775fb690ded426be41",
+            "mp3SizeInBytes": 164052,
+            "publishDate": "2016-08-11T00:00:00",
+            "fileLastUpdated": "2016-08-11T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50337.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/264",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 280910,
+            "poemId": 50337,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ندهشوم",
+            "plainText": "در پای اجل چو من سرافکنده شوم\r\nوز بیخ امید عمر بر کنده شوم\r\nزینهار گلم به جز صراحی نکنید\r\nباشد که ز بوی می دمی زنده شوم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>* در پای اجل چو من سرافکنده شوم،</p></div>\r\n<div class=\"m2\"><p>وز بیخ امید عمر بر کنده شوم،</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زینهار، گِلَم به جز صراحی نکنید،</p></div>\r\n<div class=\"m2\"><p>باشد که ز بوی می دمی زنده شوم.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 76022833,
+                    "poemId": 50337,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 16,
+                    "relationOrder": 1,
+                    "poetName": "خاقانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khaghani.gif",
+                    "fullUrl": "/khaghani/divankh/robaeekh/sh234",
+                    "fullTitle": "خاقانی » دیوان اشعار » رباعیات » رباعی شمارهٔ   ۲۳۴",
+                    "htmlExcerpt": "<p>کشتند مرا کز تو پاکنده شوم</p>\r\n<p>غم نیست اگر بر درت افکنده شوم</p>\r\n<p>تو چشمهٔ حیوانی و من ماهی خضر</p>\r\n<p>هرگه که به تو باز رسم زنده شوم</p>",
+                    "targetPoemId": 15229,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 76022834,
+                    "poemId": 50337,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 2,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/divanj/vaseta-eghd/robaee-jv/sh16",
+                    "fullTitle": "جامی » دیوان اشعار » واسطة العقد » رباعیات » شمارهٔ ۱۶",
+                    "htmlExcerpt": "<p>گاهی ز غمت چو ابر گرینده شوم</p>\r\n<p>گاهی به رخت چو برق در خنده شوم</p>\r\n<p>تو جان منی ز رفتن و آمدنت</p>\r\n<p>نبود عجب ار بمیرم و زنده شوم</p>",
+                    "targetPoemId": 80755,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

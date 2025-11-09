@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987161,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای دل پی دلدار نبودی هرگز",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای دل، تو هرگز جویای دلدار نبودی و هرگز به دنبال رازها و اسرار نرفتی."
+        },
+        {
+            "id": 2987160,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جوینده اسرار نبودی هرگز",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987159,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جز بود خودت نیست حجابی بگسل",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: جز وجود خودت هیچ مانعی وجود ندارد، پس این حجاب را کنار بزن و طوری زندگی کن که گویی هرگز نبودی."
+        },
+        {
+            "id": 2987158,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از بوده خود انگار نبودی هرگز",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351589,
+            "poemId": 79676,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ارنبودیهرگز",
+            "plainText": "ای دل پی دلدار نبودی هرگز\r\nجوینده اسرار نبودی هرگز\r\nجز بود خودت نیست حجابی بگسل\r\nاز بوده خود انگار نبودی هرگز",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای دل پی دلدار نبودی هرگز</p></div>\r\n<div class=\"m2\"><p>جوینده اسرار نبودی هرگز</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>جز بود خودت نیست حجابی بگسل</p></div>\r\n<div class=\"m2\"><p>از بوده خود انگار نبودی هرگز</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

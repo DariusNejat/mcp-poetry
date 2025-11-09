@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3002006,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر لوح زمانه نیست یک حرف صواب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در صفحات تاریخ هیچ سخن درستی وجود ندارد، جز اینکه سخن حق را با نوری روشن نشان دهی."
+        },
+        {
+            "id": 3002007,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از حرفه حرف خوانیش روی بتاب",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002008,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بی گوش و زبان چه خوش بود فهم خطاب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بدون گوش و زبان، چقدر زیباست که بتوان خطاب و پیام را فهمید. این خاموشی، خود یک بیان کننده است و مانند کتابی است که پر از معانی و پیام‌هاست."
+        },
+        {
+            "id": 3002010,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زین خامش گویا که کتاب است کتاب",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352893,
+            "poemId": 80811,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "تاب",
+            "plainText": "بر لوح زمانه نیست یک حرف صواب\r\nاز حرفه حرف خوانیش روی بتاب\r\nبی گوش و زبان چه خوش بود فهم خطاب\r\nزین خامش گویا که کتاب است کتاب",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بر لوح زمانه نیست یک حرف صواب</p></div>\r\n<div class=\"m2\"><p>از حرفه حرف خوانیش روی بتاب</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بی گوش و زبان چه خوش بود فهم خطاب</p></div>\r\n<div class=\"m2\"><p>زین خامش گویا که کتاب است کتاب</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 494821,
+                    "poemId": 80811,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 152,
+                    "relationOrder": 1,
+                    "poetName": "مجد همگر",
+                    "poetImageUrl": "/api/ganjoor/poet/image/hamgar.gif",
+                    "fullUrl": "/hamgar/divan/robaee/sh38",
+                    "fullTitle": "مجد همگر » دیوان اشعار » رباعیات » شمارهٔ ۳۸",
+                    "htmlExcerpt": "<p>درتو نگرم دو دیده ام گیرد آب</p>\r\n<p>ور با تو نشینم جگرم گیرد تاب</p>\r\n<p>ور دور شوم ز تو شود دیده پرآب</p>\r\n<p>مانا که تو آفتابی ای عالمتاب</p>",
+                    "targetPoemId": 120754,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

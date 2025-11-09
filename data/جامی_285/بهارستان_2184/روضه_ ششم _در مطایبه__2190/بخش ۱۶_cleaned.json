@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3003365,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زشت رویی پیش طبیب رفت که بر زشتترین جایی دملی برآورده ام. طبیب تیز در روی او نگریست و گفت: دروغ می گویی، اینک روی تو را می بینم، بر وی هیچ دملی نیست!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زنی با چهره‌ای زشت به پزشک مراجعه کرد و گفت که بر بدترین قسمت صورتش یک برآمدگی عفونی زده است. پزشک با دقت به چهره‌اش نگاه کرد و گفت: \"تو دروغ می‌گویی، من چهره‌ات را می‌بینم و هیچ برآمدگی‌ای بر روی آن نیست!\""
+        },
+        {
+            "id": 3003366,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ز زشتی است که سلطان شرع نپسندد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زیبایی و زشتی در نظر سلطان دین مهم است و او نمی‌پسندد که اعضای پایین‌تن برهنه باشد."
+        },
+        {
+            "id": 3003367,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که عضوهای فرود از کمر برهنه کنی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003368,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو رویت از همه جا زشت تر بود چه عجب",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر چهره‌ات از همه جا زشت‌تر باشد، تعجبی ندارد که صورتت را بپوشانی و در جای دیگر عریان شوی."
+        },
+        {
+            "id": 3003370,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که رو بپوشی و جای دگر برهنه کنی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364133,
+            "poemId": 83790,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ربرهنهکنی",
+            "plainText": "ز زشتی است که سلطان شرع نپسندد\r\nکه عضوهای فرود از کمر برهنه کنی\r\nچو رویت از همه جا زشت تر بود چه عجب\r\nکه رو بپوشی و جای دگر برهنه کنی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ز زشتی است که سلطان شرع نپسندد</p></div>\r\n<div class=\"m2\"><p>که عضوهای فرود از کمر برهنه کنی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چو رویت از همه جا زشت تر بود چه عجب</p></div>\r\n<div class=\"m2\"><p>که رو بپوشی و جای دگر برهنه کنی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

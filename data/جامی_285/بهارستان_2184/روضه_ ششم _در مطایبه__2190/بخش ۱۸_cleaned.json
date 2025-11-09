@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3003375,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ظریفی شخصی را دید که موی بسیار بر روی دمیده بود گفت: این موی ها را بکن پیش از آن که روی تو سر گردد!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ظریفی شخصی را دید که موی زیادی بر روی صورتش بود و به او گفت: این موها را بکن قبل از اینکه بر روی سرت بریزد!"
+        },
+        {
+            "id": 3003376,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواجه هر روز اگر به موچینه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر هر روز خواجه برای زیبایی‌اش از روی خود موهایی برمی‌دارد، این کار به جذابیت و زیبایی‌اش افزوده خواهد شد."
+        },
+        {
+            "id": 3003377,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از رخ خود نه موی برگیرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003378,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چند روزی چو بگذرد بر وی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بعد از گذشت چند روز، چهره‌اش به دلیل موهایش دچار تغییرات خواهد شد و به نوعی سرنوشت او رقم خواهد خورد."
+        },
+        {
+            "id": 3003402,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رویش از موی، حکم سرگیرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364135,
+            "poemId": 83792,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 31,
+            "ganjoorMetre": {
+                "id": 31,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن مفاعیلن (هزج مسدس اخرب مقبوض)",
+                "name": null,
+                "description": null,
+                "verseCount": 6386
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رگیرد",
+            "plainText": "خواجه هر روز اگر به موچینه\r\nاز رخ خود نه موی برگیرد\r\nچند روزی چو بگذرد بر وی\r\nرویش از موی حکم سرگیرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خواجه هر روز اگر به موچینه</p></div>\r\n<div class=\"m2\"><p>از رخ خود نه موی برگیرد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چند روزی چو بگذرد بر وی</p></div>\r\n<div class=\"m2\"><p>رویش از موی، حکم سرگیرد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

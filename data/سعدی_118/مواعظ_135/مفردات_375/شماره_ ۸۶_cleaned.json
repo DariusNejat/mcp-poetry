@@ -1,0 +1,60 @@
+{
+    "verses": [
+        {
+            "id": 2260291,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 16,
+            "sectionIndex2": 8,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دع الجواری فی الدماء ماخرة",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: اجازه بده که دختران در خون غوطه‌ور شوند، زیرا آب stagnant به پرتاب سنگ‌ها احتیاج دارد."
+        },
+        {
+            "id": 2260293,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 16,
+            "sectionIndex2": 8,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ان الرواکد تحتاج المقاذیفا",
+            "languageId": 2,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 563945,
+            "poemId": 125548,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 16,
+            "number": 16,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": null,
+            "ganjoorMetre": null,
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ا",
+            "plainText": "دع الجواری فی الدماء ماخرة\r\nان الرواکد تحتاج المقاذیفا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دع الجواری فی الدماء ماخرة</p></div>\r\n<div class=\"m2\"><p>ان الرواکد تحتاج المقاذیفا</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": "ar",
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

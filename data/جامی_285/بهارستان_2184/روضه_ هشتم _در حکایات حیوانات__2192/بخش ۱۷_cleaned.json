@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3004407,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "میشی از جویی بجست، دنبه وی بالا افتاد. بز بخندید که عورت تو را دیدم! میش روی باز پس کرد که ای بی انصاف من سالها عورت تو را برهنه دیدم و هرگز نخندیدم و طعن تو نپسندیدم تو پس از عمری که یک بار مرا چنین دیده ای چه سرزنش من پیچیده ای؟",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: یک میش از جویی عبور می‌کند و دنبه‌اش بالاتر می‌افتد. بز می‌خندد و می‌گوید که من عورت تو را دیدم! میش با کم‌توجهی پاسخ می‌دهد که ای بی‌انصاف! من سال‌ها عورت تو را برهنه دیدم و هرگز به تو نخندیدم و شهرتم را نپسندیدم. حالا که بعد از سال‌ها یک‌بار تو من را چنین دیده‌ای، چرا این‌گونه به من خرده می‌گیری؟"
+        },
+        {
+            "id": 3004406,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون لئیمی با هزاران عیب و عار",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مثل کسی که هزاران عیب و نقص دارد، همیشه در کنار مردم و در جامعه حضور دارد و خود را به نمایش می‌گذارد."
+        },
+        {
+            "id": 3004405,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "روز و شب با خلق عالم آشکار",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3004404,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بیند اندک عیبی از صاحب کرم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر شخصی با کمالات و فضل، حتی کوچک‌ترین عیب یا نقصی داشته باشد، دیگران نمی‌توانند به جز بدگویی و انتقاد از او، واکنشی نشان دهند."
+        },
+        {
+            "id": 3004403,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "برنیارد جز به طعن و لعن دم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3004402,
+            "vOrder": 6,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن به عیب این شود یکسر زبان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این بیت به این معناست که وقتی از صفات و عیوب یک نفر صحبت می‌شود، به نوعی زبان به انتقاد و عیب‌جویی کشیده می‌شود و در عوض، اگر بخواهیم از خوبی‌ها و نکات مثبت او بگوییم، دهانمان به ذکر و تحسین او باز می‌شود. به بیان دیگر، زبان در مورد عیوب، به انتقاد می‌پردازد، اما در ذکر خوبی‌ها و فضایل، غنای بیشتری دارد."
+        },
+        {
+            "id": 3004401,
+            "vOrder": 7,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "این به ذکر او نیالاید دهان",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364336,
+            "poemId": 83872,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 6,
+            "ganjoorMetre": {
+                "id": 6,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)",
+                "name": null,
+                "description": null,
+                "verseCount": 139484
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "",
+            "plainText": "چون لییمی با هزاران عیب و عار\r\nروز و شب با خلق عالم آشکار\r\nبیند اندک عیبی از صاحب کرم\r\nبرنیارد جز به طعن و لعن دم\r\nآن به عیب این شود یکسر زبان\r\nاین به ذکر او نیالاید دهان",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چون لئیمی با هزاران عیب و عار</p></div>\r\n<div class=\"m2\"><p>روز و شب با خلق عالم آشکار</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بیند اندک عیبی از صاحب کرم</p></div>\r\n<div class=\"m2\"><p>برنیارد جز به طعن و لعن دم</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>آن به عیب این شود یکسر زبان</p></div>\r\n<div class=\"m2\"><p>این به ذکر او نیالاید دهان</p></div></div>",
+            "poemFormat": 3,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

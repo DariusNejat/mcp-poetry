@@ -1,0 +1,67 @@
+{
+    "verses": [
+        {
+            "id": 2260309,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کدام قوت و مردانگی و برنایی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کدام استقامت و قدرت و شجاعت وجود دارد که بتوانی خشم خود را کنترل کنی و بر نفس خود غلبه کنی؟"
+        },
+        {
+            "id": 2260311,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که خشم‌گیری و با نفس خویش برنایی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146839,
+            "poemId": 31621,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "برنایی",
+            "plainText": "کدام قوت و مردانگی و برنایی\r\nکه خشم گیری و با نفس خویش برنایی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>کدام قوت و مردانگی و برنایی</p></div>\r\n<div class=\"m2\"><p>که خشم‌گیری و با نفس خویش برنایی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

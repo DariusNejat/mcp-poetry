@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2996435,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نغز خط دلبری فرستادم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من نامه‌ای زیبا و دلنشین برای محبوبم فرستادم که مانند یوسف، بهترین و بی‌نظیر در زیبایی است."
+        },
+        {
+            "id": 2996434,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همچو یوسف یگانه در خوبی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996463,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بو که یابد ز شهریار جهان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر کسی از بزرگ‌ترین و مهم‌ترین شخصیت‌ها توجه و محبت یعقوب را جلب کند، مانند این است که یعقوب به فرزندش توجه کرده باشد."
+        },
+        {
+            "id": 2996464,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نظر التفات یعقوبی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352316,
+            "poemId": 80341,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وبی",
+            "plainText": "نغز خط دلبری فرستادم\r\nهمچو یوسف یگانه در خوبی\r\nبو که یابد ز شهریار جهان\r\nنظر التفات یعقوبی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نغز خط دلبری فرستادم</p></div>\r\n<div class=\"m2\"><p>همچو یوسف یگانه در خوبی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بو که یابد ز شهریار جهان</p></div>\r\n<div class=\"m2\"><p>نظر التفات یعقوبی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 492369,
+                    "poemId": 80341,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/hadighe/hdgh06/sh2#bn9",
+                    "fullTitle": "سنایی » حدیقة الحقیقه و شریعة الطریقه » الباب السّادس فی ذکر نفس الکلّی واحواله » بخش ۲ - صفت کلماتی که با نفس کلّی رود و جوابها که او گوید",
+                    "htmlExcerpt": "<p>حبّذا صورتت که بس خوبی</p>\r\n<p>خرّما شوکتت نه معیوبی</p>",
+                    "targetPoemId": 49521,
+                    "targetSectionIndex": 10,
+                    "poetMorePoemsLikeThisCount": 2
+                },
+                {
+                    "id": 492370,
+                    "poemId": 80341,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 19,
+                    "relationOrder": 2,
+                    "poetName": "اوحدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhadi.gif",
+                    "fullUrl": "/ouhadi/jaamejam/sh81#bn12",
+                    "fullTitle": "اوحدی » جام جم » بخش ۸۱ - در صفت شیخ مرشد",
+                    "htmlExcerpt": "<p>گفته جانش به صبر ایوبی</p>\r\n<p>سخت راسست و زشت را خوبی</p>",
+                    "targetPoemId": 18228,
+                    "targetSectionIndex": 13,
+                    "poetMorePoemsLikeThisCount": 1
+                },
+                {
+                    "id": 492371,
+                    "poemId": 80341,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 3,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/7ourang/7-1/sd1/sh10#bn16",
+                    "fullTitle": "جامی » هفت اورنگ » سلسلةالذهب » دفتر اول » بخش ۱۰ - قصه شفقت ورزیدن موسی علیه السلام و بره گریخته را به دوش کشیدن و از گلیم شبانی به خلعت کلیمی رسیدن",
+                    "htmlExcerpt": "<p>گفت با قدسیان کروبی</p>\r\n<p>آن که خلقش بود بدین خوبی</p>",
+                    "targetPoemId": 65495,
+                    "targetSectionIndex": 17,
+                    "poetMorePoemsLikeThisCount": 2
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

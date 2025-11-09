@@ -1,0 +1,158 @@
+{
+    "verses": [
+        {
+            "id": 2258591,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سخن گفته دگر باز نیاید به دهن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سخن once که گفته شد، دیگر برنمی‌گردد و نمی‌توان آن را تغییر یا برگرداند. بنابراین، مردی که باهوش و عاقل است، ابتدا خوب فکر می‌کند قبل از آنکه چیزی بگوید."
+        },
+        {
+            "id": 2258592,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اول اندیشه کند مرد که عاقل باشد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258593,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا زمانی دگر اندیشه نباید کردن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تا زمانی دیگر نباید دربارهٔ علت گفتن این موضوع فکر کرد، چون این فکر کردن جزوهٔ بیهوده است."
+        },
+        {
+            "id": 2258594,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که چرا گفتم و اندیشهٔ باطل باشد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 8767,
+            "authorName": "سیاوش",
+            "authorUrl": "",
+            "commentDate": "2015-06-19T05:02:57",
+            "htmlComment": "<p>سخن گفته دگر باز نیاید به دهن<br />اول اندیشه کند مرد که عاقل باشد<br />تا زمانی دگر اندیشه نباید کردن<br />که چرا گفتم و اندیشهٔ باطل باشد<br />آموزنده تر ازین چه باشد حیف که نرود می آهنی در سنگ</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143190,
+            "poemId": 28118,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لباشد",
+            "plainText": "سخن گفته دگر باز نیاید به دهن\r\nاول اندیشه کند مرد که عاقل باشد\r\nتا زمانی دگر اندیشه نباید کردن\r\nکه چرا گفتم و اندیشه باطل باشد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سخن گفته دگر باز نیاید به دهن</p></div>\r\n<div class=\"m2\"><p>اول اندیشه کند مرد که عاقل باشد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>تا زمانی دگر اندیشه نباید کردن</p></div>\r\n<div class=\"m2\"><p>که چرا گفتم و اندیشهٔ باطل باشد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 70560149,
+                    "poemId": 28118,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 137,
+                    "relationOrder": 1,
+                    "poetName": "جهان ملک خاتون",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jahan.gif",
+                    "fullUrl": "/jahan/divan/ghazal/sh537",
+                    "fullTitle": "جهان ملک خاتون » دیوان اشعار » غزلیات » شمارهٔ ۵۳۷",
+                    "htmlExcerpt": "<p>هر که را مهر رخ خوب تو در دل باشد</p>\r\n<p>گر بود غافل از آن وجه نه عاقل باشد</p>\r\n<p>هر که در سلسله ی زلف تو ای جان و جهان</p>\r\n<p>درنیاویخت توان گفت که غافل باشد</p>\r\n<p>گرنه خون جگر از دیده خورم در غم تو</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 112984,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 70560150,
+                    "poemId": 28118,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 22,
+                    "relationOrder": 2,
+                    "poetName": "صائب تبریزی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saeb.gif",
+                    "fullUrl": "/saeb/divan-saeb/ghazalkasa/sh3443",
+                    "fullTitle": "صائب تبریزی » دیوان اشعار » غزلیات » غزل شمارهٔ ۳۴۴۳",
+                    "htmlExcerpt": "<p>دل ازان دورتر افتاده که واصل باشد</p>\r\n<p>یار وحشی تر ازان است که در دل باشد</p>\r\n<p>چهره لیلی اگر پرده شرمی دارد</p>\r\n<p>چه ضرورست که زندانی محمل باشد؟</p>\r\n<p>عشق در وصل همان پرده نشین ادب است</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 55641,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 70560151,
+                    "poemId": 28118,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 121,
+                    "relationOrder": 3,
+                    "poetName": "جویای تبریزی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jooya.gif",
+                    "fullUrl": "/jooya/divan/ghazal/sh517",
+                    "fullTitle": "جویای تبریزی » دیوان اشعار » غزلیات » شمارهٔ ۵۱۷",
+                    "htmlExcerpt": "<p>من که در سیر گلم بیخودی مل باشد</p>\r\n<p>می و پیمانه ام از بوی گل و گل باشد</p>\r\n<p>خودنما گشته سر زلف تو از هر سر موی</p>\r\n<p>لازم طول امل عرض تجمل باشد</p>\r\n<p>با دل سوخته ام گرمی سرشار مکن</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 102405,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,115 @@
+{
+    "verses": [
+        {
+            "id": 2260181,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سگ هم از کوچکی پلید بود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سگ از بچگی به دلیل ذات ناپاکش، ناپاک و پلید است."
+        },
+        {
+            "id": 2260183,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اصل ناپاک از او پدید بود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 112570,
+            "authorName": "فاطمه دِل سَبُک (مهر۱۳۲۵ - تیر۱۴۰۲/یزد)",
+            "authorUrl": null,
+            "commentDate": "2023-10-11T20:24:51.8221988",
+            "htmlComment": "<p>ایراد بزرگ سعدی متشرع بودن اوست که گاه او را تا سطح یک آخوند و منبری تنزل میدهد.</p>\r\n<p>این برای مولانا و نظامی هم صادق است.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "7d8f807d-2f0b-496a-481c-08d9555377a0",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 112578,
+            "authorName": "رضا از کرمان",
+            "authorUrl": null,
+            "commentDate": "2023-10-12T00:11:19.7120144",
+            "htmlComment": "<p>سلام سرکار خانم صادقلو&nbsp;</p>\r\n<p>&nbsp; دقیقا دست روی اصل موضوع گذاشتید وکاملا با شما موافقم&nbsp;</p>\r\n<p>شاد باشید</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "ab86b6c8-607c-4f91-a3db-08d96a3cfa27",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 146794,
+            "poemId": 31576,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یدبود",
+            "plainText": "سگ هم از کوچکی پلید بود\r\nاصل ناپاک از او پدید بود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>سگ هم از کوچکی پلید بود</p></div>\r\n<div class=\"m2\"><p>اصل ناپاک از او پدید بود</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 7726651,
+                    "poemId": 31576,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 19,
+                    "relationOrder": 1,
+                    "poetName": "اوحدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhadi.gif",
+                    "fullUrl": "/ouhadi/jaamejam/sh119#bn3",
+                    "fullTitle": "اوحدی » جام جم » بخش ۱۱۹ - در ذکر معاد و تجرد کلی",
+                    "htmlExcerpt": "<p>نفس اگر پاک و گر پلید بود</p>\r\n<p>منزل هر یکی پدید بود</p>",
+                    "targetPoemId": 18266,
+                    "targetSectionIndex": 4,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,182 @@
+{
+    "verses": [
+        {
+            "id": 1941887,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از آمدن و رفتنِ ما سودی کو؟",
+            "languageId": null,
+            "coupletSummary": "به دنیا آمدن و مردن ما چه فایده‌ای برای جهان دارد؟ آیا نشانه ای از وجود ما در جهان هستی به جای می ماند؟"
+        },
+        {
+            "id": 1941894,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وز تارِ وجودِ عمرِ ما پودی کو؟",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1941886,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در چَنْبَرِ چرخِ جانِ چندین پاکان،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در حلقه‌ی چرخ زندگی، بسیاری از افراد خوب و پاک در حال سوختن و از بین رفتن‌اند. آیا خبری از دودی که باید حاصل این سوختن باشد، وجود دارد؟"
+        },
+        {
+            "id": 1941884,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "می‌سوزد و خاک می‌شود، دودی کو؟",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 175,
+            "poemId": 50273,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » درد زندگی  [۲۵-۱۶] » رباعی ۱۸",
+            "poemFullUrl": "/khayyam/tarane/tkh2/sh3",
+            "audioTitle": "رباعی ۱۸",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://t.me/Setiq",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "87547f3f-6160-472b-aebb-c75a96365172",
+            "mp3FileCheckSum": "311ec9c5bd7b9cdbc89aef9d4d69559c",
+            "mp3SizeInBytes": 209425,
+            "publishDate": "2016-07-28T00:00:00",
+            "fileLastUpdated": "2016-07-28T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50273.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/175",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 33408,
+            "authorName": "اردشیر",
+            "authorUrl": "",
+            "commentDate": "2014-01-24T18:08:15",
+            "htmlComment": "<p>با سلام<br />اثر گذاری فرزانگان و پاکان و ازادگان در چنبره هستی به سرعت بدست نیامده نشانه ها حاکی است که وجود اندیشمندان شوند گسترش دانش در گستره پهناور گیتی بوده است و تعدا کوچک ژرف اندیشان امروز فراتر از پندار است پس بایسته است که که از اینان به نیکی یاد کرد و بنده بر این باورم که اثر گذشتگان و بزرگانی مانند خیام از دود بیشتر است تا انجا که امروزه اندسته از انسانهایی که نمی خواهند واقعیتها را دریابند هر گاه به اثار این بزرگان دست پیدا می کنند بدون ابراز نظر ( موافق یا مخالف ) و در برخی  مواقع مجادله های تند از کنار این اثار عبور نمی کنند <br />پس دود نیست بلکه اثاری بسیار قوی است در اندازه اتشفشان که امروز بخش بزرگی از مردم در تمام رده های سنی را در بر گرفته است</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 9741,
+            "authorName": "محمود محمودی",
+            "authorUrl": "",
+            "commentDate": "2015-03-08T16:56:26",
+            "htmlComment": "<p>بلی وقتی انسان خود را جسم بینگارد البته که باید اینگونه شعر بگوید. خیام یا حالا هرکس چنین شعری گفته در یک مرحله از خود شناسی بوده و نیاز داشته که از مرحله عقل جزوی بگذرد و به مرحله حاکمیت خرد برسد.  تا پرسشکننده را مشاهده کند. ودر اینصورت نه سئوالی باقی می ماند نه جوابی!!!!!</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 18212,
+            "authorName": "مهدی",
+            "authorUrl": "",
+            "commentDate": "2016-01-12T01:01:40",
+            "htmlComment": "<p>خیام می گوید که امدن و و رفتن ما هیچ سودی ندارد. <br />سود برای که؟ یعنی برای چه کسی سود ندارد؟<br />باید گفت برای همه.<br />یعنی این امدن و شدن نه برای خود شخص سودی دارد،نه برای دیگران و نه حتی برای دنیا!<br />اولا شاید شخص به ظاهر اثری از  خود به جای بگذارد اما این اثر بعد از مردن او هیچ سودی برایش نخواهد داشت،هیچ سودی. مثلا اعمال خودش را می بیند که بهد از مردن سودی به حالش نخوهند داشت به فرض مثال همین تقویم جلالی،ایا بعد از مرگ حاصلی برای خیام خواهد داشت؟ ایا این اندازه گیری دقیق فصول و ماهها نفعی به حال او خواهد داشت؟گیرم که رسیدن بهار را به دقیق ترین شکل محاسبه کرده باشد،ایا با رسیدن بهار خیام نیز چون سبزه دوباره از خاک سرد خواهد رست؟ ایا این همه تعریف و تمجید از خیام سودی به حال او دارد و هوشیاری اش را دوباره به او اعطا خواهد کرد تا دوباره زنده و ذیشعور شود؟ <br />نه!<br />هیچ سودی برای او نخواهد داشت و خیام به فراست دریافته است که دیگر امید امدنش نیست و چو رفتی رفتی.<br />ثانیا این میراث به جای مانده نه تنها برای خود شخص،بلکه برای دنیا نیز هیچ سودی ندارد.زیرا تمامی این افکار علمی و فلسفی در بستر هیچ بوجود امده است.مانند اینکه صفر را بر صفر اضافه کنی،که نتیجه باز هم همان صفر خواهد بود.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 280846,
+            "poemId": 50273,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ودیکو",
+            "plainText": "از آمدن و رفتن ما سودی کو\r\nوز تار وجود عمر ما پودی کو\r\nدر چنبر چرخ جان چندین پاکان\r\nمی سوزد و خاک می شود دودی کو",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از آمدن و رفتنِ ما سودی کو؟</p></div>\r\n<div class=\"m2\"><p>وز تارِ وجودِ عمرِ ما پودی کو؟</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در چَنْبَرِ چرخِ جانِ چندین پاکان،</p></div>\r\n<div class=\"m2\"><p>می‌سوزد و خاک می‌شود، دودی کو؟</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 309208,
+                    "poemId": 50273,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh150",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۱۵۰",
+                    "htmlExcerpt": "<p>از آمدن و رفتن ما سودی کو</p>\r\n<p>وز تار امید عمر ما پودی کو</p>\r\n<p>چندین سروپای نازنینان جهان</p>\r\n<p>می‌سوزد و خاک می‌شود دودی کو</p>",
+                    "targetPoemId": 1268,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

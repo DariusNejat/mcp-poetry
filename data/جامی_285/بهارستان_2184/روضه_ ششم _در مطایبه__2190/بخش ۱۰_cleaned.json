@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 3003536,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نابینایی در شب تاریک چراغی در دست و سبویی بر دوش در راهی می رفت. فضولی به وی رسید و گفت: ای نادان روز و شب پیش تو یکسان است و روشنی و تاریکی در چشم تو برابر، این چراغ را فایده چیست؟",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مرد نابینا در یک شب تاریک با چراغی در دست و سبویی بر دوش، در حال حرکت بود. فردی کنجکاو به او رسید و گفت: \"ای احمق! روز و شب برای تو هیچ تفاوتی ندارد و روشنایی و تاریکی در نظرت یکسان است. پس این چراغ چه فایده‌ای دارد؟\""
+        },
+        {
+            "id": 3003537,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نابینا بخندید که این چراغ نه از بهر خود است، از برای چون تو کوردلان بی خرد است تا با من پهلو نزنند و سبوی مرا نشکنند.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نابینا لبخند بزن که این چراغ به خودی خود روشن نیست، بلکه برای افرادی مثل تو که کور و نادان هستند، روشن شده تا به من نزدیک نشوند و ظرف من را نشکنند."
+        },
+        {
+            "id": 3003538,
+            "vOrder": 3,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حال نادان را ز نادان به نمی داند کسی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچ‌کس حال فرد نادان را نمی‌فهمد، حتی اگر او در دانش و علم از بزرگانی چون بوعلی سینا هم بالاتر باشد."
+        },
+        {
+            "id": 3003519,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گرچه در دانش فزون از بوعلی سینا بود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003539,
+            "vOrder": 5,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "طعن نابینا زدی ای دم ز بینایی زده",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تو که خودت را بینا می‌دانی، با اشتباهاتت به نابینایی که در مسیر خودش است، طعنه زدی. در واقع، نابینای واقعی کسی است که درک درستی از وجود خود و دنیای اطرافش ندارد."
+        },
+        {
+            "id": 3003518,
+            "vOrder": 6,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زانکه نابینا به کار خویشتن بینا بود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364121,
+            "poemId": 83784,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ینابود",
+            "plainText": "حال نادان را ز نادان به نمی داند کسی\r\nگرچه در دانش فزون از بوعلی سینا بود\r\nطعن نابینا زدی ای دم ز بینایی زده\r\nزانکه نابینا به کار خویشتن بینا بود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>حال نادان را ز نادان به نمی داند کسی</p></div>\r\n<div class=\"m2\"><p>گرچه در دانش فزون از بوعلی سینا بود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>طعن نابینا زدی ای دم ز بینایی زده</p></div>\r\n<div class=\"m2\"><p>زانکه نابینا به کار خویشتن بینا بود</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

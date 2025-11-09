@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772368,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای خوش آنکو به عیب بینی خویش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که به عیوب خود آگاه باشد و در اصلاح آنها تلاش کند، می‌تواند الگوی خوبی برای هنرمندان و دیگران باشد."
+        },
+        {
+            "id": 4772369,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پیشوای هنروران گردد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772370,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "عیب او پیشِ دیدۀ دل او",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ماهیت و رفتار ناپسند دیگران در چشم دل خود او نمی‌بیند و به همین سبب، از عیب‌های خود غافل می‌شود."
+        },
+        {
+            "id": 4772371,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پردۀ عیبِ دیگران گردد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558976,
+            "poemId": 125478,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114336
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رانگردد",
+            "plainText": "ای خوش آنکو به عیب بینی خویش\r\nپیشوای هنروران گردد\r\nعیب او پیش دیدۀ دل او\r\nپردۀ عیب دیگران گردد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای خوش آنکو به عیب بینی خویش</p></div>\r\n<div class=\"m2\"><p>پیشوای هنروران گردد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>عیب او پیشِ دیدۀ دل او</p></div>\r\n<div class=\"m2\"><p>پردۀ عیبِ دیگران گردد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

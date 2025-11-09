@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2956950,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حکیم ششم چون سخن ساز کرد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: حکیم ششم، وقتی که شروع به گفتن کرد، کلامش را با این شیوه شروع نمود."
+        },
+        {
+            "id": 2956935,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سخن را بدین لهجه آغاز کرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2956934,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که میراند این شه بسی زنده را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این دنیا گاهی افرادی را به کام خود می‌کشد که زندگی‌شان به پایان می‌رسد، تا کسانی دیگر بتوانند بر سرزمین‌های پایدار و با دوام تسلط پیدا کنند."
+        },
+        {
+            "id": 2956933,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که مالک شود ملک پاینده را",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2956924,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فرو شد سر او درین سرگذشت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: او به شدت در این ماجرا غرق شده است، به طوری که مرگ دیگران هم نتوانسته او را ترک کند."
+        },
+        {
+            "id": 2956918,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به مرگ کسان مرگ ازو برنگشت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 329391,
+            "poemId": 66285,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 23,
+            "ganjoorMetre": {
+                "id": 23,
+                "urlSlug": null,
+                "rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)",
+                "name": null,
+                "description": null,
+                "verseCount": 175420
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "",
+            "plainText": "حکیم ششم چون سخن ساز کرد\r\nسخن را بدین لهجه آغاز کرد\r\nکه میراند این شه بسی زنده را\r\nکه مالک شود ملک پاینده را\r\nفرو شد سر او درین سرگذشت\r\nبه مرگ کسان مرگ ازو برنگشت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>حکیم ششم چون سخن ساز کرد</p></div>\r\n<div class=\"m2\"><p>سخن را بدین لهجه آغاز کرد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>که میراند این شه بسی زنده را</p></div>\r\n<div class=\"m2\"><p>که مالک شود ملک پاینده را</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>فرو شد سر او درین سرگذشت</p></div>\r\n<div class=\"m2\"><p>به مرگ کسان مرگ ازو برنگشت</p></div></div>",
+            "poemFormat": 3,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,116 @@
+{
+    "verses": [
+        {
+            "id": 2260082,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با هر کسی به مذهب وی باید اتفاق",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای همراهی و همفکری با هر فردی، لازم است که به اصول و باورهای او احترام گذاشت. یا باید در زمینه‌های مشترک به توافق رسید، یا ممکن است بهتر باشد که از یکدیگر فاصله بگیریم."
+        },
+        {
+            "id": 2260076,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شرطست یا موافقت جمع یا فراق",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146813,
+            "poemId": 31595,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اق",
+            "plainText": "با هر کسی به مذهب وی باید اتفاق\r\nشرطست یا موافقت جمع یا فراق",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>با هر کسی به مذهب وی باید اتفاق</p></div>\r\n<div class=\"m2\"><p>شرطست یا موافقت جمع یا فراق</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 40426131,
+                    "poemId": 31595,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 58,
+                    "relationOrder": 1,
+                    "poetName": "وطواط",
+                    "poetImageUrl": "/api/ganjoor/poet/image/vatvat.gif",
+                    "fullUrl": "/vatvat/ghasv/sh124",
+                    "fullTitle": "وطواط » قصاید » شمارهٔ ۱۲۴ - نیز در ستایش شمس‌الدین وزیر",
+                    "htmlExcerpt": "<p>ای صدر سروران زمانه به اتفاق</p>\r\n<p>جود تویی نهایت و بر تویی نفاق</p>\r\n<p>تو شمسی و ز نور تو حساد محترق</p>\r\n<p>آری ستاره را بود از شمس احتراق</p>\r\n<p>ایام با مخالف تو هست در خلاف</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 65216,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 40426132,
+                    "poemId": 31595,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 162,
+                    "relationOrder": 2,
+                    "poetName": "حمیدالدین بلخی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/hamid.gif",
+                    "fullUrl": "/hamid/maghamat/sh19",
+                    "fullTitle": "حمیدالدین بلخی » مقامات حمیدی » المقامة الثامنة عشر - فی الفقه",
+                    "htmlExcerpt": "<p>مردی به هشت زن ز سر بیخودی بگفت</p>\r\n<p>هر گه دو را نکاح کنم شد یکی طلاق</p>\r\n<p>هر هشت را بخواست پراکنده بیدخول</p>\r\n<p>زینها کرا وصال بود یا کرا فراق؟</p>\r\n<p>در حکم شرع اول و هفتم روا بود</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 125433,
+                    "targetSectionIndex": 12,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 40426133,
+                    "poemId": 31595,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 137,
+                    "relationOrder": 3,
+                    "poetName": "جهان ملک خاتون",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jahan.gif",
+                    "fullUrl": "/jahan/divan/ghazal/sh860",
+                    "fullTitle": "جهان ملک خاتون » دیوان اشعار » غزلیات » شمارهٔ ۸۶۰",
+                    "htmlExcerpt": "<p>ما را ز حد برفت ز درد تو اشتیاق</p>\r\n<p>تا کی کشیم زهر فراق تو در مذاق</p>\r\n<p>رحمی به حال زار من مستمند کن</p>\r\n<p>زان رو که نیستم پس ازین طاقت فراق</p>\r\n<p>آن طاق و جفت من که ببازید عشق تو</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 113307,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 1
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

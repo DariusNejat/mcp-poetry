@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2996361,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خوش آمد صحبت احباب جامی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خوشا بودن در جمع دوستان و صحبت با آنها، اما شاید بهتر باشد که از این صحبت‌ها فاصله بگیریم."
+        },
+        {
+            "id": 2996360,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ولیکن ترک صحبت زان به آمد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996359,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "طراز کسوت صحبت درین بزم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در این مهمانی و فضایی که پر از روح و احساس است، هر کس به نوعی در مورد کیفیت و سبک صحبت کردنش صحبت می‌کند و نشان می‌دهد که چگونه وارد این جمع شده است."
+        },
+        {
+            "id": 2996358,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وجدت الناس اخبر تقله آمد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352291,
+            "poemId": 80316,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "هامد",
+            "plainText": "خوش آمد صحبت احباب جامی\r\nولیکن ترک صحبت زان به آمد\r\nطراز کسوت صحبت درین بزم\r\nوجدت الناس اخبر تقله آمد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خوش آمد صحبت احباب جامی</p></div>\r\n<div class=\"m2\"><p>ولیکن ترک صحبت زان به آمد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>طراز کسوت صحبت درین بزم</p></div>\r\n<div class=\"m2\"><p>وجدت الناس اخبر تقله آمد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 48551054,
+                    "poemId": 80316,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 9,
+                    "relationOrder": 1,
+                    "poetName": "عطار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/attar.gif",
+                    "fullUrl": "/attar/elahiname/ebkhsh21/sh3#bn64",
+                    "fullTitle": "عطار » الهی نامه » بخش بیست و یکم » (۱) حکایت امیر بلخ و عاشق شدن دختر او",
+                    "htmlExcerpt": "<p>چو دو ابروش پیوسته به آمد</p>\r\n<p>کمانی بود کاوّل در زه آمد</p>",
+                    "targetPoemId": 33513,
+                    "targetSectionIndex": 65,
+                    "poetMorePoemsLikeThisCount": 2
+                },
+                {
+                    "id": 48551055,
+                    "poemId": 80316,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 2,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/7ourang/7-5-yusof-zoleykha/sh2#bn18",
+                    "fullTitle": "جامی » هفت اورنگ » یوسف و زلیخا » بخش ۲ - افتتاح نامه به نام یگانه ای که چشمه روشن مهر از دریای نوالش یک نم است و دفتر ملون سپهر از آیات کمالش یک رقم",
+                    "htmlExcerpt": "<p>به ما زان منت هستی نه آمد</p>\r\n<p>که هست و هستی و هستی ده آمد</p>",
+                    "targetPoemId": 66092,
+                    "targetSectionIndex": 19,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 48551056,
+                    "poemId": 80316,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 133,
+                    "relationOrder": 3,
+                    "poetName": "سلیمی جرونی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jarooni.gif",
+                    "fullUrl": "/jarooni/shirinofarhad/sh49",
+                    "fullTitle": "سلیمی جرونی » شیرین و فرهاد » بخش ۴۹ - طلب کردن خسرو شاپور را و تنها ماندن شیرین و زاری نمودن روز و شب",
+                    "htmlExcerpt": "<p>چو خسرو را دگر سر باره آمد</p>\r\n<p>طلبکار وصال آن مه آمد</p>",
+                    "targetPoemId": 111306,
+                    "targetSectionIndex": 2,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

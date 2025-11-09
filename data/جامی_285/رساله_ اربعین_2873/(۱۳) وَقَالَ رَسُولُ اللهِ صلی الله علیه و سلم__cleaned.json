@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772308,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای شده مَحْرَمِ مجالس، پس",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای کسی که به خاطر حضور تو در مجالس، راز هر جلسه به تو سپرده می‌شود، پس این اطلاعات نزد تو امانت است و باید نگه‌داری."
+        },
+        {
+            "id": 4772309,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "راز هر مجلسی امانت تست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772310,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مکن افشای راز مجلسِ کس",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: راز کسی را در جمع فاش نکن، زیرا افشای آن به معنای خیانت به اوست."
+        },
+        {
+            "id": 4772311,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زانکه افشای آن خیانت تست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558961,
+            "poemId": 125463,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انتتست",
+            "plainText": "ای شده محْرم مجالس پس\r\nراز هر مجلسی امانت تست\r\nمکن افشای راز مجلس کس\r\nزانکه افشای آن خیانت تست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای شده مَحْرَمِ مجالس، پس</p></div>\r\n<div class=\"m2\"><p>راز هر مجلسی امانت تست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>مکن افشای راز مجلسِ کس</p></div>\r\n<div class=\"m2\"><p>زانکه افشای آن خیانت تست</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

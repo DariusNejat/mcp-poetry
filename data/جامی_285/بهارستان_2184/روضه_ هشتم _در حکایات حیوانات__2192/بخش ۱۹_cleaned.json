@@ -1,0 +1,150 @@
+{
+    "verses": [
+        {
+            "id": 3004395,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اشتری و درازگوشی همراه می رفتند. به کنار جوی بزرگی رسیدند. اول اشتر در آمد چون به میان جوی رسید آب تا شکم وی برآمد. درازگوش را آواز داد که درآی که آب تا شکم بیش نیست!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: یک الاغ و یک شتر در حال حرکت بودند که به کنار رودخانه بزرگی رسیدند. ابتدا شتر وارد آب شد و وقتی به وسط رودخانه رسید، آب تا شکم او بالا آمد. سپس شتر به الاغ گفت که بیا داخل، چون آب بیشتر از شکم نیست!"
+        },
+        {
+            "id": 3004394,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "درازگوش گفت: راست می گویی اما از شکم تا شکم تفاوت است، آبی که به شکم تو نزدیک گشت از پشت من بخواهد گذشت!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: درازگوش گفت: درست می‌گویی، اما بین شکم‌ها تفاوت وجود دارد. آبی که به شکم تو نزدیک شده، از پشت من نمی‌تواند عبور کند!"
+        },
+        {
+            "id": 3004393,
+            "vOrder": 3,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای برادر از تو بهتر هیچ کس نشناسدت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای برادر، هیچ‌کس از تو بهتر نیست، چون باید خودت را بشناسی و بر خودت تکیه کنی. پس از خود راضی نباش و در مقایسه با دیگران، خودت را بزرگتر نپندار."
+        },
+        {
+            "id": 3004392,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زانچه هستی یکسر مو خویش را افزون منه",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3004391,
+            "vOrder": 5,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر فزون از قدر تو بستایدت نابخردی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر کسی بیش از اندازه نسبت به تو تعریف و تمجید کند، بدان که نادانی است. خود را بشناس و از حد و اندازه‌ات خارج نشو."
+        },
+        {
+            "id": 3004390,
+            "vOrder": 6,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قدر خود بشناس و پای از حد خود بیرون منه",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 116968,
+            "authorName": "محمد نصری",
+            "authorUrl": null,
+            "commentDate": "2024-02-26T19:52:55.5005997",
+            "htmlComment": "<p>درود برشما&nbsp;</p>\n<p>منظور از دراز گوش اینجا خرگوش هست یا الاغ ؟؟؟</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "7a085454-c6de-4b39-0173-08dbe91532de",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 118175,
+            "authorName": "محمد نصری",
+            "authorUrl": null,
+            "commentDate": "2024-04-18T01:46:53.5529515",
+            "htmlComment": "<p>درس خودشناسی حکیم جامی&nbsp;</p>\n<p>به به !!👌💪💪👍😉</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "7a085454-c6de-4b39-0173-08dbe91532de",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 364341,
+            "poemId": 83874,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ونمنه",
+            "plainText": "ای برادر از تو بهتر هیچ کس نشناسدت\r\nزانچه هستی یکسر مو خویش را افزون منه\r\nگر فزون از قدر تو بستایدت نابخردی\r\nقدر خود بشناس و پای از حد خود بیرون منه",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای برادر از تو بهتر هیچ کس نشناسدت</p></div>\r\n<div class=\"m2\"><p>زانچه هستی یکسر مو خویش را افزون منه</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر فزون از قدر تو بستایدت نابخردی</p></div>\r\n<div class=\"m2\"><p>قدر خود بشناس و پای از حد خود بیرون منه</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

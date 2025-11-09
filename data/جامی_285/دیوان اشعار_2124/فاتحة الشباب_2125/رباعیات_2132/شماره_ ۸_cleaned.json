@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987365,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "من ناحیة الوصال هبت نفحات",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من در نزدیکی وصال، نسیم‌هایی خوشبو وزید که دل ما را به شوق و نشاط آورد."
+        },
+        {
+            "id": 2987357,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فارتاح فؤادنا لشم الفوحات",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987355,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در وادی هجر تشنه لب می مردیم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ما در دوران جدایی با دل تنگی و تشنگی می‌مردیم، اما ناگهان از رحمت و لطف محبوب، قطره‌هایی از باران بر ما نازل شد."
+        },
+        {
+            "id": 2987354,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آمد ز سحاب لطف جانان رشحات",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351540,
+            "poemId": 79627,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "حات",
+            "plainText": "من ناحیة الوصال هبت نفحات\r\nفارتاح فؤادنا لشم الفوحات\r\nدر وادی هجر تشنه لب می مردیم\r\nآمد ز سحاب لطف جانان رشحات",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>من ناحیة الوصال هبت نفحات</p></div>\r\n<div class=\"m2\"><p>فارتاح فؤادنا لشم الفوحات</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>در وادی هجر تشنه لب می مردیم</p></div>\r\n<div class=\"m2\"><p>آمد ز سحاب لطف جانان رشحات</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

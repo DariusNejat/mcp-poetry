@@ -1,0 +1,152 @@
+{
+    "verses": [
+        {
+            "id": 1942006,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر مَفْرشِ خاک خفتگان می‌بینم،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بر روی زمین، افرادی خوابیده را می‌بینم که در زیر خاک پنهان شده‌اند."
+        },
+        {
+            "id": 1941998,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در زیر زمین نهفتگان می‌بینم؛",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1941999,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چندان‌که به صحرای عدم می‌نگرم،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هرچقدر که به فضای خالی و عدم می‌نگرم، افرادی که هرگز نیامده‌اند و کسانی که رفته‌اند را مشاهده می‌کنم!"
+        },
+        {
+            "id": 1942000,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ناآمدگان و رفتگان می‌بینم!",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 233,
+            "poemId": 50307,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » گردش دوران  [۵۶-۳۵] » رباعی ۵۲",
+            "poemFullUrl": "/khayyam/tarane/tkh4/sh18",
+            "audioTitle": "رباعی ۵۱",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "31f8a53e-dcbf-4e59-8bcd-2a661c4133f6",
+            "mp3FileCheckSum": "7d5843318e27320bd5b6583e8c0d45d7",
+            "mp3SizeInBytes": 150336,
+            "publishDate": "2016-08-10T00:00:00",
+            "fileLastUpdated": "2016-08-10T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50307.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/233",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 280880,
+            "poemId": 50307,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فتگانمیبینم",
+            "plainText": "بر مفْرش خاک خفتگان می بینم\r\nدر زیر زمین نهفتگان می بینم\r\nچندان که به صحرای عدم می نگرم\r\nناآمدگان و رفتگان می بینم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بر مَفْرشِ خاک خفتگان می‌بینم،</p></div>\r\n<div class=\"m2\"><p>در زیر زمین نهفتگان می‌بینم؛</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>چندان‌که به صحرای عدم می‌نگرم،</p></div>\r\n<div class=\"m2\"><p>ناآمدگان و رفتگان می‌بینم!</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 309717,
+                    "poemId": 50307,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh125",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۱۲۵",
+                    "htmlExcerpt": "<p>بر مفرش خاک خفتگان می‌بینم</p>\r\n<p>در زیرزمین نهفتگان می‌بینم</p>\r\n<p>چندانکه به صحرای عدم مینگرم</p>\r\n<p>ناآمدگان و رفتگان می‌بینم</p>",
+                    "targetPoemId": 1243,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 309718,
+                    "poemId": 50307,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 9,
+                    "relationOrder": 2,
+                    "poetName": "عطار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/attar.gif",
+                    "fullUrl": "/attar/mokhtarname/bb24/sh39",
+                    "fullTitle": "عطار » مختارنامه » باب بیست و چهارم:درآنكه مرگ لازم وروی زمین خاك رفتگانست » شمارهٔ ۳۹",
+                    "htmlExcerpt": "<p>بر بستر خاک خفتگان میبینم</p>\r\n<p>در زیر زمین نهفتگان میبینم</p>\r\n<p>چندان که به صحرای عدم مینگرم</p>\r\n<p>ناآمدگان و رفتگان میبینم</p>",
+                    "targetPoemId": 35026,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 1
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": true
+}

@@ -1,0 +1,100 @@
+{
+    "verses": [
+        {
+            "id": 2260204,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر ز هفت آسمان گزند آید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر آسیب یا سختی از هفت آسمان به کسی برسد، به طور حتم بر بدن نیازمند و آسیب‌پذیر او تأثیر خواهد گذاشت."
+        },
+        {
+            "id": 2260205,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "راست بر عضو مستمند آید",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146787,
+            "poemId": 31569,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نداید",
+            "plainText": "گر ز هفت آسمان گزند آید\r\nراست بر عضو مستمند آید",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گر ز هفت آسمان گزند آید</p></div>\r\n<div class=\"m2\"><p>راست بر عضو مستمند آید</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 7714830,
+                    "poemId": 31569,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/hadighe/hdgh10/sh24#bn14",
+                    "fullTitle": "سنایی » حدیقة الحقیقه و شریعة الطریقه » الباب العاشر فی سبب تصنیف الکتاب و بیان کتابة هذا الکتاب رعایة لذوی الالباب » بخش ۲۴ - فی ذم‌الجهال والناصحین لهم",
+                    "htmlExcerpt": "<p>یک سخن در وجود چند آید</p>\r\n<p>که همه خلق را پسند آید</p>",
+                    "targetPoemId": 49780,
+                    "targetSectionIndex": 15,
+                    "poetMorePoemsLikeThisCount": 1
+                },
+                {
+                    "id": 7714831,
+                    "poemId": 31569,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 19,
+                    "relationOrder": 2,
+                    "poetName": "اوحدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ouhadi.gif",
+                    "fullUrl": "/ouhadi/jaamejam/sh95#bn8",
+                    "fullTitle": "اوحدی » جام جم » بخش ۹۵ - در زهد",
+                    "htmlExcerpt": "<p>خلوت از بهر آن پسند آید</p>\r\n<p>که حواس تنت به بند آید</p>",
+                    "targetPoemId": 18242,
+                    "targetSectionIndex": 9,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

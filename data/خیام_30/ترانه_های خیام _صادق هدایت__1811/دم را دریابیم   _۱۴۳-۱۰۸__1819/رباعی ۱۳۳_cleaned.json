@@ -1,0 +1,183 @@
+{
+    "verses": [
+        {
+            "id": 1942381,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "می نوش که عمرِ جاودانی این است،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بنوش زیرا که زندگی ابدی در همین لحظه نهفته است، و تنها ثمره جوانی تو همین تجربه و لذتی است که اکنون می‌چشی."
+        },
+        {
+            "id": 1942380,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خود حاصِلَت از دوْرِ جوانی این است.",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942379,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هنگامِ گُل و مُل است و یاران سرمست،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی است که گل‌ها شکفته‌اند و دوستان خوشحال و سرمست هستند. لحظه‌ای را خوش بگذران، چرا که زندگی همین لحظات زیباست."
+        },
+        {
+            "id": 1942378,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خوش باش دمی، که زندگانی این است.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 317,
+            "poemId": 50388,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » دم را دریابیم   [۱۴۳-۱۰۸] » رباعی ۱۳۳",
+            "poemFullUrl": "/khayyam/tarane/tkh8/sh26",
+            "audioTitle": "رباعی ۱۳۲",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "cb030202-dc94-46e1-bf20-14c0105628ac",
+            "mp3FileCheckSum": "040cd7cd8c21a24d3f71c37228953ca4",
+            "mp3SizeInBytes": 173448,
+            "publishDate": "2016-08-12T00:00:00",
+            "fileLastUpdated": "2016-08-12T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50388.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/317",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 5161,
+            "authorName": "مهدی",
+            "authorUrl": "",
+            "commentDate": "2015-10-29T11:20:35",
+            "htmlComment": "<p>در بیت دوم :<br />هنگام گل است و سبزه ، یاران سرمست <br />خوش باش دهی که زندگانی این است <br />نیز ذکر شده</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 71231,
+            "authorName": "سیاووش",
+            "authorUrl": "",
+            "commentDate": "2017-06-27T13:18:12",
+            "htmlComment": "<p>در مجموعه ی رباعیات خیام این شعر توسط آقای محمدرضا شجریان خوانده شده است.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 280961,
+            "poemId": 50388,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انیایناست",
+            "plainText": "می نوش که عمر جاودانی این است\r\nخود حاصلت از دوْر جوانی این است\r\nهنگام گل و مل است و یاران سرمست\r\nخوش باش دمی که زندگانی این است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>می نوش که عمرِ جاودانی این است،</p></div>\r\n<div class=\"m2\"><p>خود حاصِلَت از دوْرِ جوانی این است.</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هنگامِ گُل و مُل است و یاران سرمست،</p></div>\r\n<div class=\"m2\"><p>خوش باش دمی، که زندگانی این است.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 25659231,
+                    "poemId": 50388,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 3,
+                    "relationOrder": 1,
+                    "poetName": "خیام",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khayyam.gif",
+                    "fullUrl": "/khayyam/robaee/sh47",
+                    "fullTitle": "خیام » رباعیات » رباعی شمارهٔ ۴۷",
+                    "htmlExcerpt": "<p>می نوش که عمر جاودانی این است</p>\r\n<p>خود حاصلت از دور جوانی این است</p>\r\n<p>هنگام گل و باده و یاران سرمست</p>\r\n<p>خوش باش دمی که زندگانی این است</p>",
+                    "targetPoemId": 1165,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 25659232,
+                    "poemId": 50388,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 182,
+                    "relationOrder": 2,
+                    "poetName": "صغیر اصفهانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saghir.gif",
+                    "fullUrl": "/saghir/divan/robaee/sh27",
+                    "fullTitle": "صغیر اصفهانی » دیوان اشعار » رباعیات » شمارهٔ ۳۳",
+                    "htmlExcerpt": "<p>مغرور مباش نکته دانی این است</p>\r\n<p>با خلق بساز مهربانی این است</p>\r\n<p>بی‌خوف و طمع بخدمت مردم کوش</p>\r\n<p>کیفیت دور زندگانی این است</p>",
+                    "targetPoemId": 135982,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

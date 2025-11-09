@@ -1,0 +1,60 @@
+{
+    "verses": [
+        {
+            "id": 2260289,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 16,
+            "sectionIndex2": 7,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و کل بلیغ بالغ السعی فی دمی",
+            "languageId": 2,
+            "coupletSummary": "هوش مصنوعی: هر شخصی که در تلاش است و با توانایی‌های بالایی فعالیت می‌کند، زمانی که در نزدیکی محبوبش قرار دارد، احساس دلگرمی و شوق بیشتری خواهد داشت."
+        },
+        {
+            "id": 2260290,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 16,
+            "sectionIndex2": 7,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اذا کان فی حی الحبیب حبیب",
+            "languageId": 2,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 563947,
+            "poemId": 125547,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 16,
+            "number": 16,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": null,
+            "ganjoorMetre": null,
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ب",
+            "plainText": "و کل بلیغ بالغ السعی فی دمی\r\nاذا کان فی حی الحبیب حبیب",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>و کل بلیغ بالغ السعی فی دمی</p></div>\r\n<div class=\"m2\"><p>اذا کان فی حی الحبیب حبیب</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": "ar",
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985563,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ساغری می گفت دزدان معانی برده اند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ساغر می‌گفت که دزدان معانی، مفهوم‌های زیبا را از شعر من دزدیده‌اند، هر جا که در شعر من یک معنی خوب پیدا کرده‌اند."
+        },
+        {
+            "id": 2985562,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر کجا در شعر من یک معنی خوش دیده اند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985561,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دیدم اکثر شعرهایش را یکی معنی نداشت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شعرهای او را که خواندم، متوجه شدم اکثرشان معنای روشنی ندارند. راست می‌گفت آن کسی که می‌گفت معانی شعرهایش را کسی با خود برده است."
+        },
+        {
+            "id": 2985560,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "راست می گفت آنکه معنیهاش را دزدیده اند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351273,
+            "poemId": 79563,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "دیدهاند",
+            "plainText": "ساغری می گفت دزدان معانی برده اند\r\nهر کجا در شعر من یک معنی خوش دیده اند\r\nدیدم اکثر شعرهایش را یکی معنی نداشت\r\nراست می گفت آنکه معنیهاش را دزدیده اند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ساغری می گفت دزدان معانی برده اند</p></div>\r\n<div class=\"m2\"><p>هر کجا در شعر من یک معنی خوش دیده اند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دیدم اکثر شعرهایش را یکی معنی نداشت</p></div>\r\n<div class=\"m2\"><p>راست می گفت آنکه معنیهاش را دزدیده اند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

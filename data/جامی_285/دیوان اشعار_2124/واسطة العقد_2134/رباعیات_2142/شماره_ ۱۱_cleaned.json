@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001948,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "قد قل الی میلک ای جان و جهان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای جان و جهان، به سوی تو می‌آیم و برای دستیابی به تو تلاش می‌کنم."
+        },
+        {
+            "id": 3001949,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "و اعتاص علی نیلک ای جان و جهان",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001950,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دست املم به جیب وصلت نرسید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دست من به رشد و کامیابی‌ات نرسید، اما تو همچنان با منی، ای محبوب و سرمایهٔ زندگی‌ام."
+        },
+        {
+            "id": 3001951,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فالان یدی و ذیلک ای جان و جهان",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352832,
+            "poemId": 80750,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یلکایجانوجهان",
+            "plainText": "قد قل الی میلک ای جان و جهان\r\nو اعتاص علی نیلک ای جان و جهان\r\nدست املم به جیب وصلت نرسید\r\nفالان یدی و ذیلک ای جان و جهان",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>قد قل الی میلک ای جان و جهان</p></div>\r\n<div class=\"m2\"><p>و اعتاص علی نیلک ای جان و جهان</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دست املم به جیب وصلت نرسید</p></div>\r\n<div class=\"m2\"><p>فالان یدی و ذیلک ای جان و جهان</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

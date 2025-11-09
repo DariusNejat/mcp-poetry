@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2259798,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یکی را دیدم اندر جایگاهی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: یک نفر را دیدم که در جایی مشغول حفاری بود و به دنبال قبر یک پادشاه می‌گشت."
+        },
+        {
+            "id": 2259799,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 2,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که می‌کاوید قبر پادشاهی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259800,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به دست از بارگاهش خاک می‌رفت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اشک از چشمانش می‌ریخت و با دل‌شکستگی به سمت زمین می‌نگریست، گویی از بزرگی و عظمت او دور شده و دلش پر از غم بود."
+        },
+        {
+            "id": 2259801,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 3,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سرشک از دیده می‌بارید و می‌گفت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259802,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ندانم پادشه یا پاسبانی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من نمی‌دانم که او پادشاه است یا فقط یک نگهبان، اما چیزی که می‌بینم این است که او تنها مشتی استخوان دارد."
+        },
+        {
+            "id": 2259803,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": 4,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همی بینم که مشتی استخوانی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143361,
+            "poemId": 28280,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "",
+            "plainText": "یکی را دیدم اندر جایگاهی\r\nکه می کاوید قبر پادشاهی\r\nبه دست از بارگاهش خاک می رفت\r\nسرشک از دیده می بارید و می گفت\r\nندانم پادشه یا پاسبانی\r\nهمی بینم که مشتی استخوانی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>یکی را دیدم اندر جایگاهی</p></div>\r\n<div class=\"m2\"><p>که می‌کاوید قبر پادشاهی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>به دست از بارگاهش خاک می‌رفت</p></div>\r\n<div class=\"m2\"><p>سرشک از دیده می‌بارید و می‌گفت</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>ندانم پادشه یا پاسبانی</p></div>\r\n<div class=\"m2\"><p>همی بینم که مشتی استخوانی</p></div></div>",
+            "poemFormat": 3,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

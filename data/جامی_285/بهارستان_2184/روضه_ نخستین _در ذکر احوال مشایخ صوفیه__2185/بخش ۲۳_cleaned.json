@@ -1,0 +1,132 @@
+{
+    "verses": [
+        {
+            "id": 3002675,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بشر حافی را - رحمة الله علیه - مریدی با وی گفت: چون نان به دست آورم نمی دانم که به کدام نان خورش خورم فرمود که نعمت عافیت را فرا یاد آر و آن را نان خورش خویش انگار.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: حضرت بشر حافی - رحمة الله علیه - یک بار به مریدش گفت: وقتی که نان به دست می‌آوری، نمی‌دانی کدام خورشت را بخوری. او فرمود: نعمت سلامتی را به یاد داشته باش و آن را به عنوان خورشت خودت در نظر بگیر."
+        },
+        {
+            "id": 3002674,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو نان خشک نهد پیش خویش ناداری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که فردی نادار و بی‌پول، نان خشکی را در مقابل خود می‌گذارد، روح‌اش پرورش می‌یابد و تغذیه می‌شود از آن خوان فقر و تنگدستی. این وضعیت می‌تواند به معنای رشد و تکامل روحی در شرایط سخت باشد."
+        },
+        {
+            "id": 3002673,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که روح را دهد از خوان فقر پرورشی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002683,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به نان خورش چو شود طبعش آن زمان مایل",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که کسی به مزه نان و خورش علاقه‌مند می‌شود، در واقع به بهبود شرایط و عافیت خود می‌اندیشد، اما اگر صحبت از حال نیک و سلامت او نباشد، هیچ نوع نان و خورش هم او را جذب نمی‌کند."
+        },
+        {
+            "id": 3002672,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو ذکر عافیتش نیست هیچ نان خورشی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 29820,
+            "poemId": 83695,
+            "poemFullTitle": "جامی » بهارستان » روضهٔ نخستین (در ذکر احوال مشایخ صوفیه) » بخش ۲۳",
+            "poemFullUrl": "/jami/baharestan/rowze1/sh23",
+            "audioTitle": "بخش ۲۳",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "567da0a0-606b-4e95-974e-4ad1fa2c9753",
+            "mp3FileCheckSum": "c0e65d26375cfaafc0e4c1cd1b609863",
+            "mp3SizeInBytes": 1125935,
+            "publishDate": "2024-12-31T21:17:20.6943423",
+            "fileLastUpdated": "2024-12-31T21:17:10.0139476",
+            "mp3Url": "https://i.ganjoor.net/ak/83695-fz-1536423929.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/29820",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 363957,
+            "poemId": 83695,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ورشی",
+            "plainText": "چو نان خشک نهد پیش خویش ناداری\r\nکه روح را دهد از خوان فقر پرورشی\r\nبه نان خورش چو شود طبعش آن زمان مایل\r\nچو ذکر عافیتش نیست هیچ نان خورشی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چو نان خشک نهد پیش خویش ناداری</p></div>\r\n<div class=\"m2\"><p>که روح را دهد از خوان فقر پرورشی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>به نان خورش چو شود طبعش آن زمان مایل</p></div>\r\n<div class=\"m2\"><p>چو ذکر عافیتش نیست هیچ نان خورشی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

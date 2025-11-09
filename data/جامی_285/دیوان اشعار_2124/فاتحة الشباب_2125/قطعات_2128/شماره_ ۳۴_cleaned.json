@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985656,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "برای نعمت دنیا که خاک بر سر آن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به خاطر دنیای فانی و بی‌ارزشش نباید خود را زیر بار منت افراد نالایق قرار دادی."
+        },
+        {
+            "id": 2985654,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "منه ز منت هر سفله بار بر گردن",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985653,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به یک دو روز رود نعمتش ز دست ولی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر انسان برای مدتی از نعمت‌ها برخوردار شود، ممکن است آن نعمت‌ها به راحتی از دست بروند. اما در عوض، اگر به دنبال زندگی نادرست و پر از عیب باشی، این عیب و ننگ همیشه بر دوش تو خواهد بود. "
+        },
+        {
+            "id": 2985652,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بماندت ابدالدهر عار بر گردن",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351290,
+            "poemId": 79580,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اربرگردن",
+            "plainText": "برای نعمت دنیا که خاک بر سر آن\r\nمنه ز منت هر سفله بار بر گردن\r\nبه یک دو روز رود نعمتش ز دست ولی\r\nبماندت ابدالدهر عار بر گردن",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>برای نعمت دنیا که خاک بر سر آن</p></div>\r\n<div class=\"m2\"><p>منه ز منت هر سفله بار بر گردن</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>به یک دو روز رود نعمتش ز دست ولی</p></div>\r\n<div class=\"m2\"><p>بماندت ابدالدهر عار بر گردن</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

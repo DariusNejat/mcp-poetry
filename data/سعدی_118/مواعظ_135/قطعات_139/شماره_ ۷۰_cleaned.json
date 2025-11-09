@@ -1,0 +1,156 @@
+{
+    "verses": [
+        {
+            "id": 2258587,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کاملانند در لباس حقیر",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: افراد با ویژگی‌های برجسته و ارزشمند، در ظاهری ساده و بی‌اهمیت به چشم می‌آیند، همانند مرواریدهایی که درون صدف پنهان شده‌اند."
+        },
+        {
+            "id": 2258588,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همچو لؤلؤ که در صدف باشد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258589,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای که در بند آب حیوانی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای کسی که در پی آب حیات هستی، کوزه‌ای بگذار تا تبدیل به ظرفی از زر و جواهر شود."
+        },
+        {
+            "id": 2258590,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کوزه بگذار تا خزف باشد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 59495,
+            "authorName": "روح اله",
+            "authorUrl": "",
+            "commentDate": "2020-06-22T09:57:02",
+            "htmlComment": "<p>سلام<br />شعر سخت و سنگین و نامفهومی بنظر میرسه<br />کسی میتونه کمک کنه؟</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 59554,
+            "authorName": "nabavar",
+            "authorUrl": "",
+            "commentDate": "2020-06-22T22:59:52",
+            "htmlComment": "<p>گرامی روح الله<br />کاملانند در لباس حقیر<br />همچو لؤلؤ که در صدف باشد<br />ای که در بند آب حیوانی<br />کوزه بگذار تا خزف باشد<br />گویا می گوید: انسان های کامل دربند لباس فاخر و گرانبها نیستند مانند مروارید با ارزشی که در صدف پنهان است <br />انسان کامل را به مروارید تشنیه کرده.<br />بیت دوم:<br />ای آن که به دنبال آب حیاتی همان ظرف گلی بهتر است از کوزه ، که کنایه از بی پیرایه  و ساده زندگی کردن است.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "324583ea-8b59-4bac-2898-08d91e912ac2",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 59556,
+            "authorName": "nabavar",
+            "authorUrl": "",
+            "commentDate": "2020-06-22T23:14:31",
+            "htmlComment": "<p>پوزش <br />تشبیه درست است</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "324583ea-8b59-4bac-2898-08d91e912ac2",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143189,
+            "poemId": 28117,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فباشد",
+            "plainText": "کاملانند در لباس حقیر\r\nهمچو لؤلؤ که در صدف باشد\r\nای که در بند آب حیوانی\r\nکوزه بگذار تا خزف باشد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>کاملانند در لباس حقیر</p></div>\r\n<div class=\"m2\"><p>همچو لؤلؤ که در صدف باشد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ای که در بند آب حیوانی</p></div>\r\n<div class=\"m2\"><p>کوزه بگذار تا خزف باشد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31514831,
+                    "poemId": 28117,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 1,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/hadighe/hdgh08/sh33#bn34",
+                    "fullTitle": "سنایی » حدیقة الحقیقه و شریعة الطریقه » الباب الثامن ذکرالسطان یستنزل‌الامان » بخش ۳۳ - حکایت در آنکه پادشاه را دل در هوا نباید بستن",
+                    "htmlExcerpt": "<p>پسر ار چند ناخلف باشد</p>\r\n<p>ملک باید که زیر کف باشد</p>",
+                    "targetPoemId": 49683,
+                    "targetSectionIndex": 35,
+                    "poetMorePoemsLikeThisCount": 1
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,125 @@
+{
+    "verses": [
+        {
+            "id": 2258530,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بسیار برفتند و به جایی نرسیدند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بسیاری از افراد با دانش و مهارت‌های فراوانی که داشتند، تلاش کردند اما به هدفی که می‌خواستند نرسیدند."
+        },
+        {
+            "id": 2258531,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ارباب فنون با همه علمی که بخواندند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258532,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "توفیق سعادت چو نباشد چه توان کرد؟",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر توفیق و خوشبختی نصیب نشود، چه کاری از دست انسان برمی‌آید؟ حتی ابلیس را طرد کردند و او نیز به کفر دچار شد."
+        },
+        {
+            "id": 2258533,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ابلیس براندند و برو کفر براندند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 42668,
+            "authorName": "مجتبی",
+            "authorUrl": "",
+            "commentDate": "2020-01-28T17:39:17",
+            "htmlComment": "<p>این نگرش سعدی به دلیل اشعریت و جبری مسلکی بودن اوست وگرنه بنا بر قاعده است که علم و دانش رهاننده و یاری رساننده است و استثنائات آن صاحبان فنون که رفتند وبه جایی نرسیدند ملاک قضاوت نیست.</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "17e22c58-d8ff-4cd2-ad17-08d939ba8137",
+            "replies": [
+                {
+                    "id": 113180,
+                    "authorName": "امید سان",
+                    "authorUrl": null,
+                    "commentDate": "2023-11-10T04:46:54.8324574",
+                    "htmlComment": "<p>جبر نیست .فرض کن عاشق زیبارو و زیبا صیرتی در نهایت جمال و جلال و متانت و وقار شده ای و همه وجود تورا ربوده اگر معشوقه ات تو را وادار به کاری کند که اورا خوشحال کرده و قلب اورا سرشار از عشق می کند ،بکند و تو هم &nbsp;مایل به انجامش نباشی یا دوست نداشته باشی &nbsp;آیا این کار را بخاطر قلبش میکنی؟اگر انجام دادی با اینکه او مجبورت کرده اسمش را میگزاری جبر؟ من فکر میکنم اکثر دوستان اسمش را میگزارند عششششق...</p>",
+                    "publishStatus": "",
+                    "inReplyToId": 42668,
+                    "userId": "c02539b9-2a5d-4cda-6428-08db05f8a023",
+                    "replies": [],
+                    "myComment": false,
+                    "coupletIndex": -1,
+                    "coupletSummary": "",
+                    "isBookmarked": false
+                }
+            ],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143203,
+            "poemId": 28131,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 10,
+            "ganjoorMetre": {
+                "id": 10,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعولن (هزج مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 53273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اندند",
+            "plainText": "بسیار برفتند و به جایی نرسیدند\r\nارباب فنون با همه علمی که بخواندند\r\nتوفیق سعادت چو نباشد چه توان کرد\r\nابلیس براندند و برو کفر براندند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بسیار برفتند و به جایی نرسیدند</p></div>\r\n<div class=\"m2\"><p>ارباب فنون با همه علمی که بخواندند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>توفیق سعادت چو نباشد چه توان کرد؟</p></div>\r\n<div class=\"m2\"><p>ابلیس براندند و برو کفر براندند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987499,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بود آینه وجود عالم مثلا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وجود جهان مانند یک آینه است و وجود ما و تو مثل جلا و براقی است که به آن آینه می‌بخشد. به عبارت دیگر، وجود ما و تو به زیبایی و جلوه‌ی عالم افزوده می‌شود."
+        },
+        {
+            "id": 2987500,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وان آینه را وجود ما و تو جلا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987501,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن آینه چون یافت جلا شد به کمال",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آینه وقتی که به درخشش و زیبایی کامل رسید، چهره و اسم‌های والا را به خوبی نمایش داد."
+        },
+        {
+            "id": 2987502,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مشهود جمال ذات و اسماء علا",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351653,
+            "poemId": 79740,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "لا",
+            "plainText": "بود آینه وجود عالم مثلا\r\nوان آینه را وجود ما و تو جلا\r\nآن آینه چون یافت جلا شد به کمال\r\nمشهود جمال ذات و اسماء علا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بود آینه وجود عالم مثلا</p></div>\r\n<div class=\"m2\"><p>وان آینه را وجود ما و تو جلا</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>آن آینه چون یافت جلا شد به کمال</p></div>\r\n<div class=\"m2\"><p>مشهود جمال ذات و اسماء علا</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

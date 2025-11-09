@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2996385,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو گشت این قصب جامه یعنی که خامه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که این قلم به نوشتن این متن زیبا مشغول شد، یعنی اینکه این اثر به دقت و زیبایی نوشته شده است."
+        },
+        {
+            "id": 2996384,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به تسوید این نسخه خوش مشرف",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996383,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به لحن صریر این صدا آمد از وی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این صدا با نرمی و زیبایی خاصی به گوش می‌رسد و شخصی که آن را تولید کرده، بسیار قابل تحسین و خوش فکری است."
+        },
+        {
+            "id": 2996382,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که نعم المؤلف و نعم المؤلف",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352325,
+            "poemId": 80350,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 22,
+            "ganjoorMetre": {
+                "id": 22,
+                "urlSlug": null,
+                "rhythm": "فعولن فعولن فعولن فعولن (متقارب مثمن سالم)",
+                "name": null,
+                "description": null,
+                "verseCount": 12367
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ف",
+            "plainText": "چو گشت این قصب جامه یعنی که خامه\r\nبه تسوید این نسخه خوش مشرف\r\nبه لحن صریر این صدا آمد از وی\r\nکه نعم المؤلف و نعم المؤلف",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چو گشت این قصب جامه یعنی که خامه</p></div>\r\n<div class=\"m2\"><p>به تسوید این نسخه خوش مشرف</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>به لحن صریر این صدا آمد از وی</p></div>\r\n<div class=\"m2\"><p>که نعم المؤلف و نعم المؤلف</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 33409515,
+                    "poemId": 80350,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 191,
+                    "relationOrder": 1,
+                    "poetName": "نورعلیشاه",
+                    "poetImageUrl": "/api/ganjoor/poet/image/noorali.gif",
+                    "fullUrl": "/noorali/divan/ghazal/b2/sh77",
+                    "fullTitle": "نورعلیشاه » دیوان اشعار » غزلیات » بخش دوم » شمارهٔ ۷۷",
+                    "htmlExcerpt": "<p>مرا اتفاق از هجوم مخالف</p>\r\n<p>زمانی توقف نشد در مواقف</p>\r\n<p>اگر چه توقف نشد حاصل اما</p>\r\n<p>ز سر مواقف شدم جمله واقف</p>\r\n<p>کسی کو دلش شد چو آئینه صافی</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 140497,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

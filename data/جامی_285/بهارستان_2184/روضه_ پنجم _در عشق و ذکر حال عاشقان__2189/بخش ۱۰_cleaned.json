@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 3003340,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دلارامی که رونق جمال او رفته بود و ظلمت ریش صفحه رویش گرفته، طالبان را از مصاحبت خود صبور می دید و عاشقان را از مواصلت خود نفور دانست که حجاب ایشان مویی چند است بر عارض و زنخدان دمیده و از آن دام بی اندام مرغ دل ایشان رمیده.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دل آرامی که زیبایی‌اش در حال کمرنگ شدن بود و سایه‌ای از تاریکی بر چهره‌اش نشسته بود، افرادی که به او علاقه‌مند بودند را صبور می‌دید و عاشقانی که به دنبال او بودند را بی‌میل و دور از خود می‌دانست. او احساس می‌کرد که حجاب چند تار موی او بر صورت و چانه‌اش مانع دیدن دیگران شده و این موضوع باعث شده که دل‌های عاشقان از او دور شوند."
+        },
+        {
+            "id": 3003339,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جحامی را طلب کرد که از بی یاری بجان آمده ام و از بی خریداری به فغان! بیا و این حجاب را از پیش بردار و این دام را از هم بردر. حجام مردی ظریف بود و طبعی لطیف داشت، پاکی می راند و این قطعه می خواند:",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مردی را طلب کرد که از بی‌پشتیبانی به ستوه آمده و از بی‌مشتری ناله می‌کرد. بیا و این پرده را کنار بزن و این دام را باز کن. حجام مردی حساس و با روحی لطیف بود و پاکی را جستجو می‌کرد و این قطعه را می‌خواند:"
+        },
+        {
+            "id": 3003338,
+            "vOrder": 3,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نوبت خوبی امرد چو سرآید آن به",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که دوران خوشی و جوانی به پایان برسد، بهتر است که به زینت‌های ظاهری و زیبایی‌های فریبنده‌اش نیفتیم و به آنها توجه نکنیم."
+        },
+        {
+            "id": 3003313,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که پی عشوه بناگوش و ذقن نتراشد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003335,
+            "vOrder": 5,
+            "coupletIndex": 3,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لوح عارض چو شد از موی تراشیده درشت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زمانی که چهره مبهو کو جاذبه موهای تراشیده‌ات را می‌بیند، مانند چوبی است که فقط بر دل کسی تاثیر می‌گذارد و هیچ چیز دیگری را نمی‌خراشد."
+        },
+        {
+            "id": 3003312,
+            "vOrder": 6,
+            "coupletIndex": 3,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چوب ساییست که جز صفحه دل نخراشد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364092,
+            "poemId": 83771,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "راشد",
+            "plainText": "نوبت خوبی امرد چو سرآید آن به\r\nکه پی عشوه بناگوش و ذقن نتراشد\r\nلوح عارض چو شد از موی تراشیده درشت\r\nچوب ساییست که جز صفحه دل نخراشد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نوبت خوبی امرد چو سرآید آن به</p></div>\r\n<div class=\"m2\"><p>که پی عشوه بناگوش و ذقن نتراشد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>لوح عارض چو شد از موی تراشیده درشت</p></div>\r\n<div class=\"m2\"><p>چوب ساییست که جز صفحه دل نخراشد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

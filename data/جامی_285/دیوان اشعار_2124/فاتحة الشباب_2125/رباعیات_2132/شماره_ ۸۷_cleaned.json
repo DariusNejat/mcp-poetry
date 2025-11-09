@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987657,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گه در هوس روی نکو آویزم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گاهی به خیال چهره زیبا و دلبر می‌روم و گاهی به یاد زلف‌های خوشبو و دلنوازش می‌اندیشم."
+        },
+        {
+            "id": 2987637,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گه در سفر زلف مشکبو آویزم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987636,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "القصه ز هر چه رنگ و بویی یابم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در نهایت، هر چه را که از زیبایی تو ببینم یا حس کنم، بلافاصله به آن چنگ می‌زنم."
+        },
+        {
+            "id": 2987635,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از حسن تو فی الحال در او آویزم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351619,
+            "poemId": 79706,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "واویزم",
+            "plainText": "گه در هوس روی نکو آویزم\r\nگه در سفر زلف مشکبو آویزم\r\nالقصه ز هر چه رنگ و بویی یابم\r\nاز حسن تو فی الحال در او آویزم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گه در هوس روی نکو آویزم</p></div>\r\n<div class=\"m2\"><p>گه در سفر زلف مشکبو آویزم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>القصه ز هر چه رنگ و بویی یابم</p></div>\r\n<div class=\"m2\"><p>از حسن تو فی الحال در او آویزم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

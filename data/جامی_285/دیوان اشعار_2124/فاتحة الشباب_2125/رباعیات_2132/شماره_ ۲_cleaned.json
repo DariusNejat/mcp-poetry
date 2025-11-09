@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987342,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دردا و هزار بار دردا دردا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آه، چه دردناک است که امروز از فردا هیچ اطلاعی ندارم."
+        },
+        {
+            "id": 2987341,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کامروز ندارم خبری از فردا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987340,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فردا که شوم فرد ز بیگانه و خویش",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: فردا که از این دنیا بروم، از خداوندا برایم رحمت و لطف خاصی بخواه و مرا تنها مگذار."
+        },
+        {
+            "id": 2987339,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رب ارحم لی ولا تذرنی فردا",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351534,
+            "poemId": 79621,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فردا",
+            "plainText": "دردا و هزار بار دردا دردا\r\nکامروز ندارم خبری از فردا\r\nفردا که شوم فرد ز بیگانه و خویش\r\nرب ارحم لی ولا تذرنی فردا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دردا و هزار بار دردا دردا</p></div>\r\n<div class=\"m2\"><p>کامروز ندارم خبری از فردا</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>فردا که شوم فرد ز بیگانه و خویش</p></div>\r\n<div class=\"m2\"><p>رب ارحم لی ولا تذرنی فردا</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

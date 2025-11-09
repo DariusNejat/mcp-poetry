@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772352,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا خدا دوست گیردت با خلق",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تا زمانی که خداوند تو را دوست دارد، با مردم یک دل، یک زبان و یک چهره باش."
+        },
+        {
+            "id": 4772353,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "یک دل و یک زبان و یک رو باش",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772354,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شاد طبع و شکفته خاطر زی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شاداب و خوش‌طبع باش و با دل باز و صورت گشاده به دیگران نزدیک شو."
+        },
+        {
+            "id": 4772355,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نرم خوی و گشاده ابرو باش",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558972,
+            "poemId": 125474,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "روباش",
+            "plainText": "تا خدا دوست گیردت با خلق\r\nیک دل و یک زبان و یک رو باش\r\nشاد طبع و شکفته خاطر زی\r\nنرم خوی و گشاده ابرو باش",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا خدا دوست گیردت با خلق</p></div>\r\n<div class=\"m2\"><p>یک دل و یک زبان و یک رو باش</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>شاد طبع و شکفته خاطر زی</p></div>\r\n<div class=\"m2\"><p>نرم خوی و گشاده ابرو باش</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

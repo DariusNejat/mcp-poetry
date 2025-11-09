@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 3003680,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شخصی ده درم بر جوحی دعوی کرد. قاضی پرسید که گواه داری؟ گفت: نی گفت: سوگندش دهم. گفت: سوگند وی را چه اعتبار:",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شخصی ادعا کرد که ده درم بر یک موضوع خاص دارد. قاضی از او پرسید آیا شاهدی دارد؟ او پاسخ داد که نه. قاضی سپس گفت که او را به سوگند می‌سازد. فرد ادعا کرد که سوگند او چه ارزشی دارد؟"
+        },
+        {
+            "id": 3003681,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر لحظه خورد هزار سوگند دروغ",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر لحظه هزاران دروغ می‌گوید، مانند اعرابی که در بیابان دوغ می‌نوشد."
+        },
+        {
+            "id": 3003682,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زان گونه که در بادیه اعرابی دوغ",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003683,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جوحی گفت: ای قاضی مسلمانان! در مسجد محله ما امامی است پرهیزگار راست گفتار نیکوکردار، وی را بطلب و به جای من سوگند ده تا خاطر این مرد قرار گیرد.",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: جوحی به قاضی مسلمانان گفت: ای قاضی! در مسجد محله ما امامی وجود دارد که انسان پرهیزکاری است و راستگو و نیکوکار است. او را بخوان و به جای من سوگند بده تا دل این مرد آرام شود."
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364161,
+            "poemId": 83811,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وغ",
+            "plainText": "هر لحظه خورد هزار سوگند دروغ\r\nزان گونه که در بادیه اعرابی دوغ",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر لحظه خورد هزار سوگند دروغ</p></div>\r\n<div class=\"m2\"><p>زان گونه که در بادیه اعرابی دوغ</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 75990095,
+                    "poemId": 83811,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 82,
+                    "relationOrder": 1,
+                    "poetName": "عنصرالمعالی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/keikavus.gif",
+                    "fullUrl": "/keikavus/ghaboosname/sh33",
+                    "fullTitle": "عنصرالمعالی » قابوس‌نامه » باب سی و دوم: اندر تجارت کردن",
+                    "htmlExcerpt": "<p>ای در دل من فکنده عشق تو فروغ</p>\r\n<p>بر گردن من نهاده تیمار تو یوغ</p>\r\n<p>عشق تو بجان و دل خریدستم من</p>\r\n<p>دانی بخریده بر نگویند دروغ</p>",
+                    "targetPoemId": 85011,
+                    "targetSectionIndex": 1,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 75990096,
+                    "poemId": 83811,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 16,
+                    "relationOrder": 2,
+                    "poetName": "خاقانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/khaghani.gif",
+                    "fullUrl": "/khaghani/divankh/robaeekh/sh195",
+                    "fullTitle": "خاقانی » دیوان اشعار » رباعیات » رباعی شمارهٔ   ۱۹۵",
+                    "htmlExcerpt": "<p>از بخل کسی که می‌کند وعده دروغ</p>\r\n<p>بگریز ازو که آب دارد در دوغ</p>\r\n<p>آن صبح که خلق کاذبش می‌خوانند</p>\r\n<p>هرگز نرسد ازو به ایمان فروغ</p>",
+                    "targetPoemId": 15190,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

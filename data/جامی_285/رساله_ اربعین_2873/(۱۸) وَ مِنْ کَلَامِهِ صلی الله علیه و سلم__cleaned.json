@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 4772328,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای کمر بسته کسب روزی را",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کسی که برای به دست آوردن روزی تلاش می‌کند و صبح زود بیدار می‌شود، به موفقیت و پیروزی می‌رسد."
+        },
+        {
+            "id": 4772329,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صبح خیزی دلیل فیروزیست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772330,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بهرِ خوابِ صباح چشم مبند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای خواب نیمروز چشمت را نبند، چرا که این خواب مانع از رسیدن روزی و روزیابی خواهد شد."
+        },
+        {
+            "id": 4772331,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زانکه این خواب مانع روزیست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558966,
+            "poemId": 125468,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114332
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "روزیست",
+            "plainText": "ای کمر بسته کسب روزی را\r\nصبح خیزی دلیل فیروزیست\r\nبهر خواب صباح چشم مبند\r\nزانکه این خواب مانع روزیست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای کمر بسته کسب روزی را</p></div>\r\n<div class=\"m2\"><p>صبح خیزی دلیل فیروزیست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بهرِ خوابِ صباح چشم مبند</p></div>\r\n<div class=\"m2\"><p>زانکه این خواب مانع روزیست</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 9941976,
+                    "poemId": 125468,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 17,
+                    "relationOrder": 1,
+                    "poetName": "مسعود سعد سلمان",
+                    "poetImageUrl": "/api/ganjoor/poet/image/masood.gif",
+                    "fullUrl": "/masood/divan-masood/masnavimk/sh19#bn17",
+                    "fullTitle": "مسعود سعد سلمان » دیوان اشعار » مثنویات » شمارهٔ ۱۹ - صفت زرور بربطی",
+                    "htmlExcerpt": "<p>آن دو بینی که نام بهروزیست</p>\r\n<p>آخرش روشنی و پیروزیست</p>",
+                    "targetPoemId": 64027,
+                    "targetSectionIndex": 18,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 9941977,
+                    "poemId": 125468,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 10,
+                    "relationOrder": 2,
+                    "poetName": "سنایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/sanaee.gif",
+                    "fullUrl": "/sanaee/hadighe/hdgh09/sh39#bn14",
+                    "fullTitle": "سنایی » حدیقة الحقیقه و شریعة الطریقه » الباب التاسع فیالحکمة والامثال و مثالب شعراء‌المدّعین ومذّمة‌الاطباء والمنجّمین » بخش ۳۹ - در مذمّت خدمت مخلوق گوید",
+                    "htmlExcerpt": "<p>بر خدایی که رازق روزیست</p>\r\n<p>بنده را زو سرور و پیروزیست</p>",
+                    "targetPoemId": 49739,
+                    "targetSectionIndex": 15,
+                    "poetMorePoemsLikeThisCount": 1
+                },
+                {
+                    "id": 9941978,
+                    "poemId": 125468,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 50,
+                    "relationOrder": 3,
+                    "poetName": "هلالی جغتایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/helali.gif",
+                    "fullUrl": "/helali/shahodarvish/sh34#bn27",
+                    "fullTitle": "هلالی جغتایی » شاه و درویش » بخش ۳۴ - تعاقب شاهزاده غزال را و رسیدن هر دو پیش گدا",
+                    "htmlExcerpt": "<p>گر به روزست این چه خوش روزی‌ست!</p>\r\n<p>ور شب‌ست این، شب دل‌افروزی‌ست!</p>",
+                    "targetPoemId": 45413,
+                    "targetSectionIndex": 28,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

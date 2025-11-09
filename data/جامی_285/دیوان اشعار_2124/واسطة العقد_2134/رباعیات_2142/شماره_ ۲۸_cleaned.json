@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001831,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا کی طلب جانان چون نادانان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: چقدر باید مانند نادان‌ها به دنبال محبوب و معشوق باشیم؟ این همه افسون و حیله‌گری از سوی کسانی که مانند شعبده‌بازان رفتار می‌کنند، ما را فریب می‌دهد."
+        },
+        {
+            "id": 3001851,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زین شعبده بازکان افسون خوانان",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001853,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهی که به جانان برسی رو گم کن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر می‌خواهی به معشوق برسی، باید فراموش کنی که جسمت در دل باشد و دل در جان، و جانت را باید به معشوق بسپاری."
+        },
+        {
+            "id": 3001888,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تن در دل و دل در جان جان در جانان",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352849,
+            "poemId": 80767,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "انان",
+            "plainText": "تا کی طلب جانان چون نادانان\r\nزین شعبده بازکان افسون خوانان\r\nخواهی که به جانان برسی رو گم کن\r\nتن در دل و دل در جان جان در جانان",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>تا کی طلب جانان چون نادانان</p></div>\r\n<div class=\"m2\"><p>زین شعبده بازکان افسون خوانان</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>خواهی که به جانان برسی رو گم کن</p></div>\r\n<div class=\"m2\"><p>تن در دل و دل در جان جان در جانان</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,84 @@
+{
+    "verses": [
+        {
+            "id": 2260152,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چه کندمالک مختار که فرمان ندهد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر مالک اختیار و فرماندهی نداشته باشد، چه کار می‌تواند بکند؟ و اگر بنده‌ای نیز به دستورات توجه نکند و سر به فرمان نگذارد، چه سرنوشتی خواهد داشت؟"
+        },
+        {
+            "id": 2260153,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چه کند بنده که سر بر خط فرمان ننهد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146779,
+            "poemId": 31561,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 7,
+            "ganjoorMetre": {
+                "id": 7,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 94419
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "هد",
+            "plainText": "چه کندمالک مختار که فرمان ندهد\r\nچه کند بنده که سر بر خط فرمان ننهد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چه کندمالک مختار که فرمان ندهد</p></div>\r\n<div class=\"m2\"><p>چه کند بنده که سر بر خط فرمان ننهد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 7704547,
+                    "poemId": 31561,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 115,
+                    "relationOrder": 1,
+                    "poetName": "بابافغانی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/faghani.gif",
+                    "fullUrl": "/faghani/divan/ghete/sh7",
+                    "fullTitle": "بابافغانی » دیوان اشعار » مقطعات » شمارهٔ  ۷ - بنده ی همت او باش فغانی که ز جود",
+                    "htmlExcerpt": "<p>بندهٔ همت او باش فغانی که ز جود</p>\r\n<p>هرچه گوید همه را بخشد و منت ننهد</p>\r\n<p>یا نگوید که به سائل بدهم صد درهم</p>\r\n<p>یا چو آرد به زبان جهد کند تا بدهد</p>",
+                    "targetPoemId": 97069,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

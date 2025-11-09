@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3002036,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نوباوه بستان لطایف سخن است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نوباوه به معنای تازه و نو است و در اینجا به نوعی اشاره به تازگی و دلنشینی سخن‌های زیبا دارد. مثل یک پیش درآمد یا مقدمه که شامل معارف و دانش‌های عمیق است. در واقع، بیان می‌کند که این تازه‌ترین و زیبا‌ترین سخنان، مقدمه‌ای است بر مفاهیم عمیق‌تر و جذاب‌تر."
+        },
+        {
+            "id": 3002002,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دیباچه دیوان معارف سخن است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002021,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سری که مقدسان ازان محرومند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: سری که فرزندان خدا از آن بی‌بهره‌اند، از دل عارفان و سخنان ایشان برمی‌آید."
+        },
+        {
+            "id": 3002022,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سر بر زده از زبان عارف سخن است",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352887,
+            "poemId": 80805,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "عارفسخناست",
+            "plainText": "نوباوه بستان لطایف سخن است\r\nدیباچه دیوان معارف سخن است\r\nسری که مقدسان ازان محرومند\r\nسر بر زده از زبان عارف سخن است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نوباوه بستان لطایف سخن است</p></div>\r\n<div class=\"m2\"><p>دیباچه دیوان معارف سخن است</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>سری که مقدسان ازان محرومند</p></div>\r\n<div class=\"m2\"><p>سر بر زده از زبان عارف سخن است</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

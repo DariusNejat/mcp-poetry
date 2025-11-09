@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001970,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خوش آنکه به صد پاره چو میغت بینم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: خوشحالم که تجسمی از تو را در لحظه‌های ناراحت‌کننده می‌بینم، انگار به خاطر یاد تو جان سپرده‌ام و تنها غصه‌ام، از دست دادن توست."
+        },
+        {
+            "id": 3001971,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جان داده به افسوس و دریغت بینم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001973,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بی تیغ شدی کشته چو قاضی گشتی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی به قضاوت پرداختی و بدون تیغ، کشته‌ای، اکنون می‌خواهم که بعد از این، کشته را با تیغ خودت ببینم."
+        },
+        {
+            "id": 3001980,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "خواهم پس ازین کشته به تیغت بینم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352884,
+            "poemId": 80802,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یغتبینم",
+            "plainText": "خوش آنکه به صد پاره چو میغت بینم\r\nجان داده به افسوس و دریغت بینم\r\nبی تیغ شدی کشته چو قاضی گشتی\r\nخواهم پس ازین کشته به تیغت بینم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>خوش آنکه به صد پاره چو میغت بینم</p></div>\r\n<div class=\"m2\"><p>جان داده به افسوس و دریغت بینم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بی تیغ شدی کشته چو قاضی گشتی</p></div>\r\n<div class=\"m2\"><p>خواهم پس ازین کشته به تیغت بینم</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

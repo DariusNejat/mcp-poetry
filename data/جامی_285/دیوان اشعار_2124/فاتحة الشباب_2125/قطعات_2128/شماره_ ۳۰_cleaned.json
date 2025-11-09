@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985729,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چنان ز خلق ملولم که تا به چشم نیاید",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من آنقدر از مردم دلزده هستم که حتی فکر کسی در چشمم نیفتد، به همین خاطر روز و شب از خواب فرار می‌کنم."
+        },
+        {
+            "id": 2985728,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مرا خیال کسی روز و شب ز خواب گریزم",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985739,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به سایه چون روم از تاب آفتاب یقین دان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی به سایه پناه می‌برم تا از گرمای خورشید در امان باشم، بدان که من نه از سایه‌ام فرار می‌کنم و نه از تابش آفتاب."
+        },
+        {
+            "id": 2985727,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که من ز سایه خود نی ز آفتاب گریزم",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351286,
+            "poemId": 79576,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ابگریزم",
+            "plainText": "چنان ز خلق ملولم که تا به چشم نیاید\r\nمرا خیال کسی روز و شب ز خواب گریزم\r\nبه سایه چون روم از تاب آفتاب یقین دان\r\nکه من ز سایه خود نی ز آفتاب گریزم",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چنان ز خلق ملولم که تا به چشم نیاید</p></div>\r\n<div class=\"m2\"><p>مرا خیال کسی روز و شب ز خواب گریزم</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>به سایه چون روم از تاب آفتاب یقین دان</p></div>\r\n<div class=\"m2\"><p>که من ز سایه خود نی ز آفتاب گریزم</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

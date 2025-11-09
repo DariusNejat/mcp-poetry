@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2996393,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفته ای کعبه بود خانه من",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تو گفته‌ای که کعبه خانه من است، اما این حرف از نظر عقل پذیرفته نیست."
+        },
+        {
+            "id": 2996392,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لیکن این پیش خرد ممنوع است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996391,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نه در او« امنهم من خوف » است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: نه در او امنیتی از ترس وجود دارد و نه در او سیر کردن از گرسنگی."
+        },
+        {
+            "id": 2996390,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نه در او« اطعمهم من جوع » است",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352323,
+            "poemId": 80348,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 30,
+            "ganjoorMetre": {
+                "id": 30,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلن (رمل مسدس مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12118
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وعاست",
+            "plainText": "گفته ای کعبه بود خانه من\r\nلیکن این پیش خرد ممنوع است\r\nنه در او امنهم من خوف  است\r\nنه در او اطعمهم من جوع  است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گفته ای کعبه بود خانه من</p></div>\r\n<div class=\"m2\"><p>لیکن این پیش خرد ممنوع است</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>نه در او« امنهم من خوف » است</p></div>\r\n<div class=\"m2\"><p>نه در او« اطعمهم من جوع » است</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

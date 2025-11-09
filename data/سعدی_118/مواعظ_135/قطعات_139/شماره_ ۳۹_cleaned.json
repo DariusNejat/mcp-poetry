@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2259082,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگر خود بردرد پیشانی پیل",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر خود پیشانی فیل را نمی‌فشارد، نشان می‌دهد که درون او انسانی وجود ندارد."
+        },
+        {
+            "id": 2259075,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نه مردست آنکه در وی مردمی نیست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259076,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بنی آدم سرشت از خاک دارد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: انسان‌ها دارای سرشتی از خاک هستند و بدون این سرشت، انسانیت وجود ندارد."
+        },
+        {
+            "id": 2259077,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اگر خاکی نباشد آدمی نیست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143158,
+            "poemId": 28086,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 12,
+            "ganjoorMetre": {
+                "id": 12,
+                "urlSlug": null,
+                "rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)",
+                "name": null,
+                "description": null,
+                "verseCount": 155387
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "دمینیست",
+            "plainText": "اگر خود بردرد پیشانی پیل\r\nنه مردست آنکه در وی مردمی نیست\r\nبنی آدم سرشت از خاک دارد\r\nاگر خاکی نباشد آدمی نیست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>اگر خود بردرد پیشانی پیل</p></div>\r\n<div class=\"m2\"><p>نه مردست آنکه در وی مردمی نیست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بنی آدم سرشت از خاک دارد</p></div>\r\n<div class=\"m2\"><p>اگر خاکی نباشد آدمی نیست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31510196,
+                    "poemId": 28086,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 9,
+                    "relationOrder": 1,
+                    "poetName": "عطار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/attar.gif",
+                    "fullUrl": "/attar/asrarname/abkhsh5/sh2#bn20",
+                    "fullTitle": "عطار » اسرارنامه » بخش پنجم » بخش ۲ - الحکایه و التمثیل",
+                    "htmlExcerpt": "<p>کسی کو نیست عاشق آدمی نیست</p>\r\n<p>که او را با چنان هم دم دمی نیست</p>",
+                    "targetPoemId": 33710,
+                    "targetSectionIndex": 21,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31510197,
+                    "poemId": 28086,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 7,
+                    "relationOrder": 2,
+                    "poetName": "سعدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/saadi.gif",
+                    "fullUrl": "/saadi/golestan/gbab2/sh42#bn7",
+                    "fullTitle": "سعدی » گلستان » باب دوم در اخلاق درویشان » حکایت شمارهٔ ۴۲",
+                    "htmlExcerpt": "<p>اگر خود بر دَرَد پیشانی پیل</p>\r\n<p>نه مرد است آن که در وی مردمی نیست</p>\r\n<p>بنی آدم سرشت از خاک دارد</p>\r\n<p>اگر خاکی نباشد آدمی نیست</p>",
+                    "targetPoemId": 41376,
+                    "targetSectionIndex": 6,
+                    "poetMorePoemsLikeThisCount": 1
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

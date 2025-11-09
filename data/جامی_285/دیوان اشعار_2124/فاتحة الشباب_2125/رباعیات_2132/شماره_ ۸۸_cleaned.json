@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2987616,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بهر تو به بر و بحر بشتافته ام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برای تو کوه‌ها را شکسته‌ام و دریاها را شکافته‌ام، تا به تو برسم و در کنار تو باشم."
+        },
+        {
+            "id": 2987614,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هامون ببریده کوه بشکافته ام",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987613,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از هر چه رسیده پیش رو تافته ام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: من از هر چیزی که به دستم رسیده استفاده کرده‌ام تا بتوانم راهی به محل نزدیک شدن به تو پیدا کنم."
+        },
+        {
+            "id": 2987612,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا ره به حریم وصل تو یافته ام",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351620,
+            "poemId": 79707,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "افتهام",
+            "plainText": "بهر تو به بر و بحر بشتافته ام\r\nهامون ببریده کوه بشکافته ام\r\nاز هر چه رسیده پیش رو تافته ام\r\nتا ره به حریم وصل تو یافته ام",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بهر تو به بر و بحر بشتافته ام</p></div>\r\n<div class=\"m2\"><p>هامون ببریده کوه بشکافته ام</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از هر چه رسیده پیش رو تافته ام</p></div>\r\n<div class=\"m2\"><p>تا ره به حریم وصل تو یافته ام</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 16370496,
+                    "poemId": 79707,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 1,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/baharestan/rowze1/sh6",
+                    "fullTitle": "جامی » بهارستان » روضهٔ نخستین (در ذکر احوال مشایخ صوفیه) » بخش ۶",
+                    "htmlExcerpt": "<p>بهر تو به بر و بحر بشتافته ام</p>\r\n<p>هامون ببریده کوه بشکافته ام</p>\r\n<p>از هر چه رسیده پیش رو تافته ام</p>\r\n<p>تا ره به حریم وصل تو یافته ام</p>",
+                    "targetPoemId": 83678,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 16370497,
+                    "poemId": 79707,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 157,
+                    "relationOrder": 2,
+                    "poetName": "نظیری نیشابوری",
+                    "poetImageUrl": "/api/ganjoor/poet/image/naziri.gif",
+                    "fullUrl": "/naziri/divan/robaee/sh97",
+                    "fullTitle": "نظیری نیشابوری » دیوان اشعار » رباعیات » شمارهٔ ۹۷",
+                    "htmlExcerpt": "<p>دامی ز نماز گرد خود بافته‌ام</p>\r\n<p>خود را ز میان آن برون یافته‌ام</p>\r\n<p>از توبه اگر توبه کنم نیست عجب</p>\r\n<p>در توبه ز توبه روی برتافته‌ام</p>",
+                    "targetPoemId": 123663,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 16370498,
+                    "poemId": 79707,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 168,
+                    "relationOrder": 3,
+                    "poetName": "صفایی جندقی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/safayee.gif",
+                    "fullUrl": "/safayee/divan/enabiye/sh3",
+                    "fullTitle": "صفایی جندقی » دیوان اشعار » رباعیات انابیه » شمارهٔ ۳",
+                    "htmlExcerpt": "<p>یک عمر ز حضرت تو رخ تافته ام</p>\r\n<p>و امروز خجل سوی تو بشتافته ام</p>\r\n<p>بر خجلت من ببخش کز چشم امید</p>\r\n<p>بخشنده راستین تو را یافته ام</p>",
+                    "targetPoemId": 129465,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

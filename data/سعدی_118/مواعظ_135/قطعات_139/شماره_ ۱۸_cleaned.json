@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 2258804,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر اهل معرفتی هر چه بنگری خوبست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر اهل درک و شناخت باشی، هر چیزی که ببینی خوب است، زیرا هر چیزی که دوست بدارد، مانند خود دوست محبوب و عزیز است."
+        },
+        {
+            "id": 2258805,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که هر چه دوست کند همچو دوست محبوبست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258806,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کدام برگ درختست اگر نظر داری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: کدام برگ درختی را می‌شناسی که اگر به آن نگاه کنی، ببینی اثر آفرینش خدا بر آن نوشته نشده است؟"
+        },
+        {
+            "id": 2258807,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که سر صنع الهی برو نه مکتوبست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143137,
+            "poemId": 28065,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وبست",
+            "plainText": "گر اهل معرفتی هر چه بنگری خوبست\r\nکه هر چه دوست کند همچو دوست محبوبست\r\nکدام برگ درختست اگر نظر داری\r\nکه سر صنع الهی برو نه مکتوبست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گر اهل معرفتی هر چه بنگری خوبست</p></div>\r\n<div class=\"m2\"><p>که هر چه دوست کند همچو دوست محبوبست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کدام برگ درختست اگر نظر داری</p></div>\r\n<div class=\"m2\"><p>که سر صنع الهی برو نه مکتوبست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 82864207,
+                    "poemId": 28065,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 198,
+                    "relationOrder": 1,
+                    "poetName": "ناصر بخارایی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/naser.gif",
+                    "fullUrl": "/naser/ghazal/sh101",
+                    "fullTitle": "ناصر بخارایی » غزلیات » شمارهٔ ۱۰۱",
+                    "htmlExcerpt": "<p>تو را شمایل موزون و شیوهٔ خوبست</p>\r\n<p>که وضع و هیأت مطبوع و شکل مرغوبست</p>\r\n<p>شعار شعر سیه بر بیاض عارض تو</p>\r\n<p>چو عارضیست کزو آفتاب محجوبست</p>\r\n<p>بیان قصهٔ خضرست و شرح سورهٔ نمل</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 144115,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 82864208,
+                    "poemId": 28065,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 191,
+                    "relationOrder": 2,
+                    "poetName": "نورعلیشاه",
+                    "poetImageUrl": "/api/ganjoor/poet/image/noorali.gif",
+                    "fullUrl": "/noorali/divan/ghazal/b2/sh30",
+                    "fullTitle": "نورعلیشاه » دیوان اشعار » غزلیات » بخش دوم » شمارهٔ ۳۰",
+                    "htmlExcerpt": "<p>رخش که از نظر خلق جمله محجوبست</p>\r\n<p>عیان بدیده معنی ز صورت خوبست</p>\r\n<p>چگونه دیده ظاهر به بیند آن رخسار</p>\r\n<p>که از حیا به هزاران حجاب محجوبست</p>\r\n<p>کرت هواست که بینی جمال آن محجوب</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 140450,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

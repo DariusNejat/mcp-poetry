@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987495,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دور از رخ تو منم ز جان بگذشته",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: دور از تو، من به حدی از غم رسیدم که دیگر برایم مهم نیست، صد نامه‌ی درد و حسرت از دل خونین‌ام نوشته‌ام."
+        },
+        {
+            "id": 2987494,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صد نامه غم ز خون دل بنوشته",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987493,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گاهی جگرم ز دست دل خون گشته",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گاهي جگرم به خاطر درد دل خونين شده و گاهي دل من از خون جگر پر شده است."
+        },
+        {
+            "id": 2987492,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گاهی دلم از خون جگر آغشته",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351650,
+            "poemId": 79737,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "شته",
+            "plainText": "دور از رخ تو منم ز جان بگذشته\r\nصد نامه غم ز خون دل بنوشته\r\nگاهی جگرم ز دست دل خون گشته\r\nگاهی دلم از خون جگر آغشته",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دور از رخ تو منم ز جان بگذشته</p></div>\r\n<div class=\"m2\"><p>صد نامه غم ز خون دل بنوشته</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گاهی جگرم ز دست دل خون گشته</p></div>\r\n<div class=\"m2\"><p>گاهی دلم از خون جگر آغشته</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

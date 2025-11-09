@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987287,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای ذات رفیع تو نه جوهر نه عرض",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای ذات بلندمرتبه، تو نه تنها ویژگی خاصی داری و نه به خواصی مربوط هستی. بزرگواریت و مهربانی ات هیچ‌گونه وابستگی به هدفی خاص ندارد."
+        },
+        {
+            "id": 2987286,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "فضل و کرمت نیست معلل به غرض",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987285,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر کس که نباشد تو عوض باشی ازو",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر کسی که تو را نداشته باشد، بهایش را نخواهد داشت و کسی که تو نباشی، اصلاً ارزشی نخواهد داشت."
+        },
+        {
+            "id": 2987284,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وان را که نباشی تو کسی نیست عوض",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351596,
+            "poemId": 79683,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ض",
+            "plainText": "ای ذات رفیع تو نه جوهر نه عرض\r\nفضل و کرمت نیست معلل به غرض\r\nهر کس که نباشد تو عوض باشی ازو\r\nوان را که نباشی تو کسی نیست عوض",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای ذات رفیع تو نه جوهر نه عرض</p></div>\r\n<div class=\"m2\"><p>فضل و کرمت نیست معلل به غرض</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هر کس که نباشد تو عوض باشی ازو</p></div>\r\n<div class=\"m2\"><p>وان را که نباشی تو کسی نیست عوض</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

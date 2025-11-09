@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3003642,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از معلمی پرسیدند که تو بزرگتری یا برادر تو؟ گفت: من بزرگترم، اما چون یک سال دیگر بر وی بگذرد با من برابر خواهد شد!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از معلمی پرسیدند که آیا تو بزرگتری یا برادرت؟ او پاسخ داد: من بزرگترم، اما وقتی یک سال دیگر بر او بگذرد، با من برابر خواهد شد!"
+        },
+        {
+            "id": 3003634,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چو هیچ چیز نشد حاصلت چه می پرسی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر هیچ چیزی در زندگی‌ات بدست نیاورده‌ای، چرا از روزگار می‌پرسی که چگونه می‌گذرد؟"
+        },
+        {
+            "id": 3003635,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که روزگار فلان در چه چیز می گذرد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003636,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شمار عمر کسان می کنی نمی دانی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تو به عمر دیگران حساب می‌کنی و از این غافل هستی که عمر خودت هم در حال گذر است."
+        },
+        {
+            "id": 3003637,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که در مقابله عمر تو نیز می گذرد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364153,
+            "poemId": 83804,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 3,
+            "ganjoorMetre": {
+                "id": 3,
+                "urlSlug": null,
+                "rhythm": "مفاعلن فعلاتن مفاعلن فعلن (مجتث مثمن مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 135832
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یزمیگذرد",
+            "plainText": "چو هیچ چیز نشد حاصلت چه می پرسی\r\nکه روزگار فلان در چه چیز می گذرد\r\nشمار عمر کسان می کنی نمی دانی\r\nکه در مقابله عمر تو نیز می گذرد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>چو هیچ چیز نشد حاصلت چه می پرسی</p></div>\r\n<div class=\"m2\"><p>که روزگار فلان در چه چیز می گذرد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>شمار عمر کسان می کنی نمی دانی</p></div>\r\n<div class=\"m2\"><p>که در مقابله عمر تو نیز می گذرد</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

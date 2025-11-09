@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 3001939,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "شوخی که بلای دل و دین افتاده ست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: در اینجا به وضعیتی اشاره شده که مشکلات و دردسرها بر دل و ایمان انسان چیره شده‌اند. همچنین نشان‌دهنده این است که شخصی به خاطر این مسائل، از مسیر خود و خانه‌اش دور افتاده است."
+        },
+        {
+            "id": 3001940,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "برخاک ره از خانه زین افتاده ست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001941,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "او پرتو خورشید جمال ازل است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: او نور و روشنایی جمال جاودانی است، بنابراین جای تعجب نیست که این نور بر روی زمین نور افشانی کند."
+        },
+        {
+            "id": 3001942,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از وی چه عجب گر به زمین افتاده ست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352839,
+            "poemId": 80757,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ینافتادهست",
+            "plainText": "شوخی که بلای دل و دین افتاده ست\r\nبرخاک ره از خانه زین افتاده ست\r\nاو پرتو خورشید جمال ازل است\r\nاز وی چه عجب گر به زمین افتاده ست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>شوخی که بلای دل و دین افتاده ست</p></div>\r\n<div class=\"m2\"><p>برخاک ره از خانه زین افتاده ست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>او پرتو خورشید جمال ازل است</p></div>\r\n<div class=\"m2\"><p>از وی چه عجب گر به زمین افتاده ست</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

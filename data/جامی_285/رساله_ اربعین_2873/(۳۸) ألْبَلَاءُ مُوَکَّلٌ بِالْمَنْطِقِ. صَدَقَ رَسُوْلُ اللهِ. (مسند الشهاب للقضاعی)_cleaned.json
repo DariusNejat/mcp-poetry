@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 4772408,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر که شد مبتلا به پُرگویی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر کسی که به صحبت کردن زیاد مبتلا شود، به نوعی گرفتاری عجیب دچار می‌شود."
+        },
+        {
+            "id": 4772409,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "به بلایی عجب گرفتار است",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 4772410,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر بلایی که می رسد به کسان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر مشکلی که برای افراد پیش می‌آید، بیشتر از آنچه که از حرف و سخن ناشی می‌شود، به آنها آسیب می‌زند."
+        },
+        {
+            "id": 4772411,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بیشتر از مَمَرِّ گفتار است",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 558986,
+            "poemId": 125488,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 9,
+            "ganjoorMetre": {
+                "id": 9,
+                "urlSlug": null,
+                "rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 114336
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فتاراست",
+            "plainText": "هر که شد مبتلا به پرگویی\r\nبه بلایی عجب گرفتار است\r\nهر بلایی که می رسد به کسان\r\nبیشتر از ممر گفتار است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر که شد مبتلا به پُرگویی</p></div>\r\n<div class=\"m2\"><p>به بلایی عجب گرفتار است</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هر بلایی که می رسد به کسان</p></div>\r\n<div class=\"m2\"><p>بیشتر از مَمَرِّ گفتار است</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

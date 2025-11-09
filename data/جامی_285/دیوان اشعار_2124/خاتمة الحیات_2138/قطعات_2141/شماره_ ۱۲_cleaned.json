@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 3001608,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جامی به شعر مدحت شیران ملک کن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شعرهایی که در ستایش بزرگان و شخصیت‌های والا سروده می‌شود، باید به کسانی اختصاص یابد که خودشان از فضایل و صفات نیکو برخوردار باشند، نه به افرادی که به رفتارهای ناپسند و بی‌اخلاقی مشهورند."
+        },
+        {
+            "id": 3001607,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نی مدح هر عوان که به سیرت سگ است و گرگ",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3001606,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مدح کسان به سر به مثل خاک خوردن است",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: مدح و ستایش از افرادی که به اندازه‌ی بزرگی خود ارزش ندارند، مانند این است که بخواهی خاک را بر سرت بریزی. وقتی از توده‌ی بزرگ خاک، مقدار کمی را به سر می‌ریزید، این کار هیچ فایده‌ای ندارد و تنها بی‌فایده و بی‌معناست."
+        },
+        {
+            "id": 3001616,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "چون خاک می کنی به سر از توده بزرگ",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352795,
+            "poemId": 80713,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 15,
+            "ganjoorMetre": {
+                "id": 15,
+                "urlSlug": null,
+                "rhythm": "مفتعلن فاعلن مفتعلن فاعلن (منسرح مطوی مکشوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12351
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "رگ",
+            "plainText": "جامی به شعر مدحت شیران ملک کن\r\nنی مدح هر عوان که به سیرت سگ است و گرگ\r\nمدح کسان به سر به مثل خاک خوردن است\r\nچون خاک می کنی به سر از توده بزرگ",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>جامی به شعر مدحت شیران ملک کن</p></div>\r\n<div class=\"m2\"><p>نی مدح هر عوان که به سیرت سگ است و گرگ</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>مدح کسان به سر به مثل خاک خوردن است</p></div>\r\n<div class=\"m2\"><p>چون خاک می کنی به سر از توده بزرگ</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 47939691,
+                    "poemId": 80713,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 178,
+                    "relationOrder": 1,
+                    "poetName": "جیحون یزدی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jeyhoon.gif",
+                    "fullUrl": "/jeyhoon/divan/mosammat/sh4",
+                    "fullTitle": "جیحون یزدی » دیوان اشعار » مسمطات » شمارهٔ ۴ - وله",
+                    "htmlExcerpt": "<p>حق ندهد خسروی عبث بهر تات و ترک</p>\r\n<p>که بهر یک میش خویش گله سپارد بگرگ</p>\r\n<p>سلطنت از ایزد است بمرد حملی سترگ</p>\r\n<p>شهی سزا بر چو تو وجودی آمد بزرگ</p>",
+                    "targetPoemId": 133612,
+                    "targetSectionIndex": 12,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

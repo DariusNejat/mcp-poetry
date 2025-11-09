@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2996333,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "غافلی می گفت کای بنا بنای خانه ام",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شخصی به سازنده‌اش می‌گوید: ای معمار، به درست و محکم ساختن خانه‌ام توجه کن، زیرا اگر این کار را درست انجام ندهی، جز درد و غم چیزی برایم به همراه نخواهد داشت."
+        },
+        {
+            "id": 2996299,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ساز محکم ور نه زانم غیر درد و غم چه سود",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996298,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "زیرکی بشنید گفتا چون بنای عمر ما",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: زیرک می‌گوید: وقتی عمر ما به سرعت و ناپایداری می‌گذرد، دیگر چه فایده‌ای دارد که این بدن مادی و دنیوی ما، که از آب و خاک ساخته شده، محکم باشد؟"
+        },
+        {
+            "id": 2996297,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سخت سست آمد بنای آب و گل محکم چه سود",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352297,
+            "poemId": 80322,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مچهسود",
+            "plainText": "غافلی می گفت کای بنا بنای خانه ام\r\nساز محکم ور نه زانم غیر درد و غم چه سود\r\nزیرکی بشنید گفتا چون بنای عمر ما\r\nسخت سست آمد بنای آب و گل محکم چه سود",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>غافلی می گفت کای بنا بنای خانه ام</p></div>\r\n<div class=\"m2\"><p>ساز محکم ور نه زانم غیر درد و غم چه سود</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>زیرکی بشنید گفتا چون بنای عمر ما</p></div>\r\n<div class=\"m2\"><p>سخت سست آمد بنای آب و گل محکم چه سود</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 43954712,
+                    "poemId": 80322,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 1,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/divanj/vaseta-eghd/ghazal-jv/sh183",
+                    "fullTitle": "جامی » دیوان اشعار » واسطة العقد » غزلیات » شمارهٔ ۱۸۳",
+                    "htmlExcerpt": "<p>دل نه خرم، سبزه و گل در نظر خرم چه سود</p>\r\n<p>دردرون جان جراحت بر برون مرهم چه سود</p>\r\n<p>صورت آدم تن و معنیش جان روشن است</p>\r\n<p>معنی آدم نداری صورت آدم چه سود</p>\r\n<p>دل پراکنده ست چشم از این و آن بستن که چه</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 79970,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

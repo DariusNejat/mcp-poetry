@@ -1,0 +1,183 @@
+{
+    "verses": [
+        {
+            "id": 2258876,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "مظلوم دست بستهٔ مغلوب را بگوی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: به مظلوم بگو که با وجود سختی‌ها و ناعدالتی‌ها، ناامیدی را کنار بگذارد و صبر پیشه کند. او باید به سرنوشت خود ایمان داشته باشد و آرامش را در دل خود حفظ کند."
+        },
+        {
+            "id": 2258877,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا چشم بر قضا کند و صبر بر جفا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258878,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کاین دست بسته را بگشایند عاقبت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این دست بسته در نهایت باز خواهد شد و آن دستی که آزاد است دوباره به پشت بسته می‌شود."
+        },
+        {
+            "id": 2258879,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "وان گشاده باز ببندند بر قفا",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 27204,
+            "poemId": 28049,
+            "poemFullTitle": "سعدی » مواعظ » قطعات » شمارهٔ ۲",
+            "poemFullUrl": "/saadi/mavaez/ghete2/sh2",
+            "audioTitle": "شمارهٔ ۲",
+            "audioArtist": "فاطمه زندی",
+            "audioArtistUrl": "",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "84a062cb-7896-4b84-973f-3d263da3542f",
+            "mp3FileCheckSum": "d641cf66333fcbbab5ac66d6cd279270",
+            "mp3SizeInBytes": 464355,
+            "publishDate": "2024-05-21T01:04:31.7317213",
+            "fileLastUpdated": "2024-05-21T01:04:24.5044598",
+            "mp3Url": "https://i.ganjoor.net/ah/28049-fz-1217213406.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/27204",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 52141,
+            "authorName": "آبگینه",
+            "authorUrl": "",
+            "commentDate": "2021-01-14T10:17:18",
+            "htmlComment": "<p>سلام . می‌خواستم بدونم چندتا ترکیب وصفی درین دو بیت وجود داره؟ممنون</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        },
+        {
+            "id": 57117,
+            "authorName": "امیر",
+            "authorUrl": "",
+            "commentDate": "2021-03-05T14:35:34",
+            "htmlComment": "<p>آبگینه گرامی دو تا ترکیب وصفی داریم 1 مظلوم دست بسته 2مظلوم مغلوب</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143121,
+            "poemId": 28049,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 1,
+            "ganjoorMetre": {
+                "id": 1,
+                "urlSlug": null,
+                "rhythm": "مفعول فاعلات مفاعیل فاعلن (مضارع مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 120273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "فا",
+            "plainText": "مظلوم دست بسته مغلوب را بگوی\r\nتا چشم بر قضا کند و صبر بر جفا\r\nکاین دست بسته را بگشایند عاقبت\r\nوان گشاده باز ببندند بر قفا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>مظلوم دست بستهٔ مغلوب را بگوی</p></div>\r\n<div class=\"m2\"><p>تا چشم بر قضا کند و صبر بر جفا</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کاین دست بسته را بگشایند عاقبت</p></div>\r\n<div class=\"m2\"><p>وان گشاده باز ببندند بر قفا</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31486768,
+                    "poemId": 28049,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 24,
+                    "relationOrder": 1,
+                    "poetName": "جامی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/jami.gif",
+                    "fullUrl": "/jami/divanj/vaseta-eghd/ghete-jv/sh1",
+                    "fullTitle": "جامی » دیوان اشعار » واسطة العقد » قطعات » شمارهٔ ۱",
+                    "htmlExcerpt": "<p>جامی سخن بر آینه دل بود چو زنگ</p>\r\n<p>زین زنگ به که آینه خود دهی صفا</p>\r\n<p>اعراض کن ز شعر که شغلیست بس عریض</p>\r\n<p>این چند روزه عمر به آن کی کند وفا</p>\r\n<p>وز زانکه نیست طاقت اعراض ازان تو را</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 80309,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31486769,
+                    "poemId": 28049,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 74,
+                    "relationOrder": 2,
+                    "poetName": "صامت بروجردی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/samet.gif",
+                    "fullUrl": "/samet/tazmin-val-masaeb/sh16#bn7",
+                    "fullTitle": "صامت بروجردی » کتاب التضمین و المصائب » شمارهٔ ۱۶ - و برای او همچنین",
+                    "htmlExcerpt": "<p>شد صرف در هوا و هوس روزگار ما</p>\r\n<p>غافل ز پیک مرگ که می‌آید از قفا</p>\r\n<p>ناگه برید دست ز دامان مدعا</p>\r\n<p>چرخ زمانه چون نکند با کسی وفا</p>",
+                    "targetPoemId": 76875,
+                    "targetSectionIndex": 3,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

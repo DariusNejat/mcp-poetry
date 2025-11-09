@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2996293,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دیده درد دیده را گفتند",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: چشم، که خود درد و رنج را تجربه کرده، گفت امروز حالتی دارد که هیچ چیز از آن بهتر نیست."
+        },
+        {
+            "id": 2996292,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "حالت امروز هیچ خوشتر هست",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996291,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفت آری خوشم ولی هر دم",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: گفت که خوشحالم، اما هر لحظه باعث می‌شوی که در عذابی باشم و نیاز به مریض‌داری از خود داشته باشم."
+        },
+        {
+            "id": 2996290,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "رنجه می داردم عیادت دست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352305,
+            "poemId": 80330,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 31,
+            "ganjoorMetre": {
+                "id": 31,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن مفاعیلن (هزج مسدس اخرب مقبوض)",
+                "name": null,
+                "description": null,
+                "verseCount": 6386
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ست",
+            "plainText": "دیده درد دیده را گفتند\r\nحالت امروز هیچ خوشتر هست\r\nگفت آری خوشم ولی هر دم\r\nرنجه می داردم عیادت دست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>دیده درد دیده را گفتند</p></div>\r\n<div class=\"m2\"><p>حالت امروز هیچ خوشتر هست</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گفت آری خوشم ولی هر دم</p></div>\r\n<div class=\"m2\"><p>رنجه می داردم عیادت دست</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

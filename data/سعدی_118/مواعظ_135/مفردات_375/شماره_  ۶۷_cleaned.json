@@ -1,0 +1,84 @@
+{
+    "verses": [
+        {
+            "id": 2260107,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "این باد و بروت و نخوت اندر بینی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر به زیبایی‌ها و قدرت‌های خود مغروری، روزی را خواهی دید که دیگر قادر به انجام کارهایت نیستی و آنجاست که درک می‌کنی که این غرور بی‌فایده بود."
+        },
+        {
+            "id": 2260108,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن روز که از عمل بیفتی بینی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146829,
+            "poemId": 31611,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "بینی",
+            "plainText": "این باد و بروت و نخوت اندر بینی\r\nآن روز که از عمل بیفتی بینی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>این باد و بروت و نخوت اندر بینی</p></div>\r\n<div class=\"m2\"><p>آن روز که از عمل بیفتی بینی</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 7805746,
+                    "poemId": 31611,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 18,
+                    "relationOrder": 1,
+                    "poetName": "انوری",
+                    "poetImageUrl": "/api/ganjoor/poet/image/anvari.gif",
+                    "fullUrl": "/anvari/divan-anvari/robaeea/sh435",
+                    "fullTitle": "انوری » دیوان اشعار » رباعیات » رباعی شمارهٔ ۴۳۵",
+                    "htmlExcerpt": "<p>با بوعلی اب ارب هم بنشینی</p>\r\n<p>شخصی شش جهتش زو بینی</p>\r\n<p>گر دیده به دیدن رخش چار کنی</p>\r\n<p>چندان که ازو بینی بینی بینی</p>",
+                    "targetPoemId": 29257,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

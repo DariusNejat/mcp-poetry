@@ -1,0 +1,168 @@
+{
+    "verses": [
+        {
+            "id": 1942274,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "* هر گه که بنفشه جامه در رنگ زند،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر وقت که بنفشه به رنگ‌های زیبا آراسته می‌شود، نسیم صبحگاهی به دامن گل‌ها می‌رسد و همراهی می‌کند."
+        },
+        {
+            "id": 1942273,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "در دامنِ گل بادِ صبا چنگ زند،",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942272,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هشیار کسی بُوَد که، با سیمْبَری",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شخصی که با آگاهی و تمرکز زندگی می‌کند، از لذت‌های دنیاست و در عین حال، مراقب رفتارهای خود است و شراب را با احتیاط می‌نوشد و به جای شیوه‌های غیرمسئولانه، جشنی معنادار و با فکر را انتخاب می‌کند."
+        },
+        {
+            "id": 1942278,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "می نوشد و جام باده بر سنگ زند.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 307,
+            "poemId": 50378,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » دم را دریابیم   [۱۴۳-۱۰۸] » رباعی ۱۲۳",
+            "poemFullUrl": "/khayyam/tarane/tkh8/sh16",
+            "audioTitle": "رباعی ۱۲۲",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "7a8b7362-3d3f-4996-8fd2-cd5b567cdf45",
+            "mp3FileCheckSum": "5770bc51d461e9b519853680460c72b6",
+            "mp3SizeInBytes": 190375,
+            "publishDate": "2016-08-12T00:00:00",
+            "fileLastUpdated": "2016-08-12T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50378.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/307",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [
+        {
+            "id": 52217,
+            "authorName": "احمد نیکو",
+            "authorUrl": "",
+            "commentDate": "2021-01-11T20:41:47",
+            "htmlComment": "<p>جانا گل بین جامه چاک آورده<br />وزغنچه صباش بر مغاک آورده<br />می خور که صبا بسی وزد بی من و تو <br />ما زیر کفن روی به خاک آورده <br />(عطار مختار نامه شماره 55)</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": "4b17e5a4-ac47-4a10-6aa1-08d926f9f3d5",
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 280951,
+            "poemId": 50378,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نگزند",
+            "plainText": "هر گه که بنفشه جامه در رنگ زند\r\nدر دامن گل باد صبا چنگ زند\r\nهشیار کسی بود که با سیمْبری\r\nمی نوشد و جام باده بر سنگ زند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>* هر گه که بنفشه جامه در رنگ زند،</p></div>\r\n<div class=\"m2\"><p>در دامنِ گل بادِ صبا چنگ زند،</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هشیار کسی بُوَد که، با سیمْبَری</p></div>\r\n<div class=\"m2\"><p>می نوشد و جام باده بر سنگ زند.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 310656,
+                    "poemId": 50378,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 122,
+                    "relationOrder": 1,
+                    "poetName": "اهلی شیرازی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ahli.gif",
+                    "fullUrl": "/ahli/ganjefe/senf5/sh1",
+                    "fullTitle": "اهلی شیرازی » رباعیات گنجفه » صنف پنجم که چنگ است و کم بر است » شمارهٔ  ۱ - صنف پنجم که چنگ است و کم بر است",
+                    "htmlExcerpt": "<p>ای آنکه غمت بجان دل سنگ زند</p>\r\n<p>آتش بمن آنصورت گلرنگ زند</p>\r\n<p>آن دم که شوی مست من ای زهره جبن</p>\r\n<p>پیش تو هزار پادشا چنگ زند</p>\r\n<p>پیش تو هزار پادشا چنگ زند</p>",
+                    "targetPoemId": 105777,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 310657,
+                    "poemId": 50378,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 123,
+                    "relationOrder": 2,
+                    "poetName": "غالب دهلوی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/ghaleb.gif",
+                    "fullUrl": "/ghaleb/divan/robaee/sh45",
+                    "fullTitle": "غالب دهلوی » دیوان اشعار » رباعیات » شمارهٔ ۴۵",
+                    "htmlExcerpt": "<p>چرگر که ز زخمه زخم بر چنگ زند</p>\r\n<p>پیداست که از بهر چه آهنگ زند</p>\r\n<p>در پرده ناخوشی خوشی پنهان ست</p>\r\n<p>گازر نه ز خشم جامه بر سنگ زند</p>",
+                    "targetPoemId": 106216,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

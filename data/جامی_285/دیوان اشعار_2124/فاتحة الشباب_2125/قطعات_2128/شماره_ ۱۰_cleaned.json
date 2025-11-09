@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2985606,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر برق درخشان که بر آید ز بدخشان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر نوری که از بدخشان می‌تابد، باعث می‌شود که در دل من شعله‌های زیادی روشن شود."
+        },
+        {
+            "id": 2985605,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "صد شعله ازان در دل افگار من افتد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2985604,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر گوهر اشکم چو فتد پرتو آن برق",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: وقتی اشک‌های من به نور زیبایی‌اش برخورد کند، مثل جواهری زیبا از چشمانم می‌افتد."
+        },
+        {
+            "id": 2985603,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لعلی شود از چشم گهربار من افتد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351266,
+            "poemId": 79556,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 10,
+            "ganjoorMetre": {
+                "id": 10,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعولن (هزج مثمن اخرب مکفوف محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 53273
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ارمنافتد",
+            "plainText": "هر برق درخشان که بر آید ز بدخشان\r\nصد شعله ازان در دل افگار من افتد\r\nبر گوهر اشکم چو فتد پرتو آن برق\r\nلعلی شود از چشم گهربار من افتد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>هر برق درخشان که بر آید ز بدخشان</p></div>\r\n<div class=\"m2\"><p>صد شعله ازان در دل افگار من افتد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بر گوهر اشکم چو فتد پرتو آن برق</p></div>\r\n<div class=\"m2\"><p>لعلی شود از چشم گهربار من افتد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

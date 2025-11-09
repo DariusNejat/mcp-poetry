@@ -1,0 +1,152 @@
+{
+    "verses": [
+        {
+            "id": 2996312,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "آن شنیدستی که کناسی ز سرگین زیر بار",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: آیا شنیده‌ای که کسی که در زیر بار سنگینی در حال حرکت بود، از سرگینی (ماده‌ای نامطبوع) به بهانه‌ای شکرگزاری کرد و گفت: \"خدا را شکر که از عزت و شرافت من سرم را بلند کرده است\"؟"
+        },
+        {
+            "id": 2996311,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفت شکر آن را که از عزت مرا سر برافراخت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996310,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بوالفضولی طعنه زد کای کار تو سرگین کشی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: شخصی از روی فضولی به تو طعنه زد که کار تو چه ارزشی دارد، زیرا هیچ عاقلی این هنر را نشانه‌ی افتخار نمی‌داند."
+        },
+        {
+            "id": 2996309,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کی خردمند این هنر را مایه عزت شناخت",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996308,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گفت کای نادان کدامین عز ازان افزون بود",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای نادان، بگو کدام احترام و بزرگ‌منشی از این بالاتر است که من برای به دست آوردن روزی، به امثال تو نیاز ندارم؟"
+        },
+        {
+            "id": 2996307,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کز پی روزی به امثال تو محتاجم نساخت",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352287,
+            "poemId": 80312,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 8,
+            "ganjoorMetre": {
+                "id": 8,
+                "urlSlug": null,
+                "rhythm": "فاعلاتن فاعلاتن فاعلاتن فاعلن (رمل مثمن محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 141524
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "اخت",
+            "plainText": "آن شنیدستی که کناسی ز سرگین زیر بار\r\nگفت شکر آن را که از عزت مرا سر برافراخت\r\nبوالفضولی طعنه زد کای کار تو سرگین کشی\r\nکی خردمند این هنر را مایه عزت شناخت\r\nگفت کای نادان کدامین عز ازان افزون بود\r\nکز پی روزی به امثال تو محتاجم نساخت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>آن شنیدستی که کناسی ز سرگین زیر بار</p></div>\r\n<div class=\"m2\"><p>گفت شکر آن را که از عزت مرا سر برافراخت</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بوالفضولی طعنه زد کای کار تو سرگین کشی</p></div>\r\n<div class=\"m2\"><p>کی خردمند این هنر را مایه عزت شناخت</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>گفت کای نادان کدامین عز ازان افزون بود</p></div>\r\n<div class=\"m2\"><p>کز پی روزی به امثال تو محتاجم نساخت</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 70333610,
+                    "poemId": 80312,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 181,
+                    "relationOrder": 1,
+                    "poetName": "سیدای نسفی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/nasafi.gif",
+                    "fullUrl": "/nasafi/shahrashoob/sh65",
+                    "fullTitle": "سیدای نسفی » شهر آشوب » شمارهٔ  ۶۵ - بقال",
+                    "htmlExcerpt": "<p>شوخ بقال او متاع خود مرا تکلیف ساخت</p>\r\n<p>از دهان پسته اش بوسیدم و مغزم گداخت</p>",
+                    "targetPoemId": 134947,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 70333611,
+                    "poemId": 80312,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 27,
+                    "relationOrder": 2,
+                    "poetName": "ملک‌الشعرا بهار",
+                    "poetImageUrl": "/api/ganjoor/poet/image/bahar.gif",
+                    "fullUrl": "/bahar/manzoomebk/ayeene-ebrat/sh3#bn32",
+                    "fullTitle": "ملک‌الشعرا بهار » منظومه‌ها » آیینۀ عبرت » بخش سوم - از کریم خان زند تا مشروطه",
+                    "htmlExcerpt": "<p>از پس مرگ خدیو زند از شیراز تاخت</p>\r\n<p>شد سوی مازندران و نوبت شاهی نواخت</p>",
+                    "targetPoemId": 51797,
+                    "targetSectionIndex": 53,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

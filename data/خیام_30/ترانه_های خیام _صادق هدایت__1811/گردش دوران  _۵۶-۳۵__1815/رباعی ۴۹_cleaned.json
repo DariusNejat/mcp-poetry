@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 1942030,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بسیار بگشتیم به گِرْدِ در و دشت،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ما در دور و بر در و دشت خیلی گشتیم و در تمام نقاط دنیا سفر کردیم."
+        },
+        {
+            "id": 1942031,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اندر همه آفاق بگشتیم به گشت؛",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942032,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کس را نشنیدیم که آمد زین راه",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچ کس را ندیدیم که از این مسیر برود و بازنگردد."
+        },
+        {
+            "id": 1942033,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "راهی که برفت، راهرو بازنگشت!",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 230,
+            "poemId": 50304,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » گردش دوران  [۵۶-۳۵] » رباعی ۴۹",
+            "poemFullUrl": "/khayyam/tarane/tkh4/sh15",
+            "audioTitle": "رباعی ۴۹",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "930b952e-acc7-408a-a74a-57e13e9ab560",
+            "mp3FileCheckSum": "4ba275b7e67c85f7d7304c963ff8e2eb",
+            "mp3SizeInBytes": 168588,
+            "publishDate": "2016-08-10T00:00:00",
+            "fileLastUpdated": "2016-08-10T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50304.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/230",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 280877,
+            "poemId": 50304,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "گشت",
+            "plainText": "بسیار بگشتیم به گرْد در و دشت\r\nاندر همه آفاق بگشتیم به گشت\r\nکس را نشنیدیم که آمد زین راه\r\nراهی که برفت راهرو بازنگشت",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بسیار بگشتیم به گِرْدِ در و دشت،</p></div>\r\n<div class=\"m2\"><p>اندر همه آفاق بگشتیم به گشت؛</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>کس را نشنیدیم که آمد زین راه</p></div>\r\n<div class=\"m2\"><p>راهی که برفت، راهرو بازنگشت!</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

@@ -1,0 +1,126 @@
+{
+    "verses": [
+        {
+            "id": 3002031,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "این مرغ خجسته فر که میمون بادا",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: این پرنده خوشبخت که به خوشحالی در حال پرواز است، باشد که همیشه در اوج آسمان پرواز کند."
+        },
+        {
+            "id": 3002032,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پروازگهش فراز گردون بادا",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3002033,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از اوج قبول بال اقبال زنان",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: از اوج موفقیت و مقام، برکت و خوشبختی بر پادشاه جهانیان که مقامش والا و پرارج است، نازل شود."
+        },
+        {
+            "id": 3002034,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر شاه جهانیان همایون بادا",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352890,
+            "poemId": 80808,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ونبادا",
+            "plainText": "این مرغ خجسته فر که میمون بادا\r\nپروازگهش فراز گردون بادا\r\nاز اوج قبول بال اقبال زنان\r\nبر شاه جهانیان همایون بادا",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>این مرغ خجسته فر که میمون بادا</p></div>\r\n<div class=\"m2\"><p>پروازگهش فراز گردون بادا</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>از اوج قبول بال اقبال زنان</p></div>\r\n<div class=\"m2\"><p>بر شاه جهانیان همایون بادا</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 45687481,
+                    "poemId": 80808,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 100,
+                    "relationOrder": 1,
+                    "poetName": "کلیم",
+                    "poetImageUrl": "/api/ganjoor/poet/image/kalim.gif",
+                    "fullUrl": "/kalim/divan/robaee/sh58",
+                    "fullTitle": "کلیم » دیوان اشعار » رباعیات » شمارهٔ ۵۸",
+                    "htmlExcerpt": "<p>از شاه جهان زمانه ممنون بادا</p>\r\n<p>عدلش معمار ربع مسکون بادا</p>\r\n<p>زنجیر عدالتش سعادت اثر است</p>\r\n<p>چون سبحه بدست پیر گردون بادا</p>",
+                    "targetPoemId": 90769,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 45687482,
+                    "poemId": 80808,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 158,
+                    "relationOrder": 2,
+                    "poetName": "واعظ قزوینی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/vaez.gif",
+                    "fullUrl": "/vaez/divan/tarikh/sh2",
+                    "fullTitle": "واعظ قزوینی » دیوان اشعار » ماده تاریخ » شمارهٔ ۲ - در رسیدن کسی بشغل قضاوت سرود",
+                    "htmlExcerpt": "<p>این منصب والا، بتو میمون بادا</p>\r\n<p>بد خواه تو را، جگر ز غم خون بادا</p>\r\n<p>چون دادرس خلق شدی، شد تاریخ</p>\r\n<p>«این دادرسی برتو همایون بادا»</p>",
+                    "targetPoemId": 124514,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

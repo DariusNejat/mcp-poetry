@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 2987147,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "از سبزه به صحرا نگر ای لاله عذار",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای لاله زیبای من! به دشت سبز بنگر، هر کجا که خط سبز بر چهره نگار می‌کشد."
+        },
+        {
+            "id": 2987146,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هر جا به خط سبز الفی کرده نگار",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2987145,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر تخته خاک گویی اطفال بهار",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: بر روی خاک، گویی کودکان در بهار مشغول نوشتن حروف الفبا هستند و رنگ و بوی زندگی در محیط جاری است."
+        },
+        {
+            "id": 2987144,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پیوسته الف مشق کنند از زنگار",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 351583,
+            "poemId": 79670,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "نگار",
+            "plainText": "از سبزه به صحرا نگر ای لاله عذار\r\nهر جا به خط سبز الفی کرده نگار\r\nبر تخته خاک گویی اطفال بهار\r\nپیوسته الف مشق کنند از زنگار",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>از سبزه به صحرا نگر ای لاله عذار</p></div>\r\n<div class=\"m2\"><p>هر جا به خط سبز الفی کرده نگار</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>بر تخته خاک گویی اطفال بهار</p></div>\r\n<div class=\"m2\"><p>پیوسته الف مشق کنند از زنگار</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

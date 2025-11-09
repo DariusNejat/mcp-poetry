@@ -1,0 +1,67 @@
+{
+    "verses": [
+        {
+            "id": 2260162,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کس نیست که مهر تو درو شاید بست",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هیچ‌کس نیست که بتواند محبت و عشق تو را در دل بپروراند. بنابراین، ناچارم خود را برای تو آماده کنم و تلاش کنم."
+        },
+        {
+            "id": 2260163,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پس پیش تو ناچار کمر باید بست",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 146766,
+            "poemId": 31548,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ایدبست",
+            "plainText": "کس نیست که مهر تو درو شاید بست\r\nپس پیش تو ناچار کمر باید بست",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>کس نیست که مهر تو درو شاید بست</p></div>\r\n<div class=\"m2\"><p>پس پیش تو ناچار کمر باید بست</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

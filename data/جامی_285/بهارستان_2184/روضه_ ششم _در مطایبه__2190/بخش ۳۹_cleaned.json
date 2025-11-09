@@ -1,0 +1,106 @@
+{
+    "verses": [
+        {
+            "id": 3003689,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": -1,
+            "sectionIndex1": null,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "اعرابیی شتری گم کرد، بانگ زد که هر که شتر مرا به من آرد مر او راست دو شتر با وی. گفتند: هیهات این چه کار است که سرباری مه از خروار است؟ گفت: شما لذت یافت و حلاوت وجدان نچشیده اید، معذورید!",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: یک اعرابی شتری را گم کرد و فریاد زد که هر کسی شتر مرا بیاورد، به او دو شتر می‌دهم. مردم گفتند: این چه کار نادرستی است که برای یک شتر، دو شتر به کسی بدهی؟ او در پاسخ گفت: شما تا به حال لذت و خوشحالی پیدا نکرده‌اید، بنابراین نمی‌توانید درک کنید!"
+        },
+        {
+            "id": 3003690,
+            "vOrder": 2,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گمشده گرچه حقیر است مگوی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگرچه چیز گمشده‌ای که به دنبالش هستید کوچک و ناچیز به نظر می‌رسد، اما نباید بگویید که به خاطر تلاش برای یافتن آن از مسیر خود منحرف شده‌اید."
+        },
+        {
+            "id": 3003691,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "که عنان از طلبش تافته به",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 3003692,
+            "vOrder": 4,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "هست در قاعده خرده شناس",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: برخی افراد از آموخته‌های کوچک لذت می‌برند و از آنچه به دست آورده‌اند، خرسند می‌شوند."
+        },
+        {
+            "id": 3003693,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "لذت یافتن از یافته به",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 364163,
+            "poemId": 83813,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 30,
+            "ganjoorMetre": {
+                "id": 30,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلن (رمل مسدس مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12118
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "افتهبه",
+            "plainText": "گمشده گرچه حقیر است مگوی\r\nکه عنان از طلبش تافته به\r\nهست در قاعده خرده شناس\r\nلذت یافتن از یافته به",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>گمشده گرچه حقیر است مگوی</p></div>\r\n<div class=\"m2\"><p>که عنان از طلبش تافته به</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>هست در قاعده خرده شناس</p></div>\r\n<div class=\"m2\"><p>لذت یافتن از یافته به</p></div></div>",
+            "poemFormat": 7,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

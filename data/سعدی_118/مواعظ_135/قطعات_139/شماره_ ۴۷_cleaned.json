@@ -1,0 +1,110 @@
+{
+    "verses": [
+        {
+            "id": 2258949,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر تربت دوستان ماضی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هوا در گذشته بر خاک دوستان وزیده و بوی گلستان را به همراه خود آورده است."
+        },
+        {
+            "id": 2258947,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بگذشت بسی ز بوستان باد",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2258932,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گر بر سر خاک ما رود نیز",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر کسی بر روی خاک ما بگذرد، مهم نیست؛ مهم این است که دوستان باقی بمانند."
+        },
+        {
+            "id": 2258933,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سهلست بقای دوستان باد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 143166,
+            "poemId": 28094,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 13,
+            "ganjoorMetre": {
+                "id": 13,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعلن فعولن (هزج مسدس اخرب مقبوض محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 40050
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "وستانباد",
+            "plainText": "بر تربت دوستان ماضی\r\nبگذشت بسی ز بوستان باد\r\nگر بر سر خاک ما رود نیز\r\nسهلست بقای دوستان باد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>بر تربت دوستان ماضی</p></div>\r\n<div class=\"m2\"><p>بگذشت بسی ز بوستان باد</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گر بر سر خاک ما رود نیز</p></div>\r\n<div class=\"m2\"><p>سهلست بقای دوستان باد</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31510641,
+                    "poemId": 28094,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 148,
+                    "relationOrder": 1,
+                    "poetName": "آذر بیگدلی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/azar.gif",
+                    "fullUrl": "/azar/divan/masnavi/sh12#bn7",
+                    "fullTitle": "آذر بیگدلی » دیوان اشعار » مثنویات » شمارهٔ ۱۲",
+                    "htmlExcerpt": "<p>شمشیر تو، درع دوستان باد</p>\r\n<p>این خار، حصار بوستان باد</p>",
+                    "targetPoemId": 119119,
+                    "targetSectionIndex": 8,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

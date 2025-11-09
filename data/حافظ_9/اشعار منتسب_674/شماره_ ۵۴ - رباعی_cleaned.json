@@ -1,0 +1,93 @@
+{
+    "verses": [
+        {
+            "id": 1940695,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "راه طلب تو خار غم‌ها دارد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: راه رسیدن به تو پر از غم‌ها و سختی‌هاست. آیا کسی هست که با این همه رنج و زحمت به این مسیر ادامه دهد؟"
+        },
+        {
+            "id": 1940696,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کو راهروى که این قدم‌ها دارد؟",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1940178,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "دانى که ز روشناس عشق است آنکو",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: می‌دانی که نشانهٔ عشق واقعی آن است که فردی بر چهرهٔ وجودش آثار سختی‌ها و ظلم‌ها را تحمّل کرده باشد."
+        },
+        {
+            "id": 1940694,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "بر چهرهٔ جان داغ ستم‌ها دارد",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 350122,
+            "poemId": 78326,
+            "poem": null,
+            "poetId": 2,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "مهادارد",
+            "plainText": "راه طلب تو خار غم ها دارد\r\nکو راهروى که این قدم ها دارد\r\nدانى که ز روشناس عشق است آنکو\r\nبر چهره جان داغ ستم ها دارد",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>راه طلب تو خار غم‌ها دارد</p></div>\r\n<div class=\"m2\"><p>کو راهروى که این قدم‌ها دارد؟</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>دانى که ز روشناس عشق است آنکو</p></div>\r\n<div class=\"m2\"><p>بر چهرهٔ جان داغ ستم‌ها دارد</p></div></div>",
+            "poemFormat": 1,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

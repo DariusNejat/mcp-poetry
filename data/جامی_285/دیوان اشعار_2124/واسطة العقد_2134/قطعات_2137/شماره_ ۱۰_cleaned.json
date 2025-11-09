@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 2996351,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ای که در تاج و نگین داری روی",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: ای که بر سر داری تاج و در دستت نگین است، تا کی این تاج و نگین با تو خواهد ماند؟"
+        },
+        {
+            "id": 2996350,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا به کی تاج و نگین خواهد ماند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996349,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "ملک هستی همه طی خواهد شد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: تمام موجودات و مخلوقات این عالم روزی به پایان خواهند رسید و هیچ چیزی از زمان و زمین باقی نخواهد ماند."
+        },
+        {
+            "id": 2996363,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نه زمان و نه زمین خواهد ماند",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2996348,
+            "vOrder": 5,
+            "coupletIndex": 2,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "تا توانی به جهان نیکی کن",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: هر چه می‌توانی در این دنیا خوبی کن، چرا که تنها چیزی که از این دنیا با تو خواهد ماند، همان نیکی‌هایت است."
+        },
+        {
+            "id": 2996346,
+            "vOrder": 6,
+            "coupletIndex": 2,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "کز جهان با تو همین خواهد ماند",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [],
+    "sections": [
+        {
+            "id": 352293,
+            "poemId": 80318,
+            "poem": null,
+            "poetId": 24,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 30,
+            "ganjoorMetre": {
+                "id": 30,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلن (رمل مسدس مخبون محذوف)",
+                "name": null,
+                "description": null,
+                "verseCount": 12118
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ینخواهدماند",
+            "plainText": "ای که در تاج و نگین داری روی\r\nتا به کی تاج و نگین خواهد ماند\r\nملک هستی همه طی خواهد شد\r\nنه زمان و نه زمین خواهد ماند\r\nتا توانی به جهان نیکی کن\r\nکز جهان با تو همین خواهد ماند",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>ای که در تاج و نگین داری روی</p></div>\r\n<div class=\"m2\"><p>تا به کی تاج و نگین خواهد ماند</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>ملک هستی همه طی خواهد شد</p></div>\r\n<div class=\"m2\"><p>نه زمان و نه زمین خواهد ماند</p></div></div>\r\n<div class=\"b\" id=\"bn3\"><div class=\"m1\"><p>تا توانی به جهان نیکی کن</p></div>\r\n<div class=\"m2\"><p>کز جهان با تو همین خواهد ماند</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

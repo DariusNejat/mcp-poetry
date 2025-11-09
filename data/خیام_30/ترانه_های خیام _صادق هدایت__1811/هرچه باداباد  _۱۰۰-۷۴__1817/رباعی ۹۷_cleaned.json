@@ -1,0 +1,119 @@
+{
+    "verses": [
+        {
+            "id": 1942172,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "* ساقی غمِ من بلند‌آوازه شده‌است،",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: می‌گوید که درد و اندوه من به همه شناخته شده و معروف گشته و شادابی و سرخوشی‌ام از حد و اندازه خارج شده است."
+        },
+        {
+            "id": 1942173,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "سرمستیِ من برون ز اندازه شده‌است؛",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 1942174,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "با مویِ سپیدْ سرخوشم کز میِ تو؛",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: با وجود اینکه موهایم سفید شده، هنوز از شراب تو شاد هستم؛ اکنون که در سن پیری هستم، دل‌خوشی و تازگی بهار را تجربه می‌کنم."
+        },
+        {
+            "id": 1942175,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "پیرانه‌سرم بهارِ دل تازه شده‌است.",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [
+        {
+            "id": 278,
+            "poemId": 50352,
+            "poemFullTitle": "خیام » ترانه‌های خیام به انتخاب و روایت صادق هدایت » هرچه باداباد  [۱۰۰-۷۴] » رباعی ۹۷",
+            "poemFullUrl": "/khayyam/tarane/tkh6/sh24",
+            "audioTitle": "رباعی ۹۷",
+            "audioArtist": "سهیل قاسمی",
+            "audioArtistUrl": "https://setiq.com",
+            "audioSrc": "",
+            "audioSrcUrl": "",
+            "legacyAudioGuid": "859dd9c9-a506-4add-94b4-68061ac286ed",
+            "mp3FileCheckSum": "0ade8abc5d18e6896cce14c27f095a1d",
+            "mp3SizeInBytes": 155556,
+            "publishDate": "2016-08-11T00:00:00",
+            "fileLastUpdated": "2016-08-11T00:00:00",
+            "mp3Url": "https://i.ganjoor.net/a/50352.mp3",
+            "xmlText": "https://api.ganjoor.net/api/audio/xml/278",
+            "plainText": "",
+            "htmlText": "",
+            "mistakes": [],
+            "audioOrder": 1,
+            "recitationType": 0,
+            "inSyncWithText": true,
+            "upVotedByUser": false
+        }
+    ],
+    "comments": [],
+    "sections": [
+        {
+            "id": 280925,
+            "poemId": 50352,
+            "poem": null,
+            "poetId": 3,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 24,
+            "ganjoorMetre": {
+                "id": 24,
+                "urlSlug": null,
+                "rhythm": "مفعول مفاعیل مفاعیل فعل (وزن رباعی)",
+                "name": null,
+                "description": null,
+                "verseCount": 50426
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "ازهشدهاست",
+            "plainText": "ساقی غم من بلند آوازه شده است\r\nسرمستی من برون ز اندازه شده است\r\nبا موی سپیدْ سرخوشم کز می تو\r\nپیرانه سرم بهار دل تازه شده است",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>* ساقی غمِ من بلند‌آوازه شده‌است،</p></div>\r\n<div class=\"m2\"><p>سرمستیِ من برون ز اندازه شده‌است؛</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>با مویِ سپیدْ سرخوشم کز میِ تو؛</p></div>\r\n<div class=\"m2\"><p>پیرانه‌سرم بهارِ دل تازه شده‌است.</p></div></div>",
+            "poemFormat": 5,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}

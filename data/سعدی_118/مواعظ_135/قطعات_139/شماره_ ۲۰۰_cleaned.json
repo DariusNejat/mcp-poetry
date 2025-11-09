@@ -1,0 +1,142 @@
+{
+    "verses": [
+        {
+            "id": 2259347,
+            "vOrder": 1,
+            "coupletIndex": 0,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "نجس ار پیرهن شبلی و معروف بپوشد",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر چه لباس کسی مانند شبلی و معروف باشد، اما همه می‌دانند که نجاست یک سگ را نمی‌توان با پوشاندن لباس‌هایی پاک کرد."
+        },
+        {
+            "id": 2259348,
+            "vOrder": 2,
+            "coupletIndex": 0,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "همه دانند که از سگ نتوان شست پلیدی",
+            "languageId": null,
+            "coupletSummary": null
+        },
+        {
+            "id": 2259349,
+            "vOrder": 3,
+            "coupletIndex": 1,
+            "versePosition": 0,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "گرگ اگر نیز گنهکار نباشد به حقیقت",
+            "languageId": null,
+            "coupletSummary": "هوش مصنوعی: اگر گرگ هم گناهکار نباشد، باز هم به حقیقت باید گفت که تو یوسف را دریدید."
+        },
+        {
+            "id": 2259350,
+            "vOrder": 4,
+            "coupletIndex": 1,
+            "versePosition": 1,
+            "sectionIndex1": 0,
+            "sectionIndex2": null,
+            "sectionIndex3": null,
+            "sectionIndex4": null,
+            "text": "جای آنست که گویند که یوسف تو دریدی",
+            "languageId": null,
+            "coupletSummary": null
+        }
+    ],
+    "recitations": [],
+    "comments": [
+        {
+            "id": 48652,
+            "authorName": "زاگرس",
+            "authorUrl": "",
+            "commentDate": "2019-03-04T11:12:48",
+            "htmlComment": "<p>با سلام <br />به نظر میآید که نپوشد در مصرع اول نشورد باشد که چون نجاست که از لباس هرکس حتی شبلی هم که یکی از مظاهر طهارت ظاهر بوده است ممکن است  اگر آلوده گردد شسته شود ولی سگ ذاتا نجس است و نجاست ذاتی با تغییر ظاهری پاک نمی گردد <br />ذات و ژنتیک هیچ کس با تربیت هم اصلاح پذیر نیست</p>",
+            "publishStatus": "",
+            "inReplyToId": null,
+            "userId": null,
+            "replies": [],
+            "myComment": false,
+            "coupletIndex": -1,
+            "coupletSummary": "",
+            "isBookmarked": false
+        }
+    ],
+    "sections": [
+        {
+            "id": 143318,
+            "poemId": 28247,
+            "poem": null,
+            "poetId": 7,
+            "poet": null,
+            "index": 0,
+            "number": 1,
+            "sectionType": 0,
+            "verseType": 1,
+            "ganjoorMetreId": 25,
+            "ganjoorMetre": {
+                "id": 25,
+                "urlSlug": null,
+                "rhythm": "فعلاتن فعلاتن فعلاتن فعلاتن (رمل مثمن مخبون)",
+                "name": null,
+                "description": null,
+                "verseCount": 2752
+            },
+            "ganjoorMetreRefSectionIndex": null,
+            "rhymeLetters": "یدی",
+            "plainText": "نجس ار پیرهن شبلی و معروف بپوشد\r\nهمه دانند که از سگ نتوان شست پلیدی\r\nگرگ اگر نیز گنهکار نباشد به حقیقت\r\nجای آنست که گویند که یوسف تو دریدی",
+            "htmlText": "<div class=\"b\" id=\"bn1\"><div class=\"m1\"><p>نجس ار پیرهن شبلی و معروف بپوشد</p></div>\r\n<div class=\"m2\"><p>همه دانند که از سگ نتوان شست پلیدی</p></div></div>\r\n<div class=\"b\" id=\"bn2\"><div class=\"m1\"><p>گرگ اگر نیز گنهکار نباشد به حقیقت</p></div>\r\n<div class=\"m2\"><p>جای آنست که گویند که یوسف تو دریدی</p></div></div>",
+            "poemFormat": 4,
+            "cachedFirstCoupletIndex": 0,
+            "language": null,
+            "top6RelatedSections": [
+                {
+                    "id": 31702441,
+                    "poemId": 28247,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 5,
+                    "relationOrder": 1,
+                    "poetName": "مولانا",
+                    "poetImageUrl": "/api/ganjoor/poet/image/moulavi.gif",
+                    "fullUrl": "/moulavi/shams/ghazalsh/sh2820",
+                    "fullTitle": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۲۸۲۰",
+                    "htmlExcerpt": "<p>چو به شهر تو رسیدم تو ز من گوشه گزیدی</p>\r\n<p>چو ز شهر تو برفتم به وداعیم ندیدی</p>\r\n<p>تو اگر لطف گزینی و اگر بر سر کینی</p>\r\n<p>همه آسایش جانی همه آرایش عیدی</p>\r\n<p>سبب غیرت توست آنک نهانی و اگر نی</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 5444,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                },
+                {
+                    "id": 31702442,
+                    "poemId": 28247,
+                    "poem": null,
+                    "sectionIndex": 0,
+                    "poetId": 145,
+                    "relationOrder": 2,
+                    "poetName": "فضولی",
+                    "poetImageUrl": "/api/ganjoor/poet/image/fozooli.gif",
+                    "fullUrl": "/fozooli/divan/ghazal/sh395",
+                    "fullTitle": "فضولی » دیوان اشعار فارسی » غزلیات » شمارهٔ ۳۹۵",
+                    "htmlExcerpt": "<p>ما چه کردیم چه گفتیم چه دیدی چه شنیدی</p>\r\n<p>که ما ز قطع نظر کردی و پیوند بریدی</p>\r\n<p>بتو گفتم مشنو در حق من قول رقیبان</p>\r\n<p>آه ازین غم که شنیدی سخن من نشنیدی</p>\r\n<p>بی تو فریاد کنان جان بسپردم بعیادت</p>\r\n<p>[...]</p>",
+                    "targetPoemId": 117101,
+                    "targetSectionIndex": 0,
+                    "poetMorePoemsLikeThisCount": 0
+                }
+            ],
+            "oldGanjoorMetreId": null,
+            "oldRhymeLetters": null,
+            "modified": false,
+            "excerpt": null
+        }
+    ],
+    "claimedByMultiplePoets": false
+}
